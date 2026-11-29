@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "fetchedAt": "2026-11-24T19:55:16+00:00",
+ "fetchedAt": "2026-11-29T21:59:31+00:00",
  "itemCount": 169,
  "locationNum": "30",
  "meals": [
@@ -577,10 +577,10 @@
     {
      "items": [
       {
-       "name": "Banana Pudding"
+       "name": "Pineapple Soft serve"
       },
       {
-       "name": "Pineapple Soft serve"
+       "name": "Pumpkin Pie"
       },
       {
        "name": "Strawberry Soft serve"
@@ -715,6 +715,6 @@
    ]
   }
  ],
- "mealsSha256": "22f9beae47f0789e77e7f8fe2036595d54df69f5ec9a8ab3a8ec2d642e244ce6",
+ "mealsSha256": "b4e09eb9fdcb9ea26b18d5bff7ece8c3bac22b7f5ea6ee50261d692aed0ff0d5",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

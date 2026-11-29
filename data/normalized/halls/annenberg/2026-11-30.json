@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "fetchedAt": "2026-11-24T19:55:16+00:00",
+ "fetchedAt": "2026-11-29T21:59:31+00:00",
  "hall": "annenberg",
  "hallName": "Annenberg Hall",
  "itemCount": 169,
@@ -1714,21 +1714,6 @@
      "items": [
       {
        "allergens": [
-        "Eggs",
-        "Milk",
-        "Soybeans",
-        "Wheat"
-       ],
-       "calories": 462,
-       "name": "Banana Pudding",
-       "portion": "6 oz",
-       "recipeId": 300940,
-       "tags": [
-        "vegetarian"
-       ]
-      },
-      {
-       "allergens": [
         "Tree Nuts"
        ],
        "calories": 110,
@@ -1737,6 +1722,21 @@
        "recipeId": 300855,
        "tags": [
         "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 331,
+       "name": "Pumpkin Pie",
+       "portion": "1 slice",
+       "recipeId": 185039,
+       "tags": [
         "vegetarian"
        ]
       },
