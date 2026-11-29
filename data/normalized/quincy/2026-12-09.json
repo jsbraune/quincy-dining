@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "fetchedAt": "2026-11-28T21:59:37+00:00",
+ "fetchedAt": "2026-11-29T17:25:05+00:00",
  "itemCount": 346,
  "location": "quincy",
  "locationId": 8,
@@ -1061,9 +1061,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 45,
+       "calories": 60,
        "name": "Chobani Nonfat Plain Greek Yogurt",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 143028,
        "tags": [
         "vegetarian"
@@ -4182,9 +4182,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 45,
+       "calories": 60,
        "name": "Chobani Nonfat Plain Greek Yogurt",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 143028,
        "tags": [
         "vegetarian"
