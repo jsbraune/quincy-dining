@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "fetchedAt": "2026-11-29T21:59:31+00:00",
+ "fetchedAt": "2026-11-30T21:56:50+00:00",
  "hall": "annenberg",
  "hallName": "Annenberg Hall",
  "itemCount": 169,
@@ -308,9 +308,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 81,
+       "calories": 32,
        "name": "Blueberries",
-       "portion": "5 oz",
+       "portion": "2 oz",
        "recipeId": 204010,
        "tags": [
         "vegan",
@@ -1255,10 +1255,10 @@
       },
       {
        "allergens": [],
-       "calories": 90,
-       "name": "Tomato Basil Soup",
+       "calories": 170,
+       "name": "Roasted Vegetable Soup",
        "portion": "8 oz",
-       "recipeId": 10018,
+       "recipeId": 10043,
        "tags": [
         "vegan",
         "vegetarian"

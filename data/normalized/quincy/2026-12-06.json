@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
- "fetchedAt": "2026-11-24T23:43:09+00:00",
- "itemCount": 348,
+ "fetchedAt": "2026-11-30T21:56:43+00:00",
+ "itemCount": 350,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -361,6 +361,17 @@
        "name": "Sun Butter",
        "portion": "1 oz",
        "recipeId": 143404,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 32,
+       "name": "Blueberries",
+       "portion": "2 fl. oz",
+       "recipeId": 204016,
        "tags": [
         "vegan",
         "vegetarian"
@@ -1079,6 +1090,25 @@
       }
      ],
      "name": "Bag Meal Beverages"
+    },
+    {
+     "categoryId": 23,
+     "items": [
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 122,
+       "name": "Steel Cut Oatmeal",
+       "portion": "6 fl. oz",
+       "recipeId": 31003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Build Your Own"
     }
    ]
   },
@@ -1090,9 +1120,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 81,
+       "calories": 32,
        "name": "Blueberries",
-       "portion": "5 oz",
+       "portion": "2 oz",
        "recipeId": 204010,
        "tags": [
         "vegan",

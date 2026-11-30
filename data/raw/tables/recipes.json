@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T17:25:05+00:00",
+ "fetchedAt": "2026-11-30T21:56:43+00:00",
  "rows": [
   {
    "allergens": [
@@ -71321,14 +71321,14 @@
   },
   {
    "allergens": [],
-   "calories": 81,
-   "calories_from_fat": 2,
+   "calories": 32,
+   "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "6.3g",
-    "percent": 22.0
+    "amount": "2.5g",
+    "percent": 9.0
    },
    "id": 204010,
    "information": null,
@@ -71340,17 +71340,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "5 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "4.3mg"
+    "amount": "1.7mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "19.6g",
-    "percent": 7.0
+    "amount": "7.9g",
+    "percent": 3.0
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -190381,6 +190381,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "d02a7a24e6d73ca47c30cc73835703e9835ea59593621fb94311001159bde395",
+ "sha256": "eb369b63963605d1899fcedcfe9491daec56ca5f2b42b3a49dcc28f9b257282a",
  "table": "recipes"
 }

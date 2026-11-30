@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "fetchedAt": "2026-11-29T21:59:31+00:00",
+ "fetchedAt": "2026-11-30T21:56:50+00:00",
  "itemCount": 169,
  "locationNum": "30",
  "meals": [
@@ -426,7 +426,7 @@
        "name": "Lasagna Soup with Chicken Sausage"
       },
       {
-       "name": "Tomato Basil Soup"
+       "name": "Roasted Vegetable Soup"
       }
      ],
      "name": "Today's Soup"
@@ -715,6 +715,6 @@
    ]
   }
  ],
- "mealsSha256": "b4e09eb9fdcb9ea26b18d5bff7ece8c3bac22b7f5ea6ee50261d692aed0ff0d5",
+ "mealsSha256": "29475ec259772189ca043c7a7ba3a53f11b6f0d8474b11e766ba7128d6789d92",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }
