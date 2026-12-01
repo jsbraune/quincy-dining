@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "fetchedAt": "2026-11-28T02:30:23+00:00",
+ "fetchedAt": "2026-12-01T05:24:05+00:00",
  "itemCount": 343,
  "location": "quincy",
  "locationId": 8,
@@ -1389,9 +1389,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
@@ -1455,9 +1455,9 @@
       },
       {
        "allergens": [],
-       "calories": 8,
+       "calories": 4,
        "name": "Little Leaf Greens",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 176066,
        "tags": [
         "vegan",
@@ -2832,9 +2832,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
@@ -2898,9 +2898,9 @@
       },
       {
        "allergens": [],
-       "calories": 8,
+       "calories": 4,
        "name": "Little Leaf Greens",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 176066,
        "tags": [
         "vegan",
