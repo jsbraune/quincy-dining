@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-11-28T17:20:58+00:00",
+ "fetchedAt": "2026-12-02T06:31:23+00:00",
  "itemCount": 83,
  "locationNum": "14",
  "meals": [
@@ -261,10 +261,10 @@
        "name": "Battered & Fried Locally Caught Fresh Fish"
       },
       {
-       "name": "Grilled Chicken Breast"
+       "name": "Dino Shaped Chicken Nugget"
       },
       {
-       "name": "Italian Cold Cut Grinder"
+       "name": "Grilled Chicken Breast"
       }
      ],
      "name": "Entrees"
@@ -356,6 +356,6 @@
    ]
   }
  ],
- "mealsSha256": "e1382ae44c50ee393941edd57eb82bbc9f18597e72faf3417c4f1beae57de4ea",
+ "mealsSha256": "ee12fdd0d4f351162bb219167052c5a7a46bd37f0f50f38dd522cb2694e61079",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

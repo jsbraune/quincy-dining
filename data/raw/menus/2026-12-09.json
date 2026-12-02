@@ -1,8 +1,8 @@
 {
  "date": "2026-12-09",
- "fetchedAt": "2026-11-29T17:25:05+00:00",
- "quincyRowCount": 346,
- "rowCount": 392,
+ "fetchedAt": "2026-12-02T06:31:16+00:00",
+ "quincyRowCount": 347,
+ "rowCount": 393,
  "rows": [
   {
    "category": 98,
@@ -5953,8 +5953,24 @@
    ],
    "meal": 1,
    "recipe": 400054
+  },
+  {
+   "category": 12,
+   "date": "2026-12-09",
+   "location": [
+    5,
+    7,
+    8,
+    9,
+    14,
+    16,
+    30,
+    38
+   ],
+   "meal": 1,
+   "recipe": 301133
   }
  ],
- "rowsSha256": "be1bc719872d8ab40fb8afa4679dd3c4768e5775d2e3015691f0e70d651dc6e7",
+ "rowsSha256": "857613f94e908d6b5c1bbd66f2e74bee810eb01a58322c365d625216a08397f0",
  "source": "api.cs50.io/dining/menus"
 }

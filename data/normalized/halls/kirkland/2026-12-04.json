@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-11-28T17:20:58+00:00",
+ "fetchedAt": "2026-12-02T06:31:23+00:00",
  "hall": "kirkland",
  "hallName": "Kirkland House",
  "itemCount": 83,
@@ -845,23 +845,22 @@
        "tags": []
       },
       {
+       "allergens": [
+        "Milk",
+        "Wheat"
+       ],
+       "calories": 327,
+       "name": "Dino Shaped Chicken Nugget",
+       "portion": "3 oz",
+       "recipeId": 301133,
+       "tags": []
+      },
+      {
        "allergens": [],
        "calories": 152,
        "name": "Grilled Chicken Breast",
        "portion": "4 oz",
        "recipeId": 111050,
-       "tags": []
-      },
-      {
-       "allergens": [
-        "Milk",
-        "Soybeans",
-        "Wheat"
-       ],
-       "calories": 860,
-       "name": "Italian Cold Cut Grinder",
-       "portion": "1 each",
-       "recipeId": 301088,
        "tags": []
       }
      ],
