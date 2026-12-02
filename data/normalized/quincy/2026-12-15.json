@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "fetchedAt": "2026-12-02T06:31:16+00:00",
- "itemCount": 353,
+ "itemCount": 352,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -3147,9 +3147,9 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 716,
+       "calories": 358,
        "name": "Shaking Beef and Protein Plus Pasta with Garlic",
-       "portion": "8 oz",
+       "portion": "4 oz",
        "recipeId": 300957,
        "tags": []
       }
@@ -3242,24 +3242,6 @@
       }
      ],
      "name": "Plant protein"
-    },
-    {
-     "categoryId": 17,
-     "items": [
-      {
-       "allergens": [
-        "Soybeans"
-       ],
-       "calories": 168,
-       "name": "Halal Chicken with Ginger, Scallion & Cilantro",
-       "portion": "4 oz",
-       "recipeId": 301129,
-       "tags": [
-        "halal"
-       ]
-      }
-     ],
-     "name": "Halal"
     },
     {
      "categoryId": 18,
