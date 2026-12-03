@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T10:59:47+00:00",
+ "generatedAt": "2026-12-03T17:00:37+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -1281,6 +1281,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "121031": {
+   "allergens": [
+    "Fish",
+    "Soybeans"
+   ],
+   "ingredients": "Salmon, Orange Juice (Concentrated Orange Juice, Water, Natural Flavors< Citric Acid, Pectin, Acorbic Acid (Vitamin C), Stevia leaf Extract, Magnesium Phosphate, Beta Carotene (for color) Niacinamide (Vitamin B3) Thiamin Hydrochloride (Vitamin B1) Pyridoxine, Hydrochloride (Vitamin B6)), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), White Clover Honey (Honey), Garlic Powder (Garlic. MAY CONTAIN NATURALLY OCCURRING SULFUR COMPOUNDS.), Ground Ginger (Dried Ginger.), Black Sesame Seeds (Black Sesame Seeds), Whole Hulled Sesame Seeds (Sesame Seeds), Cilantro (Cilantro)",
+   "name": "Honey-Ginger Salmon",
+   "note": null,
+   "nutrition": {
+    "calories": 207,
+    "cholesterol_mg": 62.4,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 24.0,
+    "sat_fat_g": 1.2,
+    "sodium_mg": 899.7,
+    "sugars_g": 3.2,
+    "total_carb_g": 9.8,
+    "total_fat_g": 7.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
   },

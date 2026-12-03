@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "fetchedAt": "2026-12-03T10:58:21+00:00",
- "itemCount": 153,
+ "fetchedAt": "2026-12-03T16:59:08+00:00",
+ "itemCount": 154,
  "locationNum": "07",
  "meals": [
   {
@@ -390,6 +390,14 @@
     {
      "items": [
       {
+       "name": "Honey-Ginger Salmon"
+      }
+     ],
+     "name": "Miscellaneous"
+    },
+    {
+     "items": [
+      {
        "name": "Black Eyed Peas"
       },
       {
@@ -546,6 +554,17 @@
     {
      "items": [
       {
+       "name": "Citrus Glazed Salmon"
+      },
+      {
+       "name": "Marinara Sauce"
+      }
+     ],
+     "name": "Halal"
+    },
+    {
+     "items": [
+      {
        "name": "Apple Cider"
       },
       {
@@ -623,12 +642,6 @@
        "name": "Creamy Basil Pesto Sauce"
       },
       {
-       "name": "Marinara Sauce"
-      },
-      {
-       "name": "Protein Plus Spaghetti"
-      },
-      {
        "name": "Roasted Vegetable Vegan Ravioli with Garlic"
       }
      ],
@@ -637,6 +650,6 @@
    ]
   }
  ],
- "mealsSha256": "c8098aefe8f45ccaa25e163a7890c2cb7d4feed6e5a696ada2c30d9f554d1ddb",
+ "mealsSha256": "392668122e1001c78c0307540915e6661f9594c217fb4d8973ed24d0c84fcf70",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }
