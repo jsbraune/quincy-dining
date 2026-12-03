@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:58:07+00:00",
+ "generatedAt": "2026-12-03T10:58:21+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -2027,18 +2027,18 @@
    "name": "Seasoned Red Beans",
    "note": null,
    "nutrition": {
-    "calories": 36,
+    "calories": 143,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.7,
-    "protein_g": 1.5,
-    "sat_fat_g": 0.1,
-    "sodium_mg": 72.3,
-    "sugars_g": 0.6,
-    "total_carb_g": 4.6,
-    "total_fat_g": 1.6,
+    "dietary_fiber_g": 6.7,
+    "protein_g": 5.8,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 289.4,
+    "sugars_g": 2.5,
+    "total_carb_g": 18.4,
+    "total_fat_g": 6.4,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -9765,18 +9765,18 @@
    "name": "Stir Fry Vegetables",
    "note": null,
    "nutrition": {
-    "calories": 70,
+    "calories": 47,
     "cholesterol_mg": 0.0,
     "dietary_fiber_g": 0.0,
     "protein_g": 0.0,
-    "sat_fat_g": 0.6,
-    "sodium_mg": 17.0,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 11.3,
     "sugars_g": 0.0,
     "total_carb_g": 0.0,
-    "total_fat_g": 8.2,
+    "total_fat_g": 5.5,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -11853,18 +11853,18 @@
    "name": "Sweet and Sour Chicken",
    "note": null,
    "nutrition": {
-    "calories": 274,
-    "cholesterol_mg": 28.6,
-    "dietary_fiber_g": 0.9,
-    "protein_g": 10.4,
-    "sat_fat_g": 2.7,
-    "sodium_mg": 511.8,
-    "sugars_g": 12.0,
-    "total_carb_g": 12.8,
-    "total_fat_g": 15.1,
+    "calories": 137,
+    "cholesterol_mg": 14.3,
+    "dietary_fiber_g": 0.4,
+    "protein_g": 5.2,
+    "sat_fat_g": 1.3,
+    "sodium_mg": 255.9,
+    "sugars_g": 6.0,
+    "total_carb_g": 6.4,
+    "total_fat_g": 7.5,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "2 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -12425,6 +12425,29 @@
    "vegan": false,
    "vegetarian": false
   },
+  "301129": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Water, Scallions (Fresh Scallions), Ginger (Fresh Ginger), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Cilantro (Cilantro), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Fine Granulated Sugar (Sugar), Kosher Salt",
+   "name": "Halal Chicken with Ginger, Scallion & Cilantro",
+   "note": null,
+   "nutrition": {
+    "calories": 168,
+    "cholesterol_mg": 106.3,
+    "dietary_fiber_g": 0.2,
+    "protein_g": 22.5,
+    "sat_fat_g": 1.2,
+    "sodium_mg": 158.6,
+    "sugars_g": 0.4,
+    "total_carb_g": 1.1,
+    "total_fat_g": 7.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301132": {
    "allergens": [
     "Milk",
@@ -12447,6 +12470,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301133": {
+   "allergens": [
+    "Milk",
+    "Wheat"
+   ],
+   "ingredients": "Dino-Shaped Chicken Nuggets (Chicken Breast With Rib Meat, Water, Salt, Sodium Phosphate, Breading Ingredients: Bleached Wheat Flour, Sugar, Yeast, Yellow Corn Flour, Salt, Oleoresin Of Paprika, Batter Ingredients: Water, Yellow Corn Flour, Bleached Wheat Flour, Whey, Salt, Dextrose, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Natural Flavoring, Spice, Guar Gum, Oleoresin Of Paprika, Predust Ingredients: Yellow Corn Flour, Bleached Wheat Flour, Whey, Salt, Dextrose, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Natural Flavoring, Spice, Guar Gum, Oleoresin Of Paprika.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Dino Shaped Chicken Nugget",
+   "note": "HUDS served 31, 930 pounds of chicken fingers between July 2011 to July 2012.",
+   "nutrition": {
+    "calories": 327,
+    "cholesterol_mg": 43.2,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 10.8,
+    "sat_fat_g": 0.8,
+    "sodium_mg": 432.0,
+    "sugars_g": 1.1,
+    "total_carb_g": 15.1,
+    "total_fat_g": 25.8,
+    "trans_fat_g": 2.7
+   },
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -14786,13 +14833,13 @@
     "dietary_fiber_g": 0.0,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 0.1,
+    "sodium_mg": 0.0,
     "sugars_g": 0.0,
     "total_carb_g": 0.0,
     "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "1/2 oz",
    "vegan": true,
    "vegetarian": true
   },

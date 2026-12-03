@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "fetchedAt": "2026-12-02T06:31:23+00:00",
- "itemCount": 119,
+ "fetchedAt": "2026-12-03T10:58:21+00:00",
+ "itemCount": 153,
  "locationNum": "07",
  "meals": [
   {
@@ -482,14 +482,161 @@
        "name": "Dunster House Closed for Special Event"
       },
       {
+       "name": "Honey Mustard Salmon"
+      },
+      {
        "name": "Mather House Closed for Special Event"
+      },
+      {
+       "name": "Roast Sirloin"
+      },
+      {
+       "name": "Roast Turkey Breast"
       }
      ],
      "name": "Entrees"
+    },
+    {
+     "items": [
+      {
+       "name": "Green Lentils & Roasted Butternut Squash"
+      },
+      {
+       "name": "Lentil Shepherd's Pie"
+      }
+     ],
+     "name": "Veg,Vegan"
+    },
+    {
+     "items": [
+      {
+       "name": "Potato Pancakes(Latke)"
+      },
+      {
+       "name": "Sage & Onion Stuffing"
+      },
+      {
+       "name": "Sweet Baked Potatoes"
+      },
+      {
+       "name": "Yukon Gold Mashed Potatoes"
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "items": [
+      {
+       "name": "Glazed Carrots"
+      },
+      {
+       "name": "Steamed Fresh Green Beans"
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "items": [
+      {
+       "name": "Vegan Protein Plus Macaroni & Cheese"
+      }
+     ],
+     "name": "Plant protein"
+    },
+    {
+     "items": [
+      {
+       "name": "Apple Cider"
+      },
+      {
+       "name": "Apple Pie"
+      },
+      {
+       "name": "Assorted Fresh Berries"
+      },
+      {
+       "name": "Blueberry Pie"
+      },
+      {
+       "name": "Egg nog"
+      },
+      {
+       "name": "Fresh Whipped Cinnamon Cream"
+      },
+      {
+       "name": "Pecan Pie"
+      },
+      {
+       "name": "Pumpkin Pie"
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "items": [
+      {
+       "name": "Demi-Glace"
+      }
+     ],
+     "name": "Sides"
+    },
+    {
+     "items": [
+      {
+       "name": "Assorted Crackers"
+      },
+      {
+       "name": "Cheese Selections"
+      },
+      {
+       "name": "Red Grapes"
+      }
+     ],
+     "name": "Cheese Choices"
+    },
+    {
+     "items": [
+      {
+       "name": "Baguette"
+      },
+      {
+       "name": "Garlic Olive Oil"
+      },
+      {
+       "name": "Honey Butter"
+      },
+      {
+       "name": "Salted Butter"
+      },
+      {
+       "name": "White Round Country Loaf"
+      },
+      {
+       "name": "Whole Grain Bread"
+      }
+     ],
+     "name": "Bread Choices"
+    },
+    {
+     "items": [
+      {
+       "name": "Creamy Basil Pesto Sauce"
+      },
+      {
+       "name": "Marinara Sauce"
+      },
+      {
+       "name": "Protein Plus Spaghetti"
+      },
+      {
+       "name": "Roasted Vegetable Vegan Ravioli with Garlic"
+      }
+     ],
+     "name": "Whole Grain Pasta Bar"
     }
    ]
   }
  ],
- "mealsSha256": "845d9c2eaa6bd73fac6a1c6d72e1681ff5bd003232e3524140236e240614c05f",
+ "mealsSha256": "c8098aefe8f45ccaa25e163a7890c2cb7d4feed6e5a696ada2c30d9f554d1ddb",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

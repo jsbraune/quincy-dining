@@ -1,9 +1,9 @@
 {
  "date": "2026-12-08",
- "fetchedAt": "2026-12-02T06:31:23+00:00",
+ "fetchedAt": "2026-12-03T10:58:21+00:00",
  "hall": "bagmeals",
  "hallName": "Bag Meals",
- "itemCount": 119,
+ "itemCount": 153,
  "locationNum": "07",
  "meals": [
   {
@@ -1489,14 +1489,464 @@
        "tags": []
       },
       {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 273,
+       "name": "Honey Mustard Salmon",
+       "portion": "4 oz",
+       "recipeId": 121051,
+       "tags": []
+      },
+      {
        "allergens": [],
        "name": "Mather House Closed for Special Event",
        "portion": "1 ea",
        "recipeId": 999889,
        "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 438,
+       "name": "Roast Sirloin",
+       "portion": "5 oz",
+       "recipeId": 71004,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 132,
+       "name": "Roast Turkey Breast",
+       "portion": "3 oz",
+       "recipeId": 113002,
+       "tags": []
       }
      ],
      "name": "Entrees"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 197,
+       "name": "Green Lentils & Roasted Butternut Squash",
+       "portion": "4 oz",
+       "recipeId": 300524,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 188,
+       "name": "Lentil Shepherd's Pie",
+       "portion": "8 oz",
+       "recipeId": 141071,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Veg,Vegan"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Wheat"
+       ],
+       "calories": 260,
+       "name": "Potato Pancakes(Latke)",
+       "portion": "2 each",
+       "recipeId": 142051,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 103,
+       "name": "Sage & Onion Stuffing",
+       "portion": "1 oz",
+       "recipeId": 300418,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 138,
+       "name": "Sweet Baked Potatoes",
+       "portion": "1 half",
+       "recipeId": 161034,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 111,
+       "name": "Yukon Gold Mashed Potatoes",
+       "portion": "4 oz",
+       "recipeId": 161086,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 86,
+       "name": "Glazed Carrots",
+       "portion": "4 oz",
+       "recipeId": 171031,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 35,
+       "name": "Steamed Fresh Green Beans",
+       "portion": "4 oz",
+       "recipeId": 171007,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 364,
+       "name": "Vegan Protein Plus Macaroni & Cheese",
+       "portion": "5 oz",
+       "recipeId": 300655,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Plant protein"
+    },
+    {
+     "items": [
+      {
+       "allergens": [],
+       "calories": 104,
+       "name": "Apple Cider",
+       "portion": "8 fl. oz",
+       "recipeId": 232004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 330,
+       "name": "Apple Pie",
+       "portion": "1 slice",
+       "recipeId": 185032,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 527,
+       "name": "Assorted Fresh Berries",
+       "portion": "16 oz",
+       "recipeId": 201056,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 331,
+       "name": "Blueberry Pie",
+       "portion": "1 slice",
+       "recipeId": 505061,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk"
+       ],
+       "calories": 196,
+       "name": "Egg nog",
+       "portion": "7 fl. oz",
+       "recipeId": 232053,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 109,
+       "name": "Fresh Whipped Cinnamon Cream",
+       "portion": "1 fl. oz",
+       "recipeId": 300141,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "calories": 496,
+       "name": "Pecan Pie",
+       "portion": "1 slice",
+       "recipeId": 185017,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 331,
+       "name": "Pumpkin Pie",
+       "portion": "1 slice",
+       "recipeId": 185039,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 24,
+       "name": "Demi-Glace",
+       "portion": "2 fl. oz",
+       "recipeId": 151228,
+       "tags": []
+      }
+     ],
+     "name": "Sides"
+    },
+    {
+     "items": [
+      {
+       "allergens": [],
+       "name": "Assorted Crackers",
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Cheese Selections",
+       "portion": "1 oz",
+       "recipeId": 130220,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 20,
+       "name": "Red Grapes",
+       "portion": "1 oz",
+       "recipeId": 201013,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Cheese Choices"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 670,
+       "name": "Baguette",
+       "portion": "1 loaf",
+       "recipeId": 211050,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 225,
+       "name": "Garlic Olive Oil",
+       "portion": "1 fl. oz",
+       "recipeId": 221078,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 185,
+       "name": "Honey Butter",
+       "portion": "1 oz",
+       "recipeId": 221079,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 152,
+       "name": "Salted Butter",
+       "portion": "1 oz",
+       "recipeId": 221076,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 600,
+       "name": "White Round Country Loaf",
+       "portion": "1 loaf",
+       "recipeId": 211051,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "calories": 1440,
+       "name": "Whole Grain Bread",
+       "portion": "1 loaf",
+       "recipeId": 211152,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bread Choices"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 177,
+       "name": "Creamy Basil Pesto Sauce",
+       "portion": "3 oz",
+       "recipeId": 300054,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 16,
+       "name": "Marinara Sauce",
+       "portion": "1 fl. oz",
+       "recipeId": 153001,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 77,
+       "name": "Protein Plus Spaghetti",
+       "portion": "2 oz",
+       "recipeId": 165005,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 637,
+       "name": "Roasted Vegetable Vegan Ravioli with Garlic",
+       "portion": "8 each",
+       "recipeId": 141051,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Whole Grain Pasta Bar"
     }
    ]
   }

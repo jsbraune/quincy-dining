@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-11-28T21:59:37+00:00",
- "itemCount": 356,
+ "fetchedAt": "2026-12-03T10:58:13+00:00",
+ "itemCount": 357,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -2001,6 +2001,17 @@
        "name": "Italian Cold Cut Grinder",
        "portion": "1 each",
        "recipeId": 301088,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Wheat"
+       ],
+       "calories": 327,
+       "name": "Dino Shaped Chicken Nugget",
+       "portion": "3 oz",
+       "recipeId": 301133,
        "tags": []
       }
      ],

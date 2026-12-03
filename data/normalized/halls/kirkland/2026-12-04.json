@@ -845,8 +845,14 @@
        "tags": []
       },
       {
-       "allergens": [],
+       "allergens": [
+        "Milk",
+        "Wheat"
+       ],
+       "calories": 327,
        "name": "Dino Shaped Chicken Nugget",
+       "portion": "3 oz",
+       "recipeId": 301133,
        "tags": []
       },
       {
