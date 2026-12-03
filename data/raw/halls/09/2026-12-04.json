@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-11-28T17:20:58+00:00",
+ "fetchedAt": "2026-12-03T20:26:35+00:00",
  "itemCount": 177,
  "locationNum": "09",
  "meals": [
@@ -579,7 +579,7 @@
     {
      "items": [
       {
-       "name": "Maple and Apple Bread Pudding"
+       "name": "Orange Cake"
       },
       {
        "name": "Pineapple Soft serve"
@@ -729,6 +729,6 @@
    ]
   }
  ],
- "mealsSha256": "0f5b409f8a90628b9f4659fe1a53c1a85ccaf38bc5c8eac28185b4d117b970b9",
+ "mealsSha256": "637d8ae308029b126686232f746026fad591a745aeea2943c51ec7c1d79e845b",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

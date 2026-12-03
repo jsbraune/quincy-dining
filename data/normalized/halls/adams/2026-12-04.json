@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-11-28T17:20:58+00:00",
+ "fetchedAt": "2026-12-03T20:26:35+00:00",
  "hall": "adams",
  "hallName": "Adams House",
  "itemCount": 177,
@@ -1769,13 +1769,12 @@
         "Eggs",
         "Milk",
         "Soybeans",
-        "Tree Nuts",
         "Wheat"
        ],
-       "calories": 225,
-       "name": "Maple and Apple Bread Pudding",
+       "calories": 300,
+       "name": "Orange Cake",
        "portion": "1 portn",
-       "recipeId": 185450,
+       "recipeId": 300893,
        "tags": [
         "vegetarian"
        ]
