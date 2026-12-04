@@ -1525,7 +1525,7 @@
       },
       {
        "allergens": [],
-       "calories": 438,
+       "calories": 432,
        "name": "Roast Sirloin",
        "portion": "5 oz",
        "recipeId": 71004,
@@ -1562,7 +1562,7 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 188,
+       "calories": 195,
        "name": "Lentil Shepherd's Pie",
        "portion": "8 oz",
        "recipeId": 141071,
@@ -1633,7 +1633,7 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 86,
+       "calories": 91,
        "name": "Glazed Carrots",
        "portion": "4 oz",
        "recipeId": 171031,
@@ -1708,9 +1708,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 104,
+       "calories": 65,
        "name": "Apple Cider",
-       "portion": "8 fl. oz",
+       "portion": "5 fl. oz",
        "recipeId": 232004,
        "tags": [
         "vegan",
@@ -1732,9 +1732,9 @@
       },
       {
        "allergens": [],
-       "calories": 527,
+       "calories": 33,
        "name": "Assorted Fresh Berries",
-       "portion": "16 oz",
+       "portion": "1 oz",
        "recipeId": 201056,
        "tags": [
         "vegan",
@@ -1831,9 +1831,18 @@
     {
      "items": [
       {
-       "allergens": [],
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 50,
        "name": "Assorted Crackers",
-       "tags": []
+       "portion": "1 each",
+       "recipeId": 217014,
+       "tags": [
+        "vegetarian"
+       ]
       },
       {
        "allergens": [
@@ -1960,9 +1969,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 637,
+       "calories": 261,
        "name": "Roasted Vegetable Vegan Ravioli with Garlic",
-       "portion": "8 each",
+       "portion": "3 each",
        "recipeId": 141051,
        "tags": [
         "vegan",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:26:35+00:00",
+ "generatedAt": "2026-12-04T17:41:51+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -1197,6 +1197,18 @@
    "vegan": false,
    "vegetarian": true
   },
+  "130220": {
+   "allergens": [
+    "Milk"
+   ],
+   "ingredients": null,
+   "name": "Cheese Selections",
+   "note": null,
+   "nutrition": {},
+   "portion": "1 oz",
+   "vegan": false,
+   "vegetarian": true
+  },
   "130263": {
    "allergens": [
     "Milk"
@@ -1570,6 +1582,53 @@
    "vegan": true,
    "vegetarian": true
   },
+  "141051": {
+   "allergens": [
+    "Wheat"
+   ],
+   "ingredients": "Vegan Vegetable Ravioli (Pasta Dough Ingredients: Semolina Flour (Durum Wheat, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water. Filling: Roasted Broccoli, Cauliflower, String Beans, Carrots, Roasted Red Bell Peppers, Caramelized Onions (onions, vegetable oil blend), Sweet Corn, Sweet Peas, Panko Bread Crumbs (Unbleached Wheat Flour, Cane Sugar, Yeast, Sea Salt), Salt, White Pepper.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Kosher Salt, Ground White Pepper (White Peppercorns)",
+   "name": "Roasted Vegetable Vegan Ravioli with Garlic",
+   "note": null,
+   "nutrition": {
+    "calories": 261,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.1,
+    "protein_g": 4.7,
+    "sat_fat_g": 2.3,
+    "sodium_mg": 298.7,
+    "sugars_g": 2.5,
+    "total_carb_g": 26.2,
+    "total_fat_g": 15.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "3 each",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "141071": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Potatoes, Diced Tomatoes (Fresh Vine-Ripened California Tomatoes, Tomato Juice, Sea Salt, Calcium Chloride, Naturally Derived Citric Acid.), Lentils with Bayleaf (Water, Lentils (Lentils. MAY CONTAINS TRACES OF WHEAT.), Whole Bay Leaves (Bay Leaves)), Corn (Corn), Green Peas (Green Peas, Salt), Onions (Onions), Organic Soy Milk (Organic Soymilk (Filtered Water, Organic Soybeans), Organic Cane Sugar, Calcium Carbonate, Sea Salt, Natural Flavors, Gellan Gum, Vitamin A Palmitate, Vitamin D2, Riboflavin (Vitamin B2), and Vitamin B12.), Diced Celery, Carrots (Carrots), Garlic (Garlic), Red Burgundy Wine (Wine, Water, Neutral Spirits, Salt, Grape Skin Extract (Color), Tartaric Acid, Citric Acid, Potassium Metabisulfite (Preservative), Potassium Sorbate (Preservative).), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Ground Black Pepper, Kosher Salt",
+   "name": "Lentil Shepherd's Pie",
+   "note": null,
+   "nutrition": {
+    "calories": 195,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 7.1,
+    "protein_g": 7.0,
+    "sat_fat_g": 0.7,
+    "sodium_mg": 200.2,
+    "sugars_g": 6.1,
+    "total_carb_g": 33.4,
+    "total_fat_g": 4.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "8 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "141087": {
    "allergens": [
     "Soybeans"
@@ -1662,6 +1721,30 @@
    "portion": "1 piece",
    "vegan": true,
    "vegetarian": true
+  },
+  "142051": {
+   "allergens": [
+    "Eggs",
+    "Wheat"
+   ],
+   "ingredients": "Shredded Hash Browns (Potatoes, Dextrose, Disodium Dihydrogen Pyrophosphate (Added to Maintain Color), Potassium Sorbate (Added to Maintain Freshness).), Diced Onions (Onions), Cage Free Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As Carrier For Citric Acid. Citric Acid Added to Preserve Color.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Kosher Salt",
+   "name": "Potato Pancakes (Latke)",
+   "note": null,
+   "nutrition": {
+    "calories": 260,
+    "cholesterol_mg": 63.4,
+    "dietary_fiber_g": 2.8,
+    "protein_g": 5.5,
+    "sat_fat_g": 1.3,
+    "sodium_mg": 105.7,
+    "sugars_g": 1.2,
+    "total_carb_g": 32.0,
+    "total_fat_g": 12.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "2 each",
+   "vegan": false,
+   "vegetarian": false
   },
   "142083": {
    "allergens": [
@@ -2364,6 +2447,31 @@
    "vegan": false,
    "vegetarian": false
   },
+  "151228": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Beef Stock (Water, Classic Beef Base (Roasted Beef and Beef Juices, Hydrolyzed Soy, Corn and Wheat Proteins, Salt, Sugar, Beef Stock, Yeast Extract, Maltodextrin, Onion Powder, Caramel Color, Contains less than 2% of Corn Syrup Solids, Disodium Guanylate, Disodium Inosinate, Garlic Powder, Lactic Acid, Natural Flavorings, Thiamine Hydrochloride.)), Diced Onions (Onions), Shallots (Shallots), Tomato Paste (Tomato Paste, Less Than 2% of\" Salt, Citric Acid*. *Naturally Derived.), Cornstarch (Corn Starch), Butter (Cream (milk), salt.), Garlic (Garlic), Italian Parsley (Italian Parsley), Fresh Thyme (Fresh Thyme), Rosemary (Rosemary), Whole Bay Leaves (Bay Leaves)",
+   "name": "Demi-Glace",
+   "note": null,
+   "nutrition": {
+    "calories": 24,
+    "cholesterol_mg": 1.9,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 0.7,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 387.4,
+    "sugars_g": 0.9,
+    "total_carb_g": 3.7,
+    "total_fat_g": 0.8,
+    "trans_fat_g": 0.1
+   },
+   "portion": "2 fl. oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "153005": {
    "allergens": [],
    "ingredients": "Chunky Marinara Sauce (Vine-ripened Fresh Tomatoes, Blend Of ExtraVirgin Olive Oil And Sunflower Oil, Salt, Onions, Black Pepper, Basil, Oregano, Parsley, And Naturally Derived Citric Acid.)",
@@ -2740,6 +2848,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "161034": {
+   "allergens": [],
+   "ingredients": "Sweet Potatoes (Sweet Potatoes)",
+   "name": "Sweet Baked Potatoes",
+   "note": null,
+   "nutrition": {
+    "calories": 138,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 4.5,
+    "protein_g": 2.5,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 49.0,
+    "sugars_g": 10.4,
+    "total_carb_g": 32.2,
+    "total_fat_g": 0.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 half",
+   "vegan": true,
+   "vegetarian": true
+  },
   "161048": {
    "allergens": [],
    "ingredients": "Shredded Hash Browns (Potatoes, Dextrose, Disodium Dihydrogen Pyrophosphate (Added to Maintain Color), Potassium Sorbate (Added to Maintain Freshness).), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Kosher Salt, Ground Black Pepper",
@@ -2963,18 +3092,18 @@
    "name": "Basmati Rice",
    "note": "Bas in the Hindi language means \"aroma\" and Mati means full. Hence Basmati rice is full of aroma.",
    "nutrition": {
-    "calories": 138,
+    "calories": 34,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.5,
-    "protein_g": 2.7,
-    "sat_fat_g": 0.1,
-    "sodium_mg": 1.9,
+    "dietary_fiber_g": 0.1,
+    "protein_g": 0.7,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 0.5,
     "sugars_g": 0.0,
-    "total_carb_g": 30.2,
-    "total_fat_g": 0.2,
+    "total_carb_g": 7.6,
+    "total_fat_g": 0.1,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -3129,6 +3258,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "165005": {
+   "allergens": [
+    "Wheat"
+   ],
+   "ingredients": "Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
+   "name": "Protein Plus Spaghetti",
+   "note": null,
+   "nutrition": {
+    "calories": 77,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 4.1,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 0.0,
+    "sugars_g": 0.8,
+    "total_carb_g": 15.4,
+    "total_fat_g": 0.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "2 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "171004": {
    "allergens": [],
    "ingredients": "Peas & Onions (Green Peas, Pearl Onions and Salt.)",
@@ -3228,6 +3380,29 @@
     "sugars_g": 6.3,
     "total_carb_g": 12.7,
     "total_fat_g": 0.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "171031": {
+   "allergens": [
+    "Milk"
+   ],
+   "ingredients": "Carrot Coins (Carrots), Brown Sugar Glaze for Carrots (Light Brown Sugar (Brown Sugar), Unsalted Butter (Cream (Milk), Natural Flavoring.), Ground Nutmeg (Nutmeg), Ground Cloves (Cloves)), Fresh Chopped Parsley (Parsley (Parsley))",
+   "name": "Glazed Carrots",
+   "note": null,
+   "nutrition": {
+    "calories": 91,
+    "cholesterol_mg": 8.3,
+    "dietary_fiber_g": 2.4,
+    "protein_g": 0.8,
+    "sat_fat_g": 2.2,
+    "sodium_mg": 59.2,
+    "sugars_g": 7.5,
+    "total_carb_g": 15.1,
+    "total_fat_g": 3.5,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -4533,6 +4708,33 @@
    "vegan": false,
    "vegetarian": true
   },
+  "185017": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Pecan Pie (Corn Syrup, Enriched Bleached Flour (Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Eggs, Sugar, Pecans, Vegetable Oil (Palm, Soybean and/or Cottonseed Oils), Margarine [Palm Oil, Water, Soybean Oil, Salt, Mono- And Diglycerides, Artificial Flavor, Annatto (Color), Calcium Disodium Edta (Preservative), Vitamin A Palmitate]. Contains 2% or Less of Each Of The Following: Water, High Fructose Corn Syrup, Salt, Skim Milk, Natural and Artificial Flavor, Baking Powder (Sodium Acid Pyrophosphate, Baking Soda, Corn Starch, Monocalcium Phosphate), Modified Corn Starch, Carrageenan, Mono- And Diglycerides, Polysorbate 60, Sodium Stearoyl Lactylate, Soy Flour.)",
+   "name": "Pecan Pie",
+   "note": null,
+   "nutrition": {
+    "calories": 496,
+    "cholesterol_mg": 76.3,
+    "dietary_fiber_g": 1.9,
+    "protein_g": 4.8,
+    "sat_fat_g": 8.6,
+    "sodium_mg": 495.6,
+    "sugars_g": 23.8,
+    "total_carb_g": 65.8,
+    "total_fat_g": 23.8,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 slice",
+   "vegan": false,
+   "vegetarian": true
+  },
   "185032": {
    "allergens": [
     "Soybeans",
@@ -4550,6 +4752,31 @@
     "sugars_g": 20.0,
     "total_carb_g": 44.0,
     "total_fat_g": 14.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 slice",
+   "vegan": false,
+   "vegetarian": true
+  },
+  "185039": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Pumpkin Pie (Pumpkin, Whole And Nonfat Milk, Corn Syrup, Enriched Flour (Wheat Flour, Niacin, Reduced Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Sugar , Eggs, Palm And Soybean Oils, Contains 2% Or Less Of: Modified Corn Starch, Salt, Cinnamon, Ginger, Nutmeg, Beet Juice (COLOR), Carrageenan , Sodium Tripolyphosphate, Dextrin, Locust Bean Gum, Xanthan Gum Guar Gum, )",
+   "name": "Pumpkin Pie",
+   "note": null,
+   "nutrition": {
+    "calories": 331,
+    "cholesterol_mg": 48.1,
+    "protein_g": 5.3,
+    "sat_fat_g": 5.3,
+    "sodium_mg": 416.9,
+    "sugars_g": 33.1,
+    "total_carb_g": 51.3,
+    "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
    "portion": "1 slice",
@@ -5109,6 +5336,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "201013": {
+   "allergens": [],
+   "ingredients": "Red Grapes",
+   "name": "Red Grapes",
+   "note": null,
+   "nutrition": {
+    "calories": 20,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 0.2,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 0.6,
+    "sugars_g": 4.4,
+    "total_carb_g": 5.1,
+    "total_fat_g": 0.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "201016": {
    "allergens": [],
    "ingredients": "Local Bartlett Pears",
@@ -5246,6 +5494,27 @@
     "total_fat_g": 0.0
    },
    "portion": "1 each",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "201056": {
+   "allergens": [],
+   "ingredients": "Strawberries, Blueberries, Raspberries",
+   "name": "Assorted Fresh Berries",
+   "note": null,
+   "nutrition": {
+    "calories": 33,
+    "cholesterol_mg": 3.1,
+    "dietary_fiber_g": 0.7,
+    "protein_g": 0.5,
+    "sat_fat_g": 0.3,
+    "sodium_mg": 16.3,
+    "sugars_g": 3.0,
+    "total_carb_g": 4.9,
+    "total_fat_g": 1.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -5950,6 +6219,31 @@
    "vegan": true,
    "vegetarian": true
   },
+  "217014": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Distinctive Asst Crackers (Golden Butter Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Butter (Milk), Vegetable Oils (Canola, Sunflower and/or Soybean), Sugar, Organic Evaporated Cane Juice Medium Invert Syrup, Salt, Contains 2 Percent or less of: Malted Barley Flour, Leavening (Baking Soda, Ammonium Bicarbonate, Monocalcium Phosphate) and Enzyme. Harvest Wheat Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Vegetable Oils: (Canola, Sunflower and/or Soybean), Brown Sugar, (Sugar invert sugar Molasses) Defatted Wheat Germ, Whole Wheat Flour, Sugar, Contains 2 % or less of Salt Honey, Oat Fiber, Leavening (Ammonium Bicarbonate, Baking Soda, Monocalcium Phosphate), Malted Barley Flour, Dextrose Soy Lecithin Nonfat Milk Lactose. (Milk) Classic Water Cracker: Unbleached Enriched wheat flour (Flour Niacin , Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin Vitamin B2) Folic Acid) Vegetable Oils (Canola Sunflower and or Soybean). Sugar, Contains 2 percent or less of sat. Oat Fiber, Nonfat Milk)",
+   "name": "Assorted Crackers",
+   "note": null,
+   "nutrition": {
+    "calories": 50,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.2,
+    "protein_g": 0.7,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 86.5,
+    "sugars_g": 0.7,
+    "total_carb_g": 6.1,
+    "total_fat_g": 2.6,
+    "trans_fat_g": 0.1
+   },
+   "portion": "1 each",
+   "vegan": false,
+   "vegetarian": true
+  },
   "22045": {
    "allergens": [
     "Soybeans",
@@ -6199,18 +6493,18 @@
    "name": "Apple Cider",
    "note": null,
    "nutrition": {
-    "calories": 104,
+    "calories": 65,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.5,
-    "protein_g": 0.2,
-    "sat_fat_g": 0.1,
-    "sodium_mg": 9.1,
-    "sugars_g": 21.8,
-    "total_carb_g": 25.6,
-    "total_fat_g": 0.3,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 0.1,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 5.7,
+    "sugars_g": 13.6,
+    "total_carb_g": 16.0,
+    "total_fat_g": 0.2,
     "trans_fat_g": 0.0
    },
-   "portion": "8 fl. oz",
+   "portion": "5 fl. oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -6255,6 +6549,29 @@
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "232053": {
+   "allergens": [
+    "Eggs",
+    "Milk"
+   ],
+   "ingredients": "Egg Nog",
+   "name": "Egg nog",
+   "note": null,
+   "nutrition": {
+    "calories": 196,
+    "cholesterol_mg": 131.1,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 10.1,
+    "sat_fat_g": 5.8,
+    "sodium_mg": 120.0,
+    "sugars_g": 17.9,
+    "total_carb_g": 17.9,
+    "total_fat_g": 9.3
+   },
+   "portion": "7 fl. oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -6366,18 +6683,18 @@
    "name": "Makhni Dal",
    "note": null,
    "nutrition": {
-    "calories": 72,
+    "calories": 18,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 4.0,
-    "protein_g": 4.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 1.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 319.4,
-    "sugars_g": 0.8,
-    "total_carb_g": 9.6,
-    "total_fat_g": 2.0,
+    "sodium_mg": 79.9,
+    "sugars_g": 0.2,
+    "total_carb_g": 2.4,
+    "total_fat_g": 0.5,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -7068,6 +7385,29 @@
    "portion": "1 each",
    "vegan": false,
    "vegetarian": false
+  },
+  "300141": {
+   "allergens": [
+    "Milk"
+   ],
+   "ingredients": "Heavy Cream (Cream, Carrageenan, and Mono & Diglycerides.), Fine Granulated Sugar (Sugar), Ground Cinnamon (Ground Cinnamon Bark)",
+   "name": "Fresh Whipped Cinnamon Cream",
+   "note": null,
+   "nutrition": {
+    "calories": 109,
+    "cholesterol_mg": 40.8,
+    "dietary_fiber_g": 0.1,
+    "protein_g": 0.6,
+    "sat_fat_g": 6.9,
+    "sodium_mg": 11.3,
+    "sugars_g": 1.6,
+    "total_carb_g": 2.5,
+    "total_fat_g": 11.0,
+    "trans_fat_g": 0.3
+   },
+   "portion": "1 fl. oz",
+   "vegan": false,
+   "vegetarian": true
   },
   "300145": {
    "allergens": [],
@@ -8010,6 +8350,31 @@
    },
    "portion": "4 oz",
    "vegan": true,
+   "vegetarian": true
+  },
+  "300418": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Vegetable Stock (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Herb Seasoned Stuffing (MADE FROM: Enriched Wheat Flour (Flour, Niacin, Reduced Iron , Thiamine Monotriate, Riboflavin, Folic Acid), Whole Wheat Flour, Salt, Sugar, Contains 2% or Less of : Yeast, Vegetable Oils (Canola and/or Sunflower and /or Palm), Molasses, Spices, Celery, Onion Powder, Calcium Propionate To Extend Freshness Rosemary Extract And Ascorbic Acid To Protect Flavor, Malted Barley Flour, Soy Lecithin .CONTAINS: WHEAT, SOY.), Shallots (Shallots), Onions (Onions), Unsalted Butter (Cream (Milk), Natural Flavoring.), Italian Parsley (Italian Parsley), Sage (Sage)",
+   "name": "Sage & Onion Stuffing",
+   "note": null,
+   "nutrition": {
+    "calories": 103,
+    "cholesterol_mg": 4.8,
+    "dietary_fiber_g": 1.1,
+    "protein_g": 2.5,
+    "sat_fat_g": 1.4,
+    "sodium_mg": 370.6,
+    "sugars_g": 2.7,
+    "total_carb_g": 17.3,
+    "total_fat_g": 2.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
+   "vegan": false,
    "vegetarian": true
   },
   "300419": {
@@ -9369,6 +9734,30 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300655": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.), Organic Soy Milk (Organic Soymilk (Filtered Water, Organic Soybeans), Organic Cane Sugar, Calcium Carbonate, Sea Salt, Natural Flavors, Gellan Gum, Vitamin A Palmitate, Vitamin D2, Riboflavin (Vitamin B2), and Vitamin B12.), Vegan Cheddar Shredded Cheese (Cheddar-style Cheese (filtered Water, Modified Potato Starch, Palm Oil, Sunflower Oil, Sea Salt, Cellulose Gum, Tapioca Starch, Yeast Extract, Cellulose Gel, Konjac Powder [thickener], Cultured Dextrose, Citric Acid, Locust Bean Gum, Natural Flavors, Annatto [color], Paprika Extract [color], Probiotic Cultures [bacillus Subtilis]), Powdered Cellulose (to Prevent Caking)), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Scallions (Fresh Scallions), Yeast Flakes (Inactive Dry Yeast, Pyridoxine Hydrochloride (Vitamin B6), Thiamin Hydrochloride (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid (Vitamin B9), Vitamin B12.), Onion Powder (Onion, silicon dioxide (anti-caking agent) MAY CONTAIN NATURALLY OCCURRING SULFUR COMPOUNDS.), Ground Cayenne Pepper (Dried Chilies), Scallions (Scallions), Black Peppercorn (Black Peppercorns), Kosher Salt",
+   "name": "Vegan Protein Plus Macaroni & Cheese",
+   "note": null,
+   "nutrition": {
+    "calories": 364,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 6.9,
+    "protein_g": 14.1,
+    "sat_fat_g": 1.2,
+    "sodium_mg": 153.9,
+    "sugars_g": 3.5,
+    "total_carb_g": 45.4,
+    "total_fat_g": 15.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300677": {
    "allergens": [
     "Wheat"
@@ -9377,18 +9766,18 @@
    "name": "Herbed Gravy",
    "note": null,
    "nutrition": {
-    "calories": 67,
-    "cholesterol_mg": 0.2,
-    "dietary_fiber_g": 0.1,
-    "protein_g": 0.5,
-    "sat_fat_g": 0.4,
-    "sodium_mg": 336.1,
-    "sugars_g": 0.5,
-    "total_carb_g": 4.2,
-    "total_fat_g": 5.1,
+    "calories": 134,
+    "cholesterol_mg": 0.5,
+    "dietary_fiber_g": 0.2,
+    "protein_g": 0.9,
+    "sat_fat_g": 0.8,
+    "sodium_mg": 672.3,
+    "sugars_g": 1.0,
+    "total_carb_g": 8.4,
+    "total_fat_g": 10.2,
     "trans_fat_g": 0.0
    },
-   "portion": "2 fl. oz",
+   "portion": "4 fl. oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -9872,6 +10261,27 @@
    "portion": "8 oz",
    "vegan": false,
    "vegetarian": false
+  },
+  "300844": {
+   "allergens": [],
+   "ingredients": "Chunky Marinara Sauce (Vine-ripened Fresh Tomatoes, Blend Of ExtraVirgin Olive Oil And Sunflower Oil, Salt, Onions, Black Pepper, Basil, Oregano, Parsley, And Naturally Derived Citric Acid.)",
+   "name": "Marinara Sauce",
+   "note": null,
+   "nutrition": {
+    "calories": 64,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.7,
+    "protein_g": 1.8,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 480.8,
+    "sugars_g": 0.0,
+    "total_carb_g": 9.1,
+    "total_fat_g": 3.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
   },
   "300848": {
    "allergens": [
@@ -12497,6 +12907,32 @@
    "vegan": false,
    "vegetarian": false
   },
+  "301134": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Banana Pudding (Whole Milk (Whole Milk, Vitamin D), Sugar, Water, Banana Puree (Banana, Citric Acid, Ascorbic Acid), Heavy Cream (Cream milk], Fat Free Milk), Modified Corn Starch, Bleached Wheat Flour Enriched (Bleached Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Salt, Yellow 5 (Water, Propylene Glycol, Yellow 5, Citric Acid, Phosphoric Acid, Sodium Benzoate), Potassium Sorbate (Preservative), Annatto Extract (Soybean Oil, Mono And Diglycerides), Natural And Artificial Vanilla Flavor.), Heavy Cream (Cream, Carrageenan, and Mono & Diglycerides.), Vanilla Wafer (Enriched Flour (Wheat Flour, Niacin, Reduced Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Sugar, Vegetable Oil (Palm Oil, Soybean Oil), Contains Less Than 2% Of Salt, Soy Lecithin, Baking Soda, Artificial Flavors, Eggs, Dried Whey.), Bananas, Powdered Sugar (Sugar, Corn Starch.)",
+   "name": "Banana Pudding",
+   "note": null,
+   "nutrition": {
+    "calories": 548,
+    "cholesterol_mg": 89.8,
+    "dietary_fiber_g": 0.9,
+    "protein_g": 4.0,
+    "sat_fat_g": 15.5,
+    "sodium_mg": 253.3,
+    "sugars_g": 24.8,
+    "total_carb_g": 68.3,
+    "total_fat_g": 27.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": true
+  },
   "31003": {
    "allergens": [
     "Wheat"
@@ -12817,6 +13253,31 @@
    "portion": "4 oz",
    "vegan": false,
    "vegetarian": true
+  },
+  "440064": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Flour Pressed 8\" Tortilla (Bleached Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Blend Of Vegetable Oils (Soybean Oil, Hydrogenated Cottonseed Oil), Contains 2% Or Less Of The Following: Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate), Salt, Tortilla Premix [Mono-and Diglycerides, Guar Gum, Dextrose, Cellulose Gum, Enzyme Blend (Salt, Wheat Starch, Enzyme (s))], Sugar, Calcium Propionate (Preservative), Vital Wheat Gluten, Fumaric Acid, Potassium Sorbate (Preservative), Sodium Metabisulfite.), Monterey Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme, Annatto Color), Potato Starch, Corn Starch, Dextrose, Calcium Sulfate, Enzyme. *Produced With Bio Engineered Ingredients*), Chicken Breast (Chicken Breast (H) (Chicken), Rotisserie Spice (Salt, Onion, Spices, Paprika, Garlic, and Citric Acid), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil)), Scallions (Scallions)",
+   "name": "Chicken Quesadilla",
+   "note": null,
+   "nutrition": {
+    "calories": 245,
+    "cholesterol_mg": 27.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 10.6,
+    "sat_fat_g": 6.1,
+    "sodium_mg": 532.3,
+    "sugars_g": 1.0,
+    "total_carb_g": 22.0,
+    "total_fat_g": 12.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
   },
   "444090": {
    "allergens": [
@@ -13253,6 +13714,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "503014": {
+   "allergens": [],
+   "ingredients": "Turkey Breast, Ground Black Pepper, Kosher Salt",
+   "name": "Roast Turkey Breast",
+   "note": "Roasting is a dry, slow-cooking method that allows the skin to brown while the interior remains moist.",
+   "nutrition": {
+    "calories": 192,
+    "cholesterol_mg": 93.6,
+    "dietary_fiber_g": 0.8,
+    "protein_g": 23.0,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 2222.7,
+    "sugars_g": 6.8,
+    "total_carb_g": 13.4,
+    "total_fat_g": 5.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "503020": {
    "allergens": [
     "Soybeans"
@@ -13638,6 +14120,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "1 portn",
+   "vegan": false,
+   "vegetarian": true
+  },
+  "505061": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Blueberry Pie (Blueberries, Enriched Flour (Wheat Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Vegetable Oil (Palm, Soybean And/Or Cottonseed Oils), Corn Syrup, High Fructose Corn Syrup, Modified Corn Starch, Sugar. Contains 2% or Less of Each of the Following: Salt, Citric Acid, White Grape Juice Concentrate Soy Flour.)",
+   "name": "Blueberry Pie",
+   "note": null,
+   "nutrition": {
+    "calories": 331,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 3.0,
+    "sat_fat_g": 6.0,
+    "sodium_mg": 300.9,
+    "sugars_g": 19.1,
+    "total_carb_g": 52.2,
+    "total_fat_g": 12.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 slice",
    "vegan": false,
    "vegetarian": true
   },
@@ -14553,6 +15059,27 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "71004": {
+   "allergens": [],
+   "ingredients": "Sirloin Strips, Garlic Chopped in Oil (Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil)), Kosher Salt, Ground Black Pepper",
+   "name": "Roast Sirloin",
+   "note": null,
+   "nutrition": {
+    "calories": 432,
+    "cholesterol_mg": 150.4,
+    "dietary_fiber_g": 0.6,
+    "protein_g": 53.0,
+    "sat_fat_g": 6.4,
+    "sodium_mg": 436.5,
+    "sugars_g": 0.2,
+    "total_carb_g": 7.6,
+    "total_fat_g": 21.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
    "vegan": false,
    "vegetarian": false
   },
