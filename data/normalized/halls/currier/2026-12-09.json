@@ -1,9 +1,9 @@
 {
  "date": "2026-12-09",
- "fetchedAt": "2026-12-03T10:58:21+00:00",
+ "fetchedAt": "2026-12-05T17:44:03+00:00",
  "hall": "currier",
  "hallName": "Currier House",
- "itemCount": 165,
+ "itemCount": 164,
  "locationNum": "38",
  "meals": [
   {
@@ -876,18 +876,6 @@
        "name": "Arroz Con Pollo",
        "portion": "8 oz",
        "recipeId": 112012,
-       "tags": []
-      },
-      {
-       "allergens": [
-        "Milk",
-        "Soybeans",
-        "Wheat"
-       ],
-       "calories": 335,
-       "name": "Cuban Pork Sandwich",
-       "portion": "1 each",
-       "recipeId": 400086,
        "tags": []
       },
       {

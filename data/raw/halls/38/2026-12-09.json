@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
- "fetchedAt": "2026-12-03T10:58:21+00:00",
- "itemCount": 165,
+ "fetchedAt": "2026-12-05T17:44:03+00:00",
+ "itemCount": 164,
  "locationNum": "38",
  "meals": [
   {
@@ -273,9 +273,6 @@
      "items": [
       {
        "name": "Arroz Con Pollo"
-      },
-      {
-       "name": "Cuban Pork Sandwich"
       },
       {
        "name": "Dino Shaped Chicken Nugget"
@@ -693,6 +690,6 @@
    ]
   }
  ],
- "mealsSha256": "d2e83fb8108435d0a2fc26cc91a59f0a1b8ac97914f4c1bfc26ff65e3149b0b1",
+ "mealsSha256": "fa94df015d61324603de506c2e01d055b5fe6028f00157bca9688e98a6903a58",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }
