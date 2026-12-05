@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "fetchedAt": "2026-12-04T17:41:45+00:00",
- "itemCount": 396,
+ "fetchedAt": "2026-12-05T02:18:13+00:00",
+ "itemCount": 399,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -3542,6 +3542,30 @@
        "tags": [
         "halal"
        ]
+      },
+      {
+       "allergens": [
+        "Fish"
+       ],
+       "calories": 202,
+       "name": "Citrus Glazed Salmon",
+       "portion": "4 oz",
+       "recipeId": 300428,
+       "tags": [
+        "halal"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 64,
+       "name": "Marinara Sauce",
+       "portion": "4 oz",
+       "recipeId": 300844,
+       "tags": [
+        "vegan",
+        "vegetarian",
+        "halal"
+       ]
       }
      ],
      "name": "Halal"
@@ -4136,7 +4160,8 @@
        "recipeId": 300844,
        "tags": [
         "vegan",
-        "vegetarian"
+        "vegetarian",
+        "halal"
        ]
       },
       {
@@ -4960,6 +4985,23 @@
       }
      ],
      "name": "Bread Choices"
+    },
+    {
+     "categoryId": null,
+     "items": [
+      {
+       "allergens": [
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 207,
+       "name": "Honey-Ginger Salmon",
+       "portion": "6 oz",
+       "recipeId": 121031,
+       "tags": []
+      }
+     ],
+     "name": "Other"
     }
    ]
   }

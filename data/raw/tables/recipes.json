@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T17:41:45+00:00",
+ "fetchedAt": "2026-12-05T02:18:13+00:00",
  "rows": [
   {
    "allergens": [
@@ -98968,11 +98968,11 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 291,
-   "calories_from_fat": 71,
+   "calories": 194,
+   "calories_from_fat": 48,
    "cholesterol": {
-    "amount": "60.8mg",
-    "percent": 20.0
+    "amount": "40.5mg",
+    "percent": 14.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -98982,28 +98982,28 @@
    "ingredients": "Chicken Tenders Breaded (H) GF (Containing Up To 15% Solution Of Water, Corn Starch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered With: Water, Rice Flour, Corn Starch, Yellow Corn Flour, Dextrose, Salt, Leavening (cream Of Tartar, Baking Soda), Spice, Sunflower Oil, Guar Gum. Predusted With: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
    "name": "Halal Chicken Tenders",
    "protein": {
-    "amount": "25.8g",
-    "percent": 51.0
+    "amount": "17.2g",
+    "percent": 34.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "1g",
+    "percent": 5.0
    },
-   "serving_size": "6 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "440.4mg",
-    "percent": 19.0
+    "amount": "293.6mg",
+    "percent": 13.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "30.4g",
-    "percent": 11.0
+    "amount": "20.3g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "7.9g",
-    "percent": 10.0
+    "amount": "5.3g",
+    "percent": 7.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -135711,6 +135711,55 @@
   },
   {
    "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "calories": 480,
+   "calories_from_fat": 104,
+   "cholesterol": {
+    "amount": "132.9mg",
+    "percent": 44.0
+   },
+   "dietary_fiber": {
+    "amount": "0.8g",
+    "percent": 3.0
+   },
+   "id": 301131,
+   "information": null,
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Orange Ginger Sauce (Sugar, Water, Vinegar, Soy Sauce (Water, Wheat, Soybeans, Salt & Sodium Benzoate), Ginger Puree (Ginger, Water, Citric Acid, Potassium Sorbate), Soybean Oil, Dried Orange Peel, Xanthan Gum, Spice, Sodium Benzoate as preservative.), Cornstarch (Corn Starch), Whole Hulled Sesame Seeds (Sesame Seeds), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Orange Ginger Halal Chicken",
+   "protein": {
+    "amount": "28.7g",
+    "percent": 56.0
+   },
+   "sat_fat": {
+    "amount": "1.5g",
+    "percent": 7.0
+   },
+   "serving_size": "5 oz",
+   "sodium": {
+    "amount": "382.6mg",
+    "percent": 17.0
+   },
+   "sugars": {
+    "amount": "22.7g"
+   },
+   "total_carb": {
+    "amount": "63.6g",
+    "percent": 23.0
+   },
+   "total_fat": {
+    "amount": "11.5g",
+    "percent": 15.0
+   },
+   "trans_fat": {
+    "amount": "0g"
+   },
+   "vegan": false,
+   "vegetarian": false
+  },
+  {
+   "allergens": [
     "Milk",
     "Soybeans",
     "Wheat"
@@ -145197,36 +145246,36 @@
   },
   {
    "allergens": [],
-   "calories": 54,
+   "calories": 108,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "0.6g",
+    "percent": 2.0
    },
    "id": 444209,
    "information": null,
    "ingredients": "Water, Premium Brown Jasmine Rice",
    "name": "Jasmine Rice",
    "protein": {
-    "amount": "1g",
-    "percent": 2.0
+    "amount": "1.9g",
+    "percent": 4.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "4.7mg"
+    "amount": "9.5mg"
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "11.4g",
-    "percent": 4.0
+    "amount": "22.8g",
+    "percent": 8.0
    },
    "total_fat": {
     "amount": "0g"
@@ -146592,7 +146641,7 @@
   },
   {
    "allergens": [],
-   "calories": 60,
+   "calories": 30,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
@@ -146605,13 +146654,13 @@
    "ingredients": "Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)",
    "name": "Jasmine Rice",
    "protein": {
-    "amount": "1g",
-    "percent": 2.0
+    "amount": "0.5g",
+    "percent": 1.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "1 oz",
    "sodium": {
     "amount": "0mg"
    },
@@ -146619,8 +146668,8 @@
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "14.1g",
-    "percent": 5.0
+    "amount": "7g",
+    "percent": 3.0
    },
    "total_fat": {
     "amount": "0g"
@@ -190578,6 +190627,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "57d448036c14d0fb3a0890f3770950bb122fd549e9c8c4c9a877a391fc9e2371",
+ "sha256": "15c41163471a59a91b8dd579a18b0468d6fb6fc66115bb5c26e92027dfc620be",
  "table": "recipes"
 }

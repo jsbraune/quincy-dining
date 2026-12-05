@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:17:25+00:00",
+ "generatedAt": "2026-12-05T02:18:18+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -893,6 +893,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "121031": {
+   "allergens": [
+    "Fish",
+    "Soybeans"
+   ],
+   "ingredients": "Salmon, Orange Juice (Concentrated Orange Juice, Water, Natural Flavors< Citric Acid, Pectin, Acorbic Acid (Vitamin C), Stevia leaf Extract, Magnesium Phosphate, Beta Carotene (for color) Niacinamide (Vitamin B3) Thiamin Hydrochloride (Vitamin B1) Pyridoxine, Hydrochloride (Vitamin B6)), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), White Clover Honey (Honey), Garlic Powder (Garlic. MAY CONTAIN NATURALLY OCCURRING SULFUR COMPOUNDS.), Ground Ginger (Dried Ginger.), Black Sesame Seeds (Black Sesame Seeds), Whole Hulled Sesame Seeds (Sesame Seeds), Cilantro (Cilantro)",
+   "name": "Honey-Ginger Salmon",
+   "note": null,
+   "nutrition": {
+    "calories": 207,
+    "cholesterol_mg": 62.4,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 24.0,
+    "sat_fat_g": 1.2,
+    "sodium_mg": 899.7,
+    "sugars_g": 3.2,
+    "total_carb_g": 9.8,
+    "total_fat_g": 7.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -8398,6 +8422,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300428": {
+   "allergens": [
+    "Fish"
+   ],
+   "ingredients": "Salmon, Fine Granulated Sugar (Sugar), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Lemons (LEMONS), Orange Juice (Water, Orange Juice (Concentrated Orange Juice, Water, Natural Flavors< Citric Acid, Pectin, Acorbic Acid (Vitamin C), Stevia leaf Extract, Magnesium Phosphate, Beta Carotene (for color) Niacinamide (Vitamin B3) Thiamin Hydrochloride (Vitamin B1) Pyridoxine, Hydrochloride (Vitamin B6))), Red Grapefruit (Grapefruit), Oranges (Orange), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Italian Parsley (Italian Parsley), Fresh Thyme (Fresh Thyme), Kosher Salt, Tarragon, Ground White Pepper (White Peppercorns)",
+   "name": "Citrus Glazed Salmon",
+   "note": null,
+   "nutrition": {
+    "calories": 202,
+    "cholesterol_mg": 62.4,
+    "dietary_fiber_g": 0.4,
+    "protein_g": 22.7,
+    "sat_fat_g": 1.4,
+    "sodium_mg": 167.8,
+    "sugars_g": 5.1,
+    "total_carb_g": 6.3,
+    "total_fat_g": 9.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "300430": {
    "allergens": [
     "Soybeans"
@@ -12855,6 +12902,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301131": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Orange Ginger Sauce (Sugar, Water, Vinegar, Soy Sauce (Water, Wheat, Soybeans, Salt & Sodium Benzoate), Ginger Puree (Ginger, Water, Citric Acid, Potassium Sorbate), Soybean Oil, Dried Orange Peel, Xanthan Gum, Spice, Sodium Benzoate as preservative.), Cornstarch (Corn Starch), Whole Hulled Sesame Seeds (Sesame Seeds), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Orange Ginger Halal Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 480,
+    "cholesterol_mg": 132.9,
+    "dietary_fiber_g": 0.8,
+    "protein_g": 28.7,
+    "sat_fat_g": 1.5,
+    "sodium_mg": 382.6,
+    "sugars_g": 22.7,
+    "total_carb_g": 63.6,
+    "total_fat_g": 11.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
    "vegan": false,
    "vegetarian": false
   },
