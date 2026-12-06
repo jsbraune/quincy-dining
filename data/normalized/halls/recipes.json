@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T01:32:25+00:00",
+ "generatedAt": "2026-12-06T17:39:30+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -13592,6 +13592,30 @@
    "portion": "3 each",
    "vegan": false,
    "vegetarian": true
+  },
+  "301128": {
+   "allergens": [
+    "Milk",
+    "Soybeans"
+   ],
+   "ingredients": "Golden Nugget Tater Tot (Potatoes, Vegetable Oil (Contains one or more of the following Oils: Canola, Soybean, Cottonseed, Sunflower, Corn, ), Contains 2% or less of Dextrose, Natural Flavor, Salt, Sodium Acid Pyrophosphate added to maintain color.), Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Onions (Onions), Neufch\u00e2tel cheese (Pasteurized Cultured Milk and Cream, Sal, t Caron Bean Gum, Cheese Cultures.), Hot Sauce (Aged Cayenne Red Peppers, Distilled Vinegar, Water, Salt & Garlic Powder), Bleu Crumbles Cheese (Blue Cheese (Cultured Milk, salt Enzymes, Penicillium Roquefort), Potato Starch to prevent caking)), Butter (Cream (milk), salt.), Scallions (Fresh Scallions), Ranch Dry Dressing Hidden Valley (Salt, Monosodium Glutamate, Garlic*, Modified Corn Starch, Spices, Onion*, Maltodextrin, Less Than 2% of: Natural Flavor, Guar Gum, Calcium Stearate. *Dried. Contains: Milk, Soy)",
+   "name": "Buffalo Halal Chicken Tots",
+   "note": null,
+   "nutrition": {
+    "calories": 311,
+    "cholesterol_mg": 96.4,
+    "dietary_fiber_g": 0.4,
+    "protein_g": 18.7,
+    "sat_fat_g": 6.7,
+    "sodium_mg": 795.6,
+    "sugars_g": 2.5,
+    "total_carb_g": 18.1,
+    "total_fat_g": 18.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "8 oz",
+   "vegan": false,
+   "vegetarian": false
   },
   "301132": {
    "allergens": [
