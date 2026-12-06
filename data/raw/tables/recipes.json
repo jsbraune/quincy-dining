@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T02:18:13+00:00",
+ "fetchedAt": "2026-12-06T22:12:27+00:00",
  "rows": [
   {
    "allergens": [
@@ -1887,21 +1887,21 @@
   },
   {
    "allergens": [],
-   "calories": 70,
-   "calories_from_fat": 5,
+   "calories": 127,
+   "calories_from_fat": 49,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2g",
-    "percent": 7.0
+    "amount": "0.9g",
+    "percent": 3.0
    },
    "id": 10052,
    "information": null,
-   "ingredients": "Sweet Potato & Kale Soup (Vegetable Stock, Vegetable Base Carrots Tomatoes, Onions, Potatoes, Garlic, sea Salt, Dextrose, cane Sugar, Canola Oil, Spices, Turmeric Sweet Potatoes, kidney Beans, Sea Salt, Kombu Seaweed, kale Celery, Carrots, Red Bell Pepper, Tomato Paste, Citric Acid, Corn Starch, Grape Vinegar, Sugar, Basil, spices.)",
-   "name": "Sweet Potato & Kale Soup",
+   "ingredients": "Sweet Potato Chipotle Soup (Water, Sweet Potatoes, Onions, Carrots, Olive Oil, Cilantro, Sea Salt, Sesame Oil, Rice Starch, Mustard Flour, Chipotle Powder, Dried Dill, White Pepper.)",
+   "name": "Sweet Potato Chipolte Soup",
    "protein": {
-    "amount": "2g",
+    "amount": "1.8g",
     "percent": 4.0
    },
    "sat_fat": {
@@ -1909,19 +1909,19 @@
    },
    "serving_size": "8 oz",
    "sodium": {
-    "amount": "799.3mg",
-    "percent": 35.0
+    "amount": "535.2mg",
+    "percent": 23.0
    },
    "sugars": {
-    "amount": "4g"
+    "amount": "6.4g"
    },
    "total_carb": {
-    "amount": "15g",
-    "percent": 5.0
+    "amount": "19.1g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "0.5g",
-    "percent": 1.0
+    "amount": "5.4g",
+    "percent": 7.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -22367,7 +22367,7 @@
    "name": "Chefs Choice",
    "protein": null,
    "sat_fat": null,
-   "serving_size": "4 each",
+   "serving_size": "1 each",
    "sodium": null,
    "sugars": null,
    "total_carb": null,
@@ -71316,14 +71316,14 @@
   },
   {
    "allergens": [],
-   "calories": 32,
-   "calories_from_fat": 1,
+   "calories": 81,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.5g",
-    "percent": 9.0
+    "amount": "6.3g",
+    "percent": 22.0
    },
    "id": 204010,
    "information": null,
@@ -71335,17 +71335,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "5 oz",
    "sodium": {
-    "amount": "1.7mg"
+    "amount": "4.3mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "7.9g",
-    "percent": 3.0
+    "amount": "19.6g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "0.1g"
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -190627,6 +190627,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "15c41163471a59a91b8dd579a18b0468d6fb6fc66115bb5c26e92027dfc620be",
+ "sha256": "9739e9dd7ba734add04db289b2e719ea325e0fff617149d2c6f081eb2039586f",
  "table": "recipes"
 }
