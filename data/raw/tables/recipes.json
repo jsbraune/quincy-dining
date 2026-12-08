@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T22:27:50+00:00",
+ "fetchedAt": "2026-12-08T03:56:55+00:00",
  "rows": [
   {
    "allergens": [
@@ -21808,11 +21808,11 @@
   },
   {
    "allergens": [],
-   "calories": 80,
-   "calories_from_fat": 45,
+   "calories": 160,
+   "calories_from_fat": 90,
    "cholesterol": {
-    "amount": "35mg",
-    "percent": 12.0
+    "amount": "70mg",
+    "percent": 23.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -21822,28 +21822,28 @@
    "ingredients": "Four Pepper Chicken Sausage (Chicken, Water, Salt, Potato Starch, Sugar, Spices, Dried Parsley, Made with Calcium Alginate Casing)",
    "name": "Chicken Sausage",
    "protein": {
-    "amount": "6g",
-    "percent": 12.0
+    "amount": "12g",
+    "percent": 24.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "3g",
+    "percent": 14.0
    },
-   "serving_size": "1 each",
+   "serving_size": "2 each",
    "sodium": {
-    "amount": "240mg",
-    "percent": 10.0
+    "amount": "480mg",
+    "percent": 21.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "2g",
+    "amount": "4g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "5g",
-    "percent": 6.0
+    "amount": "10g",
+    "percent": 13.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -39937,42 +39937,42 @@
   },
   {
    "allergens": [],
-   "calories": 143,
-   "calories_from_fat": 58,
+   "calories": 36,
+   "calories_from_fat": 15,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "6.7g",
-    "percent": 24.0
+    "amount": "1.7g",
+    "percent": 6.0
    },
    "id": 144044,
    "information": null,
    "ingredients": "Kidney Beans (Prepared Kidney Beans, Water, Sugar, Dextrose, Salt, Calcium Chloride (Firming Agent) , and Disodium EDTA (To Promote Color Retention).), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Kosher Salt, Ground Black Pepper, Fresh Thyme (Fresh Thyme), Parsley (Parsley)",
    "name": "Seasoned Red Beans",
    "protein": {
-    "amount": "5.8g",
-    "percent": 11.0
+    "amount": "1.5g",
+    "percent": 3.0
    },
    "sat_fat": {
-    "amount": "0.5g",
-    "percent": 2.0
+    "amount": "0.1g",
+    "percent": 1.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "289.4mg",
-    "percent": 13.0
+    "amount": "72.3mg",
+    "percent": 3.0
    },
    "sugars": {
-    "amount": "2.5g"
+    "amount": "0.6g"
    },
    "total_carb": {
-    "amount": "18.4g",
-    "percent": 7.0
+    "amount": "4.6g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "6.4g",
-    "percent": 8.0
+    "amount": "1.6g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -71316,14 +71316,14 @@
   },
   {
    "allergens": [],
-   "calories": 49,
-   "calories_from_fat": 1,
+   "calories": 81,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.8g",
-    "percent": 13.0
+    "amount": "6.3g",
+    "percent": 22.0
    },
    "id": 204010,
    "information": null,
@@ -71335,17 +71335,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "3 oz",
+   "serving_size": "5 oz",
    "sodium": {
-    "amount": "2.6mg"
+    "amount": "4.3mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "11.8g",
-    "percent": 4.0
+    "amount": "19.6g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "0.1g"
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -102307,8 +102307,7 @@
    "calories": 108,
    "calories_from_fat": 17,
    "cholesterol": {
-    "amount": "0mg",
-    "percent": 0.0
+    "amount": "0mg"
    },
    "dietary_fiber": {
     "amount": "3.1g",
@@ -190673,6 +190672,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "515c6d8f822094b1d76bd780a02b0aeb7240574be8433d625152636e3217641d",
+ "sha256": "07f40a12b2677d6faeaa2f8fe5eb5dea3540210f7368317cb93d9aea1d69b07c",
  "table": "recipes"
 }

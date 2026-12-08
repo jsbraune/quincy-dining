@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:27:55+00:00",
+ "generatedAt": "2026-12-08T03:57:04+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -815,6 +815,30 @@
     "total_carb_g": 0.0,
     "total_fat_g": 5.8,
     "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "111394": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Stir Fry Sauce (Water, Sugar, Soy Sauce (Water, Salt, Soybeans, Wheat Flour), Salt, Modified Corn Starch, Yeast Extract (Yeast Extract, Salt, Water), Caramel Color, Natural and Artificial Mushroom Favor (Natural Flavoring, Artificial Flavoring, Salt, Disodium 5'-Inosinate and Disodium 5'-Guanylate as Flavor Enhancers). Contains Soybeans, Wheat.), Emerald Veggies (Broccoli Florets (Broccoli), Celery (Celery), Sliced Mushrooms (Mushrooms), Onions (Onions), Carrot Coins (Carrots)), Green Beans (Green Beans), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.)",
+   "name": "Halal Chicken Stir-Fry",
+   "note": null,
+   "nutrition": {
+    "calories": 104,
+    "cholesterol_mg": 70.9,
+    "dietary_fiber_g": 0.7,
+    "protein_g": 15.8,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 1731.3,
+    "sugars_g": 10.4,
+    "total_carb_g": 12.8,
+    "total_fat_g": 3.4,
+    "trans_fat_g": 0.2
    },
    "portion": "4 oz",
    "vegan": false,
@@ -2199,18 +2223,18 @@
    "name": "Seasoned Red Beans",
    "note": null,
    "nutrition": {
-    "calories": 143,
+    "calories": 36,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 6.7,
-    "protein_g": 5.8,
-    "sat_fat_g": 0.5,
-    "sodium_mg": 289.4,
-    "sugars_g": 2.5,
-    "total_carb_g": 18.4,
-    "total_fat_g": 6.4,
+    "dietary_fiber_g": 1.7,
+    "protein_g": 1.5,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 72.3,
+    "sugars_g": 0.6,
+    "total_carb_g": 4.6,
+    "total_fat_g": 1.6,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -3668,6 +3692,27 @@
     "trans_fat_g": 0.0
    },
    "portion": "2 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "171086": {
+   "allergens": [],
+   "ingredients": "Stir Fry Vegetables (Ingredients: Broccoli, Zucchini, Summer Squash, Celery, Carrots and Red Pepper), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "name": "Saute Portsmouth Vegetable Medley",
+   "note": null,
+   "nutrition": {
+    "calories": 83,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 2.0,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 93.1,
+    "sugars_g": 3.0,
+    "total_carb_g": 5.0,
+    "total_fat_g": 6.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -5706,17 +5751,17 @@
    "name": "Blueberries",
    "note": null,
    "nutrition": {
-    "calories": 49,
+    "calories": 81,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 3.8,
+    "dietary_fiber_g": 6.3,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 2.6,
-    "total_carb_g": 11.8,
-    "total_fat_g": 0.1,
+    "sodium_mg": 4.3,
+    "total_carb_g": 19.6,
+    "total_fat_g": 0.2,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "5 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -7888,6 +7933,30 @@
    },
    "portion": "1 oz",
    "vegan": false,
+   "vegetarian": true
+  },
+  "300271": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Broccoli Florets (Broccoli), General Tso's Orange Ginger Sauce (Sugar, Water, Soy Sauce (Soybeans, Wheat, Water, Salt), Vinegar, Garlic Juice (Garlic Juice, Salt), Ketchup (Tomato Concentrate, Distilled Vinegar, Sugar, Salt, Onion Powder, Spice, Natural Flavoring), Soybean Oil, Garlic, Xanthan Gum, Spice, Natural Preservative.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Cornstarch (Corn Starch), Scallions (Scallions), Kosher Salt, Ground Black Pepper",
+   "name": "General Tso's Tofu",
+   "note": null,
+   "nutrition": {
+    "calories": 354,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 4.9,
+    "protein_g": 16.2,
+    "sat_fat_g": 2.0,
+    "sodium_mg": 340.6,
+    "sugars_g": 12.2,
+    "total_carb_g": 23.7,
+    "total_fat_g": 23.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "10 oz",
+   "vegan": true,
    "vegetarian": true
   },
   "300282": {
@@ -13760,6 +13829,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "501066": {
+   "allergens": [],
+   "ingredients": "Brown Rice (Water, Brown Rice (Long Grain Brown Rice.)), Scallions (Fresh Scallions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Ginger (Fresh Ginger)",
+   "name": "Scallion Fried Brown Rice",
+   "note": null,
+   "nutrition": {
+    "calories": 171,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 2.6,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 1.7,
+    "sugars_g": 0.2,
+    "total_carb_g": 26.5,
+    "total_fat_g": 4.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "501072": {
    "allergens": [
     "Eggs",
@@ -14098,6 +14188,30 @@
    "vegan": false,
    "vegetarian": false
   },
+  "503081": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Pork Potsticker (Pork, Enriched Bleached Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Cabbage, Soy Sauce (Water, Soybeans, Salt, Wheat Flour), Contains Less Than 2% Of: Green Onions, Garlic, Ginger, Rice Flour, Spice, Modified Food Starch, Sodium Tripolyphosphate, Sesame Seed Oil, Soybean Oil, Sugar, Salt), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Pure Toasted Sesame Oil (Sesame oil), Scallions (Fresh Scallions), Ground Ginger (Dried Ginger.)",
+   "name": "Pork Potsticker's",
+   "note": "The ingredients, serving customs and cooking methods (steamed, fried, boiled) vary according to cultural taste.",
+   "nutrition": {
+    "calories": 451,
+    "cholesterol_mg": 30.1,
+    "dietary_fiber_g": 1.4,
+    "protein_g": 15.9,
+    "sat_fat_g": 5.0,
+    "sodium_mg": 2118.3,
+    "sugars_g": 2.6,
+    "total_carb_g": 34.8,
+    "total_fat_g": 27.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 each",
+   "vegan": false,
+   "vegetarian": false
+  },
   "503091": {
    "allergens": [
     "Soybeans",
@@ -14196,6 +14310,30 @@
    "portion": "1 piece",
    "vegan": false,
    "vegetarian": true
+  },
+  "504007": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Tempura Chicken (Chicken breast water, seasoning [salt, flavors, maltodextrin, sugar, vegetable stock (carrot, onion, celery), garlic powder], salt, sodium phosphates. BATTERED WITH: Water, yellow corn flour, bleached wheat flour, modified corn starch, salt, spices, leavening (sodium bicarbonate, sodium aluminum phosphate), dextrose, wheat starch, onion powder, extractives of turmeric, spice extractive. PREDUSTED WITH: Wheat flour, leavening (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate), salt, spices, calcium lactate, soybean oil (as a processing aid), calcium lactate. Vegetable oil), General Gaos Sauce (Water, Sugar, Soy Sauce (Water, Soybeans, Wheat, Salt, Sodium Benzoate [A Preservative]), Corn Syrup, Red Wine Vinegar, High Fructose Corn Syrup, Modified Corn Starch, 2% or less of Ginger Puree (Ginger, Water, Citric Acid), Garlic, Salt, Molasses, Spices, Xanthan Gum, Potassium Sorbate (Preservative), Paprika Extract.), Broccoli Florets (Broccoli), Scallions (Fresh Scallions), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.), Garlic (Garlic)",
+   "name": "General Gao's Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 467,
+    "cholesterol_mg": 48.8,
+    "dietary_fiber_g": 1.4,
+    "protein_g": 18.2,
+    "sat_fat_g": 4.6,
+    "sodium_mg": 1576.1,
+    "sugars_g": 21.9,
+    "total_carb_g": 40.8,
+    "total_fat_g": 26.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
   },
   "504042": {
    "allergens": [
@@ -15961,18 +16099,18 @@
    "name": "Chicken Sausage",
    "note": null,
    "nutrition": {
-    "calories": 80,
-    "cholesterol_mg": 35.0,
+    "calories": 160,
+    "cholesterol_mg": 70.0,
     "dietary_fiber_g": 0.0,
-    "protein_g": 6.0,
-    "sat_fat_g": 1.5,
-    "sodium_mg": 240.0,
+    "protein_g": 12.0,
+    "sat_fat_g": 3.0,
+    "sodium_mg": 480.0,
     "sugars_g": 0.0,
-    "total_carb_g": 2.0,
-    "total_fat_g": 5.0,
+    "total_carb_g": 4.0,
+    "total_fat_g": 10.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1 each",
+   "portion": "2 each",
    "vegan": false,
    "vegetarian": false
   },
