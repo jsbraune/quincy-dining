@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T04:36:56+00:00",
+ "generatedAt": "2026-12-09T23:54:11+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -13614,6 +13614,29 @@
     "trans_fat_g": 0.0
    },
    "portion": "8 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301129": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Water, Scallions (Fresh Scallions), Ginger (Fresh Ginger), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Cilantro (Cilantro), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Fine Granulated Sugar (Sugar), Kosher Salt",
+   "name": "Halal Chicken with Ginger, Scallion & Cilantro",
+   "note": null,
+   "nutrition": {
+    "calories": 168,
+    "cholesterol_mg": 106.3,
+    "dietary_fiber_g": 0.2,
+    "protein_g": 22.5,
+    "sat_fat_g": 1.2,
+    "sodium_mg": 158.6,
+    "sugars_g": 0.4,
+    "total_carb_g": 1.1,
+    "total_fat_g": 7.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
   },
