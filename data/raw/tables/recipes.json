@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08T03:56:55+00:00",
+ "fetchedAt": "2026-12-09T04:35:27+00:00",
  "rows": [
   {
    "allergens": [
@@ -51892,39 +51892,39 @@
   },
   {
    "allergens": [],
-   "calories": 194,
-   "calories_from_fat": 15,
+   "calories": 389,
+   "calories_from_fat": 29,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.2g",
-    "percent": 12.0
+    "amount": "6.5g",
+    "percent": 23.0
    },
    "id": 163065,
    "information": null,
    "ingredients": "Sorghum Grain (Sorghum, Water, Salt)",
    "name": "Sorghum",
    "protein": {
-    "amount": "6.5g",
-    "percent": 13.0
+    "amount": "13g",
+    "percent": 25.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "202.5mg",
-    "percent": 9.0
+    "amount": "405mg",
+    "percent": 18.0
    },
    "sugars": null,
    "total_carb": {
-    "amount": "40.5g",
-    "percent": 15.0
+    "amount": "81g",
+    "percent": 29.0
    },
    "total_fat": {
-    "amount": "1.6g",
-    "percent": 2.0
+    "amount": "3.2g",
+    "percent": 4.0
    },
    "trans_fat": null,
    "vegan": true,
@@ -57214,37 +57214,37 @@
   },
   {
    "allergens": [],
-   "calories": 21,
+   "calories": 85,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.9g",
-    "percent": 3.0
+    "amount": "3.8g",
+    "percent": 14.0
    },
    "id": 173022,
    "information": null,
    "ingredients": "Butter Beans (Cooked Dry Lima Beans, Water, Sugar, Salt, Calcium Disodium EDTA (To Preserve Color), Calcium Chloride, Turmeric, And Natural Flavorings)",
    "name": "Butter Beans",
    "protein": {
-    "amount": "1.2g",
-    "percent": 2.0
+    "amount": "4.7g",
+    "percent": 9.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "85.1mg",
-    "percent": 4.0
+    "amount": "340.2mg",
+    "percent": 15.0
    },
    "sugars": {
-    "amount": "0.2g"
+    "amount": "0.9g"
    },
    "total_carb": {
-    "amount": "3.8g",
-    "percent": 1.0
+    "amount": "15.1g",
+    "percent": 5.0
    },
    "total_fat": {
     "amount": "0g"
@@ -57257,40 +57257,41 @@
   },
   {
    "allergens": [],
-   "calories": 24,
-   "calories_from_fat": 1,
+   "calories": 96,
+   "calories_from_fat": 4,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.1g",
-    "percent": 4.0
+    "amount": "4.4g",
+    "percent": 16.0
    },
    "id": 173023,
    "information": null,
    "ingredients": "Black Beans (Prepared Black Beans, Water, Salt, Calcium Chloride, (Firming Agent))",
    "name": "Black Beans",
    "protein": {
-    "amount": "1.3g",
-    "percent": 3.0
+    "amount": "5.2g",
+    "percent": 10.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "76.3mg",
-    "percent": 3.0
+    "amount": "305.3mg",
+    "percent": 13.0
    },
    "sugars": {
-    "amount": "0.4g"
+    "amount": "1.7g"
    },
    "total_carb": {
-    "amount": "4.4g",
-    "percent": 2.0
+    "amount": "17.4g",
+    "percent": 6.0
    },
    "total_fat": {
-    "amount": "0.1g"
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -71316,14 +71317,14 @@
   },
   {
    "allergens": [],
-   "calories": 81,
-   "calories_from_fat": 2,
+   "calories": 49,
+   "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "6.3g",
-    "percent": 22.0
+    "amount": "3.8g",
+    "percent": 13.0
    },
    "id": 204010,
    "information": null,
@@ -71335,17 +71336,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "5 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "4.3mg"
+    "amount": "2.6mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "19.6g",
-    "percent": 7.0
+    "amount": "11.8g",
+    "percent": 4.0
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -75755,7 +75756,7 @@
    },
    "id": 217014,
    "information": null,
-   "ingredients": "Distinctive Asst Crackers (Golden Butter Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Butter (Milk), Vegetable Oils (Canola, Sunflower and/or Soybean), Sugar, Organic Evaporated Cane Juice Medium Invert Syrup, Salt, Contains 2 Percent or less of: Malted Barley Flour, Leavening (Baking Soda, Ammonium Bicarbonate, Monocalcium Phosphate) and Enzyme. Harvest Wheat Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Vegetable Oils: (Canola, Sunflower and/or Soybean), Brown Sugar, (Sugar invert sugar Molasses) Defatted Wheat Germ, Whole Wheat Flour, Sugar, Contains 2 % or less of Salt Honey, Oat Fiber, Leavening (Ammonium Bicarbonate, Baking Soda, Monocalcium Phosphate), Malted Barley Flour, Dextrose Soy Lecithin Nonfat Milk Lactose. (Milk) Classic Water Cracker: Unbleached Enriched wheat flour (Flour Niacin , Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin Vitamin B2) Folic Acid) Vegetable Oils (Canola Sunflower and or Soybean). Sugar, Contains 2 percent or less of sat. Oat Fiber, Nonfat Milk)",
+   "ingredients": "Assorted Crackers (Golden Butter Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Butter (Milk), Vegetable Oils (Canola, Sunflower and/or Soybean), Sugar, Organic Evaporated Cane Juice Medium Invert Syrup, Salt, Contains 2 Percent or less of: Malted Barley Flour, Leavening (Baking Soda, Ammonium Bicarbonate, Monocalcium Phosphate) and Enzyme. Harvest Wheat Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Vegetable Oils: (Canola, Sunflower and/or Soybean), Brown Sugar, (Sugar invert sugar Molasses) Defatted Wheat Germ, Whole Wheat Flour, Sugar, Contains 2 % or less of Salt Honey, Oat Fiber, Leavening (Ammonium Bicarbonate, Baking Soda, Monocalcium Phosphate), Malted Barley Flour, Dextrose Soy Lecithin Nonfat Milk Lactose. (Milk) Classic Water Cracker: Unbleached Enriched wheat flour (Flour Niacin , Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin Vitamin B2) Folic Acid) Vegetable Oils (Canola Sunflower and or Soybean). Sugar, Contains 2 percent or less of sat. Oat Fiber, Nonfat Milk)",
    "name": "Assorted Crackers",
    "protein": {
     "amount": "0.7g",
@@ -98968,11 +98969,11 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 194,
-   "calories_from_fat": 48,
+   "calories": 291,
+   "calories_from_fat": 71,
    "cholesterol": {
-    "amount": "40.5mg",
-    "percent": 14.0
+    "amount": "60.8mg",
+    "percent": 20.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -98982,28 +98983,28 @@
    "ingredients": "Chicken Tenders Breaded (H) GF (Containing Up To 15% Solution Of Water, Corn Starch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered With: Water, Rice Flour, Corn Starch, Yellow Corn Flour, Dextrose, Salt, Leavening (cream Of Tartar, Baking Soda), Spice, Sunflower Oil, Guar Gum. Predusted With: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
    "name": "Halal Chicken Tenders",
    "protein": {
-    "amount": "17.2g",
-    "percent": 34.0
+    "amount": "25.8g",
+    "percent": 51.0
    },
    "sat_fat": {
-    "amount": "1g",
-    "percent": 5.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "6 oz",
    "sodium": {
-    "amount": "293.6mg",
-    "percent": 13.0
+    "amount": "440.4mg",
+    "percent": 19.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "20.3g",
-    "percent": 7.0
+    "amount": "30.4g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "5.3g",
-    "percent": 7.0
+    "amount": "7.9g",
+    "percent": 10.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131076,43 +131077,43 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 358,
-   "calories_from_fat": 168,
+   "calories": 716,
+   "calories_from_fat": 337,
    "cholesterol": {
-    "amount": "7.1mg",
-    "percent": 2.0
+    "amount": "14.3mg",
+    "percent": 5.0
    },
    "dietary_fiber": {
-    "amount": "3.9g",
-    "percent": 14.0
+    "amount": "7.8g",
+    "percent": 28.0
    },
    "id": 300957,
    "information": null,
    "ingredients": "Protein Plus Pasta with Garlic (Protein Plus Spaghetti (Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Grated Parmesan Cheese (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt and Enzymes), Parmesan Style Cheese: (Corn Starch, Water, Palm Oil, Cellulose, Salt, Natural Flavor, Caseinate, Sorbic Acid (as a preservative), Annatto), Powdered Cellulose added to prevent caking, Natamycin (A Natural Mold Inhibitor).), Water, Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Fish Sauce (Anchovy Fish, Salt, sugar, Water.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Panda Oyster Sauce (Water, Sugar, Salt, Oyster Extractives (Oyster, Water, Salt), Modified Corn Starch, and Caramel Color), Scallions (Fresh Scallions), Garlic (Garlic), Granulated Garlic (Garlic)), Shaking Beef (Beef Stir Fry Strips , Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Fine Granulated Sugar (Sugar), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Black Pepper, Kosher Salt), Limes (Fresh Limes), Cilantro (Cilantro), Red Onions",
    "name": "Shaking Beef and Protein Plus Pasta with Garlic",
    "protein": {
-    "amount": "18.2g",
-    "percent": 36.0
+    "amount": "36.4g",
+    "percent": 71.0
    },
    "sat_fat": {
-    "amount": "4.9g",
-    "percent": 22.0
+    "amount": "9.9g",
+    "percent": 45.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "8 oz",
    "sodium": {
-    "amount": "924.6mg",
-    "percent": 40.0
+    "amount": "1849.1mg",
+    "percent": 80.0
    },
    "sugars": {
-    "amount": "3.5g"
+    "amount": "7.1g"
    },
    "total_carb": {
-    "amount": "32.4g",
-    "percent": 12.0
+    "amount": "64.8g",
+    "percent": 24.0
    },
    "total_fat": {
-    "amount": "18.7g",
-    "percent": 24.0
+    "amount": "37.3g",
+    "percent": 48.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -137123,45 +137124,44 @@
   },
   {
    "allergens": [
-    "Soybeans",
-    "Wheat"
+    "Soybeans"
    ],
-   "calories": 563,
-   "calories_from_fat": 140,
+   "calories": 447,
+   "calories_from_fat": 144,
    "cholesterol": {
     "amount": "106.3mg",
     "percent": 35.0
    },
    "dietary_fiber": {
-    "amount": "5.4g",
-    "percent": 19.0
+    "amount": "5.5g",
+    "percent": 20.0
    },
    "id": 400050,
    "information": null,
-   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Poke Marinade (Soy Sauce [Water, Wheat, Soybeans, Salt], Sugar, Sriracha Hot Chili Sauce [Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthanm Gum], Sesame Oil, Water, Vinegar, Xanthan Gum), Red Onions, Scallions (Fresh Scallions), Whole Hulled Sesame Seeds (Sesame Seeds)",
+   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Red Onions, Home made Poke Sauce (Pure Toasted Sesame Oil (Sesame oil), Ginger (Fresh Ginger), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Garlic (Garlic), Crushed Red Pepper (Red chile peppers), Scallions (Scallions)), Scallions (Fresh Scallions), Whole Hulled Sesame Seeds (Sesame Seeds)",
    "name": "Chicken Poke Bowl",
    "protein": {
-    "amount": "26g",
+    "amount": "26.2g",
     "percent": 51.0
    },
    "sat_fat": {
-    "amount": "2.2g",
-    "percent": 10.0
+    "amount": "2.5g",
+    "percent": 12.0
    },
    "serving_size": "1 bowl",
    "sodium": {
-    "amount": "1678.4mg",
-    "percent": 73.0
+    "amount": "214.3mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "34.4g"
+    "amount": "7.6g"
    },
    "total_carb": {
-    "amount": "72.2g",
-    "percent": 26.0
+    "amount": "46.1g",
+    "percent": 17.0
    },
    "total_fat": {
-    "amount": "15.6g",
+    "amount": "15.9g",
     "percent": 20.0
    },
    "trans_fat": {
@@ -137172,45 +137172,44 @@
   },
   {
    "allergens": [
-    "Soybeans",
-    "Wheat"
+    "Soybeans"
    ],
-   "calories": 513,
-   "calories_from_fat": 150,
+   "calories": 429,
+   "calories_from_fat": 183,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "5.9g",
-    "percent": 21.0
+    "amount": "6.1g",
+    "percent": 22.0
    },
    "id": 400051,
    "information": null,
-   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Poke Marinade (Soy Sauce [Water, Wheat, Soybeans, Salt], Sugar, Sriracha Hot Chili Sauce [Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthanm Gum], Sesame Oil, Water, Vinegar, Xanthan Gum), Red Onions, Scallions (Fresh Scallions), Whole Hulled Sesame Seeds (Sesame Seeds)",
+   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Red Onions, Home made Poke Sauce (Pure Toasted Sesame Oil (Sesame oil), Ginger (Fresh Ginger), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Garlic (Garlic), Crushed Red Pepper (Red chile peppers), Scallions (Scallions)), Scallions (Fresh Scallions), Whole Hulled Sesame Seeds (Sesame Seeds)",
    "name": "Tofu Poke Bowl",
    "protein": {
-    "amount": "13.8g",
-    "percent": 27.0
+    "amount": "14.1g",
+    "percent": 28.0
    },
    "sat_fat": {
-    "amount": "1.8g",
-    "percent": 8.0
+    "amount": "2.6g",
+    "percent": 12.0
    },
    "serving_size": "1 bowl",
    "sodium": {
-    "amount": "1577mg",
-    "percent": 69.0
+    "amount": "140.9mg",
+    "percent": 6.0
    },
    "sugars": {
-    "amount": "33.7g"
+    "amount": "7g"
    },
    "total_carb": {
-    "amount": "72.7g",
-    "percent": 26.0
+    "amount": "47.2g",
+    "percent": 17.0
    },
    "total_fat": {
-    "amount": "16.6g",
-    "percent": 21.0
+    "amount": "20.3g",
+    "percent": 26.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -137221,46 +137220,45 @@
   {
    "allergens": [
     "Fish",
-    "Soybeans",
-    "Wheat"
+    "Soybeans"
    ],
-   "calories": 598,
-   "calories_from_fat": 176,
+   "calories": 514,
+   "calories_from_fat": 209,
    "cholesterol": {
     "amount": "62.4mg",
     "percent": 21.0
    },
    "dietary_fiber": {
-    "amount": "5.7g",
-    "percent": 20.0
+    "amount": "5.9g",
+    "percent": 21.0
    },
    "id": 400052,
    "information": null,
-   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Salmon, Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Red Onions, Poke Marinade (Soy Sauce [Water, Wheat, Soybeans, Salt], Sugar, Sriracha Hot Chili Sauce [Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthanm Gum], Sesame Oil, Water, Vinegar, Xanthan Gum), Whole Hulled Sesame Seeds (Sesame Seeds), Scallions (Fresh Scallions)",
+   "ingredients": "Jasmine Rice (Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)), Salmon, Avocado (Hass Avocado, Salt, Ascorbic Acid, Citric Acid.), Mangos (Mangoes), Red Onions, Home made Poke Sauce (Pure Toasted Sesame Oil (Sesame oil), Ginger (Fresh Ginger), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Garlic (Garlic), Crushed Red Pepper (Red chile peppers), Scallions (Scallions)), Whole Hulled Sesame Seeds (Sesame Seeds), Scallions (Fresh Scallions)",
    "name": "Salmon Poke",
    "protein": {
-    "amount": "26.7g",
-    "percent": 52.0
+    "amount": "27g",
+    "percent": 53.0
    },
    "sat_fat": {
-    "amount": "2.4g",
-    "percent": 11.0
+    "amount": "3.2g",
+    "percent": 15.0
    },
    "serving_size": "1 bowl",
    "sodium": {
-    "amount": "1622.3mg",
-    "percent": 71.0
+    "amount": "186.2mg",
+    "percent": 8.0
    },
    "sugars": {
-    "amount": "34.4g"
+    "amount": "7.7g"
    },
    "total_carb": {
-    "amount": "72.8g",
-    "percent": 26.0
+    "amount": "47.4g",
+    "percent": 17.0
    },
    "total_fat": {
-    "amount": "19.5g",
-    "percent": 25.0
+    "amount": "23.2g",
+    "percent": 30.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190672,6 +190670,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "07f40a12b2677d6faeaa2f8fe5eb5dea3540210f7368317cb93d9aea1d69b07c",
+ "sha256": "e3593151fc5e92743156359b191f8af3fdf39e0d46ccf45b3c6a76a4abee7879",
  "table": "recipes"
 }

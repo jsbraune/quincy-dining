@@ -197,9 +197,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 81,
+       "calories": 49,
        "name": "Blueberries",
-       "portion": "5 oz",
+       "portion": "3 oz",
        "recipeId": 204010,
        "tags": [
         "vegan",
@@ -420,9 +420,9 @@
       },
       {
        "allergens": [],
-       "calories": 24,
+       "calories": 96,
        "name": "Black  Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173023,
        "tags": [
         "vegan",
@@ -1004,9 +1004,9 @@
       },
       {
        "allergens": [],
-       "calories": 24,
+       "calories": 96,
        "name": "Black  Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173023,
        "tags": [
         "vegan",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:07:09+00:00",
+ "generatedAt": "2026-12-09T04:35:34+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3271,16 +3271,16 @@
    "name": "Sorghum",
    "note": null,
    "nutrition": {
-    "calories": 194,
+    "calories": 389,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 3.2,
-    "protein_g": 6.5,
+    "dietary_fiber_g": 6.5,
+    "protein_g": 13.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 202.5,
-    "total_carb_g": 40.5,
-    "total_fat_g": 1.6
+    "sodium_mg": 405.0,
+    "total_carb_g": 81.0,
+    "total_fat_g": 3.2
    },
-   "portion": "2 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -3850,18 +3850,18 @@
    "name": "Butter Beans",
    "note": null,
    "nutrition": {
-    "calories": 21,
+    "calories": 85,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.9,
-    "protein_g": 1.2,
+    "dietary_fiber_g": 3.8,
+    "protein_g": 4.7,
     "sat_fat_g": 0.0,
-    "sodium_mg": 85.1,
-    "sugars_g": 0.2,
-    "total_carb_g": 3.8,
+    "sodium_mg": 340.2,
+    "sugars_g": 0.9,
+    "total_carb_g": 15.1,
     "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -3871,18 +3871,18 @@
    "name": "Black Beans",
    "note": null,
    "nutrition": {
-    "calories": 24,
+    "calories": 96,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.1,
-    "protein_g": 1.3,
+    "dietary_fiber_g": 4.4,
+    "protein_g": 5.2,
     "sat_fat_g": 0.0,
-    "sodium_mg": 76.3,
-    "sugars_g": 0.4,
-    "total_carb_g": 4.4,
-    "total_fat_g": 0.1,
+    "sodium_mg": 305.3,
+    "sugars_g": 1.7,
+    "total_carb_g": 17.4,
+    "total_fat_g": 0.4,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -4539,6 +4539,27 @@
     "sugars_g": 2.0,
     "total_carb_g": 6.0,
     "total_fat_g": 1.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "177088": {
+   "allergens": [],
+   "ingredients": "Stir Fry Vegetables (Carrots; Broccoli and Cauliflower)",
+   "name": "Steamed Vegetable Medley",
+   "note": null,
+   "nutrition": {
+    "calories": 45,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.0,
+    "protein_g": 2.0,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 55.0,
+    "sugars_g": 4.0,
+    "total_carb_g": 8.0,
+    "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -5751,17 +5772,17 @@
    "name": "Blueberries",
    "note": null,
    "nutrition": {
-    "calories": 81,
+    "calories": 49,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 6.3,
+    "dietary_fiber_g": 3.8,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 4.3,
-    "total_carb_g": 19.6,
-    "total_fat_g": 0.2,
+    "sodium_mg": 2.6,
+    "total_carb_g": 11.8,
+    "total_fat_g": 0.1,
     "trans_fat_g": 0.0
    },
-   "portion": "5 oz",
+   "portion": "3 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -6383,7 +6404,7 @@
     "Soybeans",
     "Wheat"
    ],
-   "ingredients": "Distinctive Asst Crackers (Golden Butter Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Butter (Milk), Vegetable Oils (Canola, Sunflower and/or Soybean), Sugar, Organic Evaporated Cane Juice Medium Invert Syrup, Salt, Contains 2 Percent or less of: Malted Barley Flour, Leavening (Baking Soda, Ammonium Bicarbonate, Monocalcium Phosphate) and Enzyme. Harvest Wheat Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Vegetable Oils: (Canola, Sunflower and/or Soybean), Brown Sugar, (Sugar invert sugar Molasses) Defatted Wheat Germ, Whole Wheat Flour, Sugar, Contains 2 % or less of Salt Honey, Oat Fiber, Leavening (Ammonium Bicarbonate, Baking Soda, Monocalcium Phosphate), Malted Barley Flour, Dextrose Soy Lecithin Nonfat Milk Lactose. (Milk) Classic Water Cracker: Unbleached Enriched wheat flour (Flour Niacin , Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin Vitamin B2) Folic Acid) Vegetable Oils (Canola Sunflower and or Soybean). Sugar, Contains 2 percent or less of sat. Oat Fiber, Nonfat Milk)",
+   "ingredients": "Assorted Crackers (Golden Butter Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Butter (Milk), Vegetable Oils (Canola, Sunflower and/or Soybean), Sugar, Organic Evaporated Cane Juice Medium Invert Syrup, Salt, Contains 2 Percent or less of: Malted Barley Flour, Leavening (Baking Soda, Ammonium Bicarbonate, Monocalcium Phosphate) and Enzyme. Harvest Wheat Crackers: Unbleached Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamin Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Vegetable Oils: (Canola, Sunflower and/or Soybean), Brown Sugar, (Sugar invert sugar Molasses) Defatted Wheat Germ, Whole Wheat Flour, Sugar, Contains 2 % or less of Salt Honey, Oat Fiber, Leavening (Ammonium Bicarbonate, Baking Soda, Monocalcium Phosphate), Malted Barley Flour, Dextrose Soy Lecithin Nonfat Milk Lactose. (Milk) Classic Water Cracker: Unbleached Enriched wheat flour (Flour Niacin , Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin Vitamin B2) Folic Acid) Vegetable Oils (Canola Sunflower and or Soybean). Sugar, Contains 2 percent or less of sat. Oat Fiber, Nonfat Milk)",
    "name": "Assorted Crackers",
    "note": null,
    "nutrition": {
@@ -8329,6 +8350,27 @@
     "sugars_g": 1.2,
     "total_carb_g": 21.4,
     "total_fat_g": 3.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "300349": {
+   "allergens": [],
+   "ingredients": "Spinach (Spinach), Pure Toasted Sesame Oil (Sesame oil), Whole Hulled Sesame Seeds (Sesame Seeds), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.), Kosher Salt",
+   "name": "Sauteed Spinach with Sesame",
+   "note": null,
+   "nutrition": {
+    "calories": 57,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.7,
+    "protein_g": 3.5,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 147.8,
+    "sugars_g": 0.5,
+    "total_carb_g": 4.5,
+    "total_fat_g": 3.7,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -11380,18 +11422,18 @@
    "name": "Shaking Beef and Protein Plus Pasta with Garlic",
    "note": null,
    "nutrition": {
-    "calories": 358,
-    "cholesterol_mg": 7.1,
-    "dietary_fiber_g": 3.9,
-    "protein_g": 18.2,
-    "sat_fat_g": 4.9,
-    "sodium_mg": 924.6,
-    "sugars_g": 3.5,
-    "total_carb_g": 32.4,
-    "total_fat_g": 18.7,
+    "calories": 716,
+    "cholesterol_mg": 14.3,
+    "dietary_fiber_g": 7.8,
+    "protein_g": 36.4,
+    "sat_fat_g": 9.9,
+    "sodium_mg": 1849.1,
+    "sugars_g": 7.1,
+    "total_carb_g": 64.8,
+    "total_fat_g": 37.3,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "8 oz",
    "vegan": false,
    "vegetarian": false
   },

@@ -259,9 +259,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 81,
+       "calories": 49,
        "name": "Blueberries",
-       "portion": "5 oz",
+       "portion": "3 oz",
        "recipeId": 204010,
        "tags": [
         "vegan",
@@ -462,9 +462,9 @@
       },
       {
        "allergens": [],
-       "calories": 24,
+       "calories": 96,
        "name": "Black  Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173023,
        "tags": [
         "vegan",
@@ -473,9 +473,9 @@
       },
       {
        "allergens": [],
-       "calories": 21,
+       "calories": 85,
        "name": "Butter   Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173022,
        "tags": [
         "vegan",
@@ -699,9 +699,9 @@
       },
       {
        "allergens": [],
-       "calories": 194,
+       "calories": 389,
        "name": "Sorghum",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 163065,
        "tags": [
         "vegan",
@@ -1227,9 +1227,9 @@
       },
       {
        "allergens": [],
-       "calories": 24,
+       "calories": 96,
        "name": "Black  Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173023,
        "tags": [
         "vegan",
@@ -1238,9 +1238,9 @@
       },
       {
        "allergens": [],
-       "calories": 21,
+       "calories": 85,
        "name": "Butter   Beans",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 173022,
        "tags": [
         "vegan",
@@ -1464,9 +1464,9 @@
       },
       {
        "allergens": [],
-       "calories": 194,
+       "calories": 389,
        "name": "Sorghum",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 163065,
        "tags": [
         "vegan",
