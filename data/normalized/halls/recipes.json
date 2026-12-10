@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:54:11+00:00",
+ "generatedAt": "2026-12-10T05:27:53+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -7447,6 +7447,31 @@
     "sugars_g": 3.4,
     "total_carb_g": 6.3,
     "total_fat_g": 9.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "250064": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Flour Pressed 8\" Tortilla (Bleached Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Blend Of Vegetable Oils (Soybean Oil, Hydrogenated Cottonseed Oil), Contains 2% Or Less Of The Following: Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate), Salt, Tortilla Premix [Mono-and Diglycerides, Guar Gum, Dextrose, Cellulose Gum, Enzyme Blend (Salt, Wheat Starch, Enzyme (s))], Sugar, Calcium Propionate (Preservative), Vital Wheat Gluten, Fumaric Acid, Potassium Sorbate (Preservative), Sodium Metabisulfite.), Light and Dark Chicken Meat (Chicken), Monterey Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme, Annatto Color), Potato Starch, Corn Starch, Dextrose, Calcium Sulfate, Enzyme. *Produced With Bio Engineered Ingredients*), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Corn (Corn), Red Peppers",
+   "name": "Chicken Quesadilla",
+   "note": null,
+   "nutrition": {
+    "calories": 381,
+    "cholesterol_mg": 57.6,
+    "dietary_fiber_g": 1.2,
+    "protein_g": 20.8,
+    "sat_fat_g": 7.9,
+    "sodium_mg": 553.7,
+    "sugars_g": 1.3,
+    "total_carb_g": 23.2,
+    "total_fat_g": 22.5,
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
