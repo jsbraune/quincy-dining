@@ -1,0 +1,2741 @@
+{
+ "date": "2026-12-24",
+ "fetchedAt": "2026-12-11T02:18:17+00:00",
+ "itemCount": 227,
+ "location": "quincy",
+ "locationId": 8,
+ "meals": [
+  {
+   "meal": "lunch",
+   "stations": [
+    {
+     "categoryId": 7,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Wheat"
+       ],
+       "calories": 83,
+       "name": "Chicken Noodle Soup",
+       "portion": "8 oz",
+       "recipeId": 10015,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 127,
+       "name": "Sweet Potato Chipotle",
+       "portion": "8 oz",
+       "recipeId": 10065,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "categoryId": 10,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Baby Arugula",
+       "portion": "1 oz",
+       "recipeId": 175048,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 96,
+       "name": "Black Beans",
+       "portion": "4 oz",
+       "recipeId": 173023,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 85,
+       "name": "Butter Beans",
+       "portion": "4 oz",
+       "recipeId": 173022,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "calories": 289,
+       "name": "Caesar Salad",
+       "portion": "4 oz",
+       "recipeId": 300895,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 44,
+       "name": "Corn Niblets",
+       "portion": "2 oz",
+       "recipeId": 171060,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 30,
+       "name": "Cottage Cheese",
+       "portion": "1 oz",
+       "recipeId": 130005,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 11,
+       "name": "Diced Onions",
+       "portion": "1 oz",
+       "recipeId": 175040,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Fish"
+       ],
+       "calories": 120,
+       "name": "Flaked Tuna",
+       "portion": "4 oz",
+       "recipeId": 48006,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 10,
+       "name": "Grape Tomatoes",
+       "portion": "1 oz",
+       "recipeId": 177073,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 78,
+       "name": "Hard Cooked Eggs",
+       "portion": "1 each",
+       "recipeId": 161056,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 132,
+       "name": "Huds Boom Sauce",
+       "portion": "1 fl. oz",
+       "recipeId": 300988,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 110,
+       "name": "Hummus",
+       "portion": "2 oz",
+       "recipeId": 142539,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 70,
+       "name": "Kalamata Olives",
+       "portion": "1 oz",
+       "recipeId": 501086,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Little Leaf Greens",
+       "portion": "1 oz",
+       "recipeId": 176066,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 45,
+       "name": "Quinoa Black Bean and Rost Corn Salad",
+       "portion": "2 oz",
+       "recipeId": 300898,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 79,
+       "name": "Roasted Diced Beets",
+       "portion": "4 oz",
+       "recipeId": 171058,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 88,
+       "name": "Seasoned Halal Chicken Breast",
+       "portion": "2 oz",
+       "recipeId": 111049,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 12,
+       "name": "Shredded Carrots",
+       "portion": "1 oz",
+       "recipeId": 176034,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 111,
+       "name": "Shredded Cheddar Cheese",
+       "portion": "1 oz",
+       "recipeId": 130125,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 45,
+       "name": "Sliced Avocado",
+       "portion": "1 oz",
+       "recipeId": 221115,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 3,
+       "name": "Sliced Cucumbers",
+       "portion": "1 oz",
+       "recipeId": 175022,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 389,
+       "name": "Sorghum",
+       "portion": "4 oz",
+       "recipeId": 163065,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 19,
+       "name": "Steamed Broccoli",
+       "portion": "2 oz",
+       "recipeId": 175188,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 5,
+       "name": "Suntan Pepper Strips",
+       "portion": "1 oz",
+       "recipeId": 176067,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 95,
+       "name": "Tofu",
+       "portion": "4 oz",
+       "recipeId": 143001,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 32,
+       "name": "Tricolor Quinoa",
+       "portion": "1 oz",
+       "recipeId": 150044,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 142,
+       "name": "Wonton Strips",
+       "portion": "1 oz",
+       "recipeId": 791621,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "categoryId": 11,
+     "items": [
+      {
+       "allergens": [],
+       "name": "Sliced Red Onions",
+       "portion": "1 oz",
+       "recipeId": 176007,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 132,
+       "name": "Boom Boom Sauce",
+       "portion": "1 fl. oz",
+       "recipeId": 155004,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 140,
+       "name": "Cheddar Cheese",
+       "portion": "1 oz",
+       "recipeId": 130029,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 249,
+       "name": "Classic Chicken Salad",
+       "portion": "4 oz",
+       "recipeId": 48517,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 181,
+       "name": "Classic Cole Slaw",
+       "portion": "4 oz",
+       "recipeId": 440038,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 152,
+       "name": "Grilled Chicken Breast",
+       "portion": "4 oz",
+       "recipeId": 111050,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Kosher Dill Pickle Chips",
+       "portion": "3 each",
+       "recipeId": 221019,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Leaf Lettuce",
+       "portion": "1 oz",
+       "recipeId": 175035,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 530,
+       "name": "No Nut Basil Pesto",
+       "portion": "4 fl. oz",
+       "recipeId": 155010,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 122,
+       "name": "Roasted Low-Sodium Turkey",
+       "portion": "4 oz",
+       "recipeId": 113520,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 125,
+       "name": "Sliced Ham",
+       "portion": "4 oz",
+       "recipeId": 319044,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 12,
+       "name": "Sliced Tomatoes",
+       "portion": "2 oz",
+       "recipeId": 175036,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 108,
+       "name": "Swiss Cheese",
+       "portion": "1 oz",
+       "recipeId": 130006,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 312,
+       "name": "Tuna Salad",
+       "portion": "4 oz",
+       "recipeId": 48511,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 43,
+       "name": "Western Style Guacamole",
+       "portion": "1 oz",
+       "recipeId": 144002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Sand/ Deli"
+    },
+    {
+     "categoryId": 98,
+     "items": [
+      {
+       "allergens": [],
+       "name": "Can of Coke",
+       "portion": "1 each",
+       "recipeId": 791204,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Can of Diet Coke",
+       "portion": "1 each",
+       "recipeId": 791205,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 121,
+       "name": "1% Milk 8z",
+       "portion": "1 each",
+       "recipeId": 232007,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 208,
+       "name": "Chocolate milk 8 oz.",
+       "portion": "1 each",
+       "recipeId": 232080,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Cranberry Lime Seltzer",
+       "portion": "1 each",
+       "recipeId": 290025,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 150,
+       "name": "Plain Soy Milk",
+       "portion": "1 each",
+       "recipeId": 290058,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pomegranate Seltzer Water",
+       "portion": "1 each",
+       "recipeId": 290026,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 83,
+       "name": "Skim milk 8 oz.",
+       "portion": "1 each",
+       "recipeId": 232034,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Tropicana Orange Juice",
+       "portion": "1 each",
+       "recipeId": 791099,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Water Alum Can 12oz",
+       "portion": "1 each",
+       "recipeId": 791648,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Beverages"
+    },
+    {
+     "categoryId": 18,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 130,
+       "name": "Chocolate Chip Cookies",
+       "portion": "1 each",
+       "recipeId": 182001,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "categoryId": 87,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Bread, Hearty Wheat",
+       "portion": "1 slice",
+       "recipeId": 213052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 78,
+       "name": "Cage Free Hard Boiled Eggs",
+       "portion": "1 each",
+       "recipeId": 161049,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 111,
+       "name": "Granola",
+       "portion": "1 oz",
+       "recipeId": 300945,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pastry Of The DAY",
+       "portion": "1 each",
+       "recipeId": 300101,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 180,
+       "name": "Quaker Instant Oatmeal Cups",
+       "portion": "1 each",
+       "recipeId": 790513,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Breakfast Options"
+    },
+    {
+     "categoryId": 91,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 461,
+       "name": "Halal Chicken and Lettuce wrap",
+       "portion": "1 each",
+       "recipeId": 290002,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 409,
+       "name": "Ham & Swiss on Hearty Wheat",
+       "portion": "1 each",
+       "recipeId": 87131,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 633,
+       "name": "Mozzarella, Tomato & Basil Wrap",
+       "portion": "1 each",
+       "recipeId": 444122,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 532,
+       "name": "Teddy's Peanut Butter & Grape Jelly on Wheat",
+       "portion": "1 each",
+       "recipeId": 87032,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 603,
+       "name": "Tuna Salad and Lettuce on Spinach Wrap",
+       "portion": "1 each",
+       "recipeId": 87028,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 402,
+       "name": "Turkey & Cheddar on Gluten Free Wrap",
+       "portion": "1 each",
+       "recipeId": 290500,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 498,
+       "name": "Turkey & Cheddar on Wheat",
+       "portion": "1 each",
+       "recipeId": 87026,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Specialty Sandwiches"
+    },
+    {
+     "categoryId": 92,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 417,
+       "name": "Falafel Salad",
+       "portion": "1 each",
+       "recipeId": 290051,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 47,
+       "name": "Garden Salad",
+       "portion": "6 oz",
+       "recipeId": 290054,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 336,
+       "name": "Harvest Salad",
+       "portion": "1 each",
+       "recipeId": 290050,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Salads"
+    },
+    {
+     "categoryId": 93,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 234,
+       "name": "Homemade Tuna Salad",
+       "portion": "3 oz",
+       "recipeId": 48504,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 122,
+       "name": "Roasted Low-Sodium Turkey",
+       "portion": "4 oz",
+       "recipeId": 113520,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 125,
+       "name": "Sliced Ham",
+       "portion": "4 oz",
+       "recipeId": 319044,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Build Your Own"
+    },
+    {
+     "categoryId": 94,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Bread, Hearty Wheat",
+       "portion": "1 slice",
+       "recipeId": 213052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 90,
+       "name": "Gluten Free Multi Grain Bread",
+       "portion": "1 slice",
+       "recipeId": 211619,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 94,
+       "name": "Gluten Free White Bread",
+       "portion": "1 slice",
+       "recipeId": 211618,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Hearty White Bread",
+       "portion": "1 slice",
+       "recipeId": 211616,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 189,
+       "name": "Wheat Tortillas",
+       "portion": "1 each",
+       "recipeId": 22045,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag MeaL Bread Choices"
+    },
+    {
+     "categoryId": 95,
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 140,
+       "name": "Cheddar Cheese",
+       "portion": "1 oz",
+       "recipeId": 130029,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 104,
+       "name": "Sliced White American Cheese",
+       "portion": "1 oz",
+       "recipeId": 130009,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 108,
+       "name": "Swiss Cheese",
+       "portion": "1 oz",
+       "recipeId": 130006,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Cheese Choices"
+    },
+    {
+     "categoryId": 96,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Chips, Cape Cod",
+       "portion": "1 each",
+       "recipeId": 217005,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Fish",
+        "Milk",
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "name": "Daily Baked Cookie",
+       "portion": "1 each",
+       "recipeId": 182007,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 134,
+       "name": "Fruit, Bananas",
+       "portion": "1 each",
+       "recipeId": 201004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 65,
+       "name": "Fruit, Local Apples",
+       "portion": "1 each",
+       "recipeId": 201002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 53,
+       "name": "Fruit, Oranges",
+       "portion": "1 each",
+       "recipeId": 201003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 156,
+       "name": "Grilled Chicken",
+       "portion": "1 each",
+       "recipeId": 290053,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 113,
+       "name": "Grilled Spiced Tofu",
+       "portion": "4 oz",
+       "recipeId": 290052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 21,
+       "name": "Peeled Baby Carrots",
+       "portion": "2 oz",
+       "recipeId": 178008,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 114,
+       "name": "Pretzel Twists",
+       "portion": "1 bag",
+       "recipeId": 217001,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 80,
+       "name": "Yogurt, Greek Plain",
+       "portion": "1 each",
+       "recipeId": 790873,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bagged Meal Sides"
+    },
+    {
+     "categoryId": 97,
+     "items": [
+      {
+       "allergens": [
+        "Peanuts"
+       ],
+       "calories": 337,
+       "name": "All Natural Peanut Butter",
+       "portion": "2 oz",
+       "recipeId": 143004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 170,
+       "name": "Balsamic dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290055,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 106,
+       "name": "Butter",
+       "portion": "1 each",
+       "recipeId": 157004,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 59,
+       "name": "Cream Cheese Packets Asst.",
+       "portion": "1 each",
+       "recipeId": 777695,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 71,
+       "name": "Grape Preserves",
+       "portion": "1 oz",
+       "recipeId": 195004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 32,
+       "name": "Italian Lite dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290056,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 47,
+       "name": "Mayonnaise packets",
+       "portion": "1 each",
+       "recipeId": 221036,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Mustard packets",
+       "portion": "1 each",
+       "recipeId": 221030,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 130,
+       "name": "Ranch Buttermilk Dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290057,
+       "tags": []
+      }
+     ],
+     "name": "Bagged Meal Condiments"
+    }
+   ]
+  },
+  {
+   "meal": "dinner",
+   "stations": [
+    {
+     "categoryId": 42,
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Peach Yogurt",
+       "portion": "1 each",
+       "recipeId": 792916,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pomegranate Seltzer Water",
+       "portion": "1 each",
+       "recipeId": 290026,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Raspberry Yogurt",
+       "portion": "1 each",
+       "recipeId": 792918,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Water Alum Can 12oz",
+       "portion": "1 each",
+       "recipeId": 791648,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Can of Diet Coke",
+       "portion": "1 each",
+       "recipeId": 791205,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Cranberry Lime Seltzer",
+       "portion": "1 each",
+       "recipeId": 290025,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Pastry Of The DAY",
+       "portion": "1 each",
+       "recipeId": 300101,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "CEREAL GM ASSORTED",
+       "portion": "1 each",
+       "recipeId": 790553,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Blueberry Yogurt",
+       "portion": "1 each",
+       "recipeId": 790505,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Can of Coke",
+       "portion": "1 each",
+       "recipeId": 791204,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 121,
+       "name": "1% Milk 8z",
+       "portion": "1 each",
+       "recipeId": 232007,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 230,
+       "name": "Assorted Bagels",
+       "portion": "1 each",
+       "recipeId": 213014,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 106,
+       "name": "Butter",
+       "portion": "1 each",
+       "recipeId": 157004,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 108,
+       "name": "Cheerios (Gluten Free)",
+       "portion": "1 cup",
+       "recipeId": 300183,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 59,
+       "name": "Cream Cheese Packets Asst.",
+       "portion": "1 each",
+       "recipeId": 777695,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 130,
+       "name": "Dairy Free Vanilla Yogurt",
+       "portion": "1 each",
+       "recipeId": 10046,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 134,
+       "name": "Fruit, Bananas",
+       "portion": "1 each",
+       "recipeId": 201004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 65,
+       "name": "Fruit, Local Apples",
+       "portion": "1 each",
+       "recipeId": 201002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 53,
+       "name": "Fruit, Oranges",
+       "portion": "1 each",
+       "recipeId": 201003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 111,
+       "name": "Granola",
+       "portion": "1 oz",
+       "recipeId": 300945,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 71,
+       "name": "Grape Preserves",
+       "portion": "1 oz",
+       "recipeId": 195004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 120,
+       "name": "Hard Boiled Eggs",
+       "portion": "1 pack",
+       "recipeId": 10206,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts"
+       ],
+       "calories": 190,
+       "name": "Nature Valley Bar",
+       "portion": "1 each",
+       "recipeId": 790571,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans"
+       ],
+       "name": "Peanut Butter Spread",
+       "portion": "1 each",
+       "recipeId": 10159,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 150,
+       "name": "Plain Soy Milk",
+       "portion": "1 each",
+       "recipeId": 290058,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 180,
+       "name": "Quaker Instant Oatmeal Cups",
+       "portion": "1 each",
+       "recipeId": 790513,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Tropicana Orange Juice",
+       "portion": "1 each",
+       "recipeId": 791099,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 80,
+       "name": "Yogurt, Greek Plain",
+       "portion": "1 each",
+       "recipeId": 790873,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Fly-By"
+    },
+    {
+     "categoryId": 7,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Wheat"
+       ],
+       "calories": 83,
+       "name": "Chicken Noodle Soup",
+       "portion": "8 oz",
+       "recipeId": 10015,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 127,
+       "name": "Sweet Potato Chipotle",
+       "portion": "8 oz",
+       "recipeId": 10065,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "categoryId": 10,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Baby Arugula",
+       "portion": "1 oz",
+       "recipeId": 175048,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 96,
+       "name": "Black Beans",
+       "portion": "4 oz",
+       "recipeId": 173023,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 85,
+       "name": "Butter Beans",
+       "portion": "4 oz",
+       "recipeId": 173022,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "calories": 289,
+       "name": "Caesar Salad",
+       "portion": "4 oz",
+       "recipeId": 300895,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 44,
+       "name": "Corn Niblets",
+       "portion": "2 oz",
+       "recipeId": 171060,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 30,
+       "name": "Cottage Cheese",
+       "portion": "1 oz",
+       "recipeId": 130005,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 11,
+       "name": "Diced Onions",
+       "portion": "1 oz",
+       "recipeId": 175040,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Fish"
+       ],
+       "calories": 120,
+       "name": "Flaked Tuna",
+       "portion": "4 oz",
+       "recipeId": 48006,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 10,
+       "name": "Grape Tomatoes",
+       "portion": "1 oz",
+       "recipeId": 177073,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 78,
+       "name": "Hard Cooked Eggs",
+       "portion": "1 each",
+       "recipeId": 161056,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 132,
+       "name": "Huds Boom Sauce",
+       "portion": "1 fl. oz",
+       "recipeId": 300988,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 110,
+       "name": "Hummus",
+       "portion": "2 oz",
+       "recipeId": 142539,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 70,
+       "name": "Kalamata Olives",
+       "portion": "1 oz",
+       "recipeId": 501086,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Little Leaf Greens",
+       "portion": "1 oz",
+       "recipeId": 176066,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 45,
+       "name": "Quinoa Black Bean and Rost Corn Salad",
+       "portion": "2 oz",
+       "recipeId": 300898,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 79,
+       "name": "Roasted Diced Beets",
+       "portion": "4 oz",
+       "recipeId": 171058,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 88,
+       "name": "Seasoned Halal Chicken Breast",
+       "portion": "2 oz",
+       "recipeId": 111049,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 12,
+       "name": "Shredded Carrots",
+       "portion": "1 oz",
+       "recipeId": 176034,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 111,
+       "name": "Shredded Cheddar Cheese",
+       "portion": "1 oz",
+       "recipeId": 130125,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 45,
+       "name": "Sliced Avocado",
+       "portion": "1 oz",
+       "recipeId": 221115,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 3,
+       "name": "Sliced Cucumbers",
+       "portion": "1 oz",
+       "recipeId": 175022,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 389,
+       "name": "Sorghum",
+       "portion": "4 oz",
+       "recipeId": 163065,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 19,
+       "name": "Steamed Broccoli",
+       "portion": "2 oz",
+       "recipeId": 175188,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 5,
+       "name": "Suntan Pepper Strips",
+       "portion": "1 oz",
+       "recipeId": 176067,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 95,
+       "name": "Tofu",
+       "portion": "4 oz",
+       "recipeId": 143001,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 32,
+       "name": "Tricolor Quinoa",
+       "portion": "1 oz",
+       "recipeId": 150044,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 142,
+       "name": "Wonton Strips",
+       "portion": "1 oz",
+       "recipeId": 791621,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "categoryId": 12,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 156,
+       "name": "Grilled Chicken",
+       "portion": "1 each",
+       "recipeId": 138014,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 319,
+       "name": "Pad Ka Prow",
+       "portion": "6 oz",
+       "recipeId": 300961,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 418,
+       "name": "Shrimp Pad Thai with Egg",
+       "portion": "8 oz",
+       "recipeId": 300286,
+       "tags": [
+        "halal"
+       ]
+      }
+     ],
+     "name": "Entrees"
+    },
+    {
+     "categoryId": 13,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 454,
+       "name": "Tofu Pad Thai",
+       "portion": "6 oz",
+       "recipeId": 176079,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Veg, Vegan"
+    },
+    {
+     "categoryId": 14,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 48,
+       "name": "Jasmine Rice",
+       "portion": "1 oz",
+       "recipeId": 255669,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "categoryId": 15,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 7,
+       "name": "Sauteed Napa Cabbage",
+       "portion": "4 oz",
+       "recipeId": 177071,
+       "tags": [
+        "vegan"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 554,
+       "name": "Shanso Sesame Edamame",
+       "portion": "4 oz",
+       "recipeId": 300459,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "categoryId": 17,
+     "items": [
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 418,
+       "name": "Shrimp Pad Thai with Egg",
+       "portion": "8 oz",
+       "recipeId": 300286,
+       "tags": [
+        "halal"
+       ]
+      }
+     ],
+     "name": "Halal"
+    },
+    {
+     "categoryId": 18,
+     "items": [
+      {
+       "allergens": [
+        "Tree Nuts"
+       ],
+       "calories": 110,
+       "name": "Lime Soft Serve",
+       "portion": "4 oz",
+       "recipeId": 300857,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Tree Nuts"
+       ],
+       "calories": 110,
+       "name": "Mango Soft serve",
+       "portion": "4 oz",
+       "recipeId": 300858,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "calories": 430,
+       "name": "Tiramisu",
+       "portion": "1 portn",
+       "recipeId": 505051,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "categoryId": 22,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 107,
+       "name": "Brown Rice",
+       "portion": "3 oz",
+       "recipeId": 505064,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Brown Rice station"
+    },
+    {
+     "categoryId": 46,
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 227,
+       "name": "Alfredo Sauce",
+       "portion": "4 oz",
+       "recipeId": 157550,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 64,
+       "name": "Marinara Spaghetti Sauce",
+       "portion": "4 fl. oz",
+       "recipeId": 153005,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 96,
+       "name": "Protein Plus Penne Pasta",
+       "portion": "2 oz",
+       "recipeId": 300968,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Whole Grain Pasta Bar"
+    },
+    {
+     "categoryId": 87,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Bread, Hearty Wheat",
+       "portion": "1 slice",
+       "recipeId": 213052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 78,
+       "name": "Cage Free Hard Boiled Eggs",
+       "portion": "1 each",
+       "recipeId": 161049,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 111,
+       "name": "Granola",
+       "portion": "1 oz",
+       "recipeId": 300945,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pastry Of The DAY",
+       "portion": "1 each",
+       "recipeId": 300101,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 180,
+       "name": "Quaker Instant Oatmeal Cups",
+       "portion": "1 each",
+       "recipeId": 790513,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Breakfast Options"
+    },
+    {
+     "categoryId": 91,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 461,
+       "name": "Halal Chicken and Lettuce wrap",
+       "portion": "1 each",
+       "recipeId": 290002,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 409,
+       "name": "Ham & Swiss on Hearty Wheat",
+       "portion": "1 each",
+       "recipeId": 87131,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 633,
+       "name": "Mozzarella, Tomato & Basil Wrap",
+       "portion": "1 each",
+       "recipeId": 444122,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 532,
+       "name": "Teddy's Peanut Butter & Grape Jelly on Wheat",
+       "portion": "1 each",
+       "recipeId": 87032,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 603,
+       "name": "Tuna Salad and Lettuce on Spinach Wrap",
+       "portion": "1 each",
+       "recipeId": 87028,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 402,
+       "name": "Turkey & Cheddar on Gluten Free Wrap",
+       "portion": "1 each",
+       "recipeId": 290500,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 498,
+       "name": "Turkey & Cheddar on Wheat",
+       "portion": "1 each",
+       "recipeId": 87026,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Specialty Sandwiches"
+    },
+    {
+     "categoryId": 98,
+     "items": [
+      {
+       "allergens": [],
+       "name": "Can of Coke",
+       "portion": "1 each",
+       "recipeId": 791204,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Can of Diet Coke",
+       "portion": "1 each",
+       "recipeId": 791205,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 121,
+       "name": "1% Milk 8z",
+       "portion": "1 each",
+       "recipeId": 232007,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 208,
+       "name": "Chocolate milk 8 oz.",
+       "portion": "1 each",
+       "recipeId": 232080,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Cranberry Lime Seltzer",
+       "portion": "1 each",
+       "recipeId": 290025,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 150,
+       "name": "Plain Soy Milk",
+       "portion": "1 each",
+       "recipeId": 290058,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pomegranate Seltzer Water",
+       "portion": "1 each",
+       "recipeId": 290026,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 83,
+       "name": "Skim milk 8 oz.",
+       "portion": "1 each",
+       "recipeId": 232034,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Tropicana Orange Juice",
+       "portion": "1 each",
+       "recipeId": 791099,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Water Alum Can 12oz",
+       "portion": "1 each",
+       "recipeId": 791648,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Beverages"
+    },
+    {
+     "categoryId": 92,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 417,
+       "name": "Falafel Salad",
+       "portion": "1 each",
+       "recipeId": 290051,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 47,
+       "name": "Garden Salad",
+       "portion": "6 oz",
+       "recipeId": 290054,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 336,
+       "name": "Harvest Salad",
+       "portion": "1 each",
+       "recipeId": 290050,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Salads"
+    },
+    {
+     "categoryId": 93,
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Fish",
+        "Soybeans"
+       ],
+       "calories": 234,
+       "name": "Homemade Tuna Salad",
+       "portion": "3 oz",
+       "recipeId": 48504,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 122,
+       "name": "Roasted Low-Sodium Turkey",
+       "portion": "4 oz",
+       "recipeId": 113520,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 125,
+       "name": "Sliced Ham",
+       "portion": "4 oz",
+       "recipeId": 319044,
+       "tags": []
+      }
+     ],
+     "name": "Bag Meal Build Your Own"
+    },
+    {
+     "categoryId": 94,
+     "items": [
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Bread, Hearty Wheat",
+       "portion": "1 slice",
+       "recipeId": 213052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 90,
+       "name": "Gluten Free Multi Grain Bread",
+       "portion": "1 slice",
+       "recipeId": 211619,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 94,
+       "name": "Gluten Free White Bread",
+       "portion": "1 slice",
+       "recipeId": 211618,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 80,
+       "name": "Hearty White Bread",
+       "portion": "1 slice",
+       "recipeId": 211616,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 189,
+       "name": "Wheat Tortillas",
+       "portion": "1 each",
+       "recipeId": 22045,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag MeaL Bread Choices"
+    },
+    {
+     "categoryId": 95,
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 140,
+       "name": "Cheddar Cheese",
+       "portion": "1 oz",
+       "recipeId": 130029,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 104,
+       "name": "Sliced White American Cheese",
+       "portion": "1 oz",
+       "recipeId": 130009,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 108,
+       "name": "Swiss Cheese",
+       "portion": "1 oz",
+       "recipeId": 130006,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bag Meal Cheese Choices"
+    },
+    {
+     "categoryId": 96,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Chips, Cape Cod",
+       "portion": "1 each",
+       "recipeId": 217005,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Fish",
+        "Milk",
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
+       ],
+       "name": "Daily Baked Cookie",
+       "portion": "1 each",
+       "recipeId": 182007,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 134,
+       "name": "Fruit, Bananas",
+       "portion": "1 each",
+       "recipeId": 201004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 65,
+       "name": "Fruit, Local Apples",
+       "portion": "1 each",
+       "recipeId": 201002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 53,
+       "name": "Fruit, Oranges",
+       "portion": "1 each",
+       "recipeId": 201003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 156,
+       "name": "Grilled Chicken",
+       "portion": "1 each",
+       "recipeId": 290053,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 113,
+       "name": "Grilled Spiced Tofu",
+       "portion": "4 oz",
+       "recipeId": 290052,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 21,
+       "name": "Peeled Baby Carrots",
+       "portion": "2 oz",
+       "recipeId": 178008,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 114,
+       "name": "Pretzel Twists",
+       "portion": "1 bag",
+       "recipeId": 217001,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 80,
+       "name": "Yogurt, Greek Plain",
+       "portion": "1 each",
+       "recipeId": 790873,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Bagged Meal Sides"
+    },
+    {
+     "categoryId": 97,
+     "items": [
+      {
+       "allergens": [
+        "Peanuts"
+       ],
+       "calories": 337,
+       "name": "All Natural Peanut Butter",
+       "portion": "2 oz",
+       "recipeId": 143004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 170,
+       "name": "Balsamic dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290055,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 106,
+       "name": "Butter",
+       "portion": "1 each",
+       "recipeId": 157004,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 59,
+       "name": "Cream Cheese Packets Asst.",
+       "portion": "1 each",
+       "recipeId": 777695,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 71,
+       "name": "Grape Preserves",
+       "portion": "1 oz",
+       "recipeId": 195004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 32,
+       "name": "Italian Lite dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290056,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Soybeans"
+       ],
+       "calories": 47,
+       "name": "Mayonnaise packets",
+       "portion": "1 each",
+       "recipeId": 221036,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 4,
+       "name": "Mustard packets",
+       "portion": "1 each",
+       "recipeId": 221030,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans"
+       ],
+       "calories": 130,
+       "name": "Ranch Buttermilk Dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290057,
+       "tags": []
+      }
+     ],
+     "name": "Bagged Meal Condiments"
+    }
+   ]
+  }
+ ]
+}

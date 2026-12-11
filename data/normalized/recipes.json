@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:44:25+00:00",
+ "generatedAt": "2026-12-11T02:18:22+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -2782,6 +2782,28 @@
    "vegan": true,
    "vegetarian": true
   },
+  "157024": {
+   "allergens": [
+    "Fish"
+   ],
+   "ingredients": "Fish Sauce (Anchovy Fish, Salt, sugar, Water.)",
+   "name": "Fish Sauce",
+   "note": null,
+   "nutrition": {
+    "calories": 10,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 1.4,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 2225.8,
+    "sugars_g": 1.0,
+    "total_carb_g": 1.0,
+    "total_fat_g": 0.0
+   },
+   "portion": "1 fl. oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "157034": {
    "allergens": [
     "Eggs",
@@ -4461,6 +4483,32 @@
    "vegan": true,
    "vegetarian": true
   },
+  "176079": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chinese Rice Stick Noodles (Rice Flour, Water.), Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Pad Thai Seasoning Mixture (Tamarind Chutney (Sugar, Water, Tamarind Concentrate, Spices, Salt, Black Salt, Mango Powder. MADE IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK , EGGS.), Light Brown Sugar (Brown Sugar), Chili Garlic Sauce (Salted Chili Peppers (Chili peppers, salt), Water, Sugar, Rice Vinegar, Dehydrated Garlic, Modified Corn Starch, Acetic Acid.), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)), Leeks, Cage Free Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As Carrier For Citric Acid. Citric Acid Added to Preserve Color.), Cilantro (Cilantro), Scallions (Fresh Scallions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic)",
+   "name": "Tofu Pad Thai",
+   "note": null,
+   "nutrition": {
+    "calories": 454,
+    "cholesterol_mg": 37.5,
+    "dietary_fiber_g": 1.5,
+    "protein_g": 4.3,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 55.4,
+    "sugars_g": 7.2,
+    "total_carb_g": 102.4,
+    "total_fat_g": 2.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": true
+  },
   "176099": {
    "allergens": [],
    "ingredients": "Local Winter Squash (Winter Squash), Kosher Salt, Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Ground Black Pepper",
@@ -4481,6 +4529,27 @@
    "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
+  },
+  "177071": {
+   "allergens": [],
+   "ingredients": "Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "name": "Sauteed Napa Cabbage",
+   "note": null,
+   "nutrition": {
+    "calories": 7,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 0.0,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 42.6,
+    "sugars_g": 0.0,
+    "total_carb_g": 0.0,
+    "total_fat_g": 0.8,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": false
   },
   "177073": {
    "allergens": [],
@@ -8464,6 +8533,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300385": {
+   "allergens": [],
+   "ingredients": "Carrot Coins (Carrots), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garam Masala Spice Blend (Spices, Turmeric, Canola Oil), Mint, Kosher Salt, Ground Black Pepper",
+   "name": "Roasted Carrots with Garam Masala & Mint",
+   "note": null,
+   "nutrition": {
+    "calories": 60,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.2,
+    "protein_g": 0.8,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 282.7,
+    "sugars_g": 3.7,
+    "total_carb_g": 8.9,
+    "total_fat_g": 2.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300386": {
    "allergens": [],
    "ingredients": "Red Cabbage, White Vinegar (White Distilled Vinegar dilluted with Water to 5% Acidity.), Fine Granulated Sugar (Sugar), Water",
@@ -12110,6 +12200,31 @@
    "vegan": false,
    "vegetarian": false
   },
+  "301015": {
+   "allergens": [
+    "Fish",
+    "Milk",
+    "Tree Nuts"
+   ],
+   "ingredients": "Red's Best Catch of the day, Green Curry Sauce (Ingredients: Coconut Cream, Water, Cream, Fishsauce (Anchovy Sauce [Anchovy, Sea Salt], Water, salt, Cane Sugar), Sugar, Green Curry Paste (green Chili Peppers, Onion, Ginger, Sea Salt, lemongrass, Garlic, Vinegar, Spices, Dehydratedgarlic And Onion, Yeast, Flavors, Lime Juice concentrate), Jalapeno Peppers, Contains Lessthan 2% Of: Canola Oil, Cilantro, Modified Food starch, Onions, Garlic, Salt, Turmeric, Flavoring, spice. Contains: Anchovy, Milk, Coconut), Scallions (Fresh Scallions)",
+   "name": "Red's Best with Green Curry",
+   "note": null,
+   "nutrition": {
+    "calories": 143,
+    "cholesterol_mg": 55.8,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 20.9,
+    "sat_fat_g": 3.3,
+    "sodium_mg": 62.6,
+    "sugars_g": 2.4,
+    "total_carb_g": 3.0,
+    "total_fat_g": 5.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301030": {
    "allergens": [
     "Soybeans"
@@ -15072,6 +15187,34 @@
     "sugars_g": 36.0,
     "total_carb_g": 52.0,
     "total_fat_g": 29.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 piece",
+   "vegan": false,
+   "vegetarian": true
+  },
+  "599029": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Peanuts",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Ricotta Square 24 CT (Ricotta Cheese (Milk, Vinegar, and Salt), Ricotta Cheese (Pasteurized Whey, Cream, Milk), Sugar, Wheat Four, Enriched Four (Wheat Four, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Margarine (Soybean Oil, Palm Oil, Water, Salt, Mono and Diglycerides, Soy Lecithin, Sodium Benzoate [Preservative], Natural Butter Flavor, Colored with Annatto, Vitamin A Palmitate Added), Palm Oil, Eggs. Malted Barley Flour, Artificial Flavor and Color, Natural Flavor, Nonfat Dry Milk, Milk Proteins. MANUFACTURED ON EQUIPMENT THAT ALSO PROCESSES PEANUTS AND TREE NUTS.)",
+   "name": "Ricotta Squares",
+   "note": null,
+   "nutrition": {
+    "calories": 420,
+    "cholesterol_mg": 45.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 10.5,
+    "sat_fat_g": 9.0,
+    "sodium_mg": 435.0,
+    "sugars_g": 35.3,
+    "total_carb_g": 52.5,
+    "total_fat_g": 18.8,
     "trans_fat_g": 0.0
    },
    "portion": "1 piece",
