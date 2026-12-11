@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:18:22+00:00",
+ "generatedAt": "2026-12-11T07:25:31+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3251,18 +3251,18 @@
    "name": "Basmati Rice",
    "note": "Bas in the Hindi language means \"aroma\" and Mati means full. Hence Basmati rice is full of aroma.",
    "nutrition": {
-    "calories": 34,
+    "calories": 138,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.1,
-    "protein_g": 0.7,
-    "sat_fat_g": 0.0,
-    "sodium_mg": 0.5,
+    "dietary_fiber_g": 0.5,
+    "protein_g": 2.7,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 1.9,
     "sugars_g": 0.0,
-    "total_carb_g": 7.6,
-    "total_fat_g": 0.1,
+    "total_carb_g": 30.2,
+    "total_fat_g": 0.2,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -5841,17 +5841,17 @@
    "name": "Blueberries",
    "note": null,
    "nutrition": {
-    "calories": 49,
+    "calories": 81,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 3.8,
+    "dietary_fiber_g": 6.3,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 2.6,
-    "total_carb_g": 11.8,
-    "total_fat_g": 0.1,
+    "sodium_mg": 4.3,
+    "total_carb_g": 19.6,
+    "total_fat_g": 0.2,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "5 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -6931,18 +6931,18 @@
    "name": "Makhni Dal",
    "note": null,
    "nutrition": {
-    "calories": 18,
+    "calories": 72,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.0,
-    "protein_g": 1.0,
+    "dietary_fiber_g": 4.0,
+    "protein_g": 4.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 79.9,
-    "sugars_g": 0.2,
-    "total_carb_g": 2.4,
-    "total_fat_g": 0.5,
+    "sodium_mg": 319.4,
+    "sugars_g": 0.8,
+    "total_carb_g": 9.6,
+    "total_fat_g": 2.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -13139,7 +13139,7 @@
     "Eggs",
     "Wheat"
    ],
-   "ingredients": "Everything Bagel (Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Everything Blend (Sesame Seeds, Poppy Seeds, Dehydrated Onion, Salt, And Dehydrated Garlic), Contains Less Than 2% Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Gum Acacia, Yeast.MAY CONTAIN EGGS)",
+   "ingredients": "Everything Bagel (Flour (wheat Flour, Malted Barley Flour), Water, Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Sesame Seeds, Poppy Seeds, Dehydrated Onion, Dehydrated Garlic, Wheat Flour, Molasses, Yeast, Cultured Wheat Starch, Enzymes, Malted Barley Flour, Ascorbic Acid Added As A Dough Conditioner, Xanthan Ghum, Corn Protein MAY CONTAIN EGGS)",
    "name": "Everything Bagel",
    "note": null,
    "nutrition": {
@@ -13187,7 +13187,7 @@
     "Eggs",
     "Wheat"
    ],
-   "ingredients": "Whole Grain Bagel (Water, Whole Wheat Flour, Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Grain Blend (Rolled Wheat Flakes, Corn Grits, Sunflower Seeds, Flaxseeds, Millet, Rye Flakes, Rolled Oats, Barley Flakes, Buckwheat, Sorghum, Amaranth, Quinoa, Molasses Powder, Dried Honey, Whole Grain Spelt Flour, Rye Flour, Rye Sour (Rye Flour, Water, Starter Cultures, Lactic Acid, Tricalcium Phosphate), Canola Oil, Salt), Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Vital Wheat Gluten, Degerminated Yellow Corn Meal, Yeast, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Molasses, Sesame Seeds. MAY CONTAIN EGGS)",
+   "ingredients": "Whole Wheat Bagel (Flour (Wheat Flour, Malted Barley Flour), Water, Whole Wheat Flour, Sugar, Wheat Bran, Contains Less Than 2 % Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Yeast, Guar & Xanthan Gum Blend, Inactive Dry Yeast, Soybean Oil, Ascorbic Acid Added As A Dough Conditioner, Enzymes. MAY CONTAIN EGGS)",
    "name": "Wholegrain Bagel",
    "note": null,
    "nutrition": {
@@ -16004,13 +16004,13 @@
     "dietary_fiber_g": 0.0,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 0.0,
+    "sodium_mg": 0.1,
     "sugars_g": 0.0,
     "total_carb_g": 0.0,
     "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1/2 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },

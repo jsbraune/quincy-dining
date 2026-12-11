@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T08:44:18+00:00",
+ "fetchedAt": "2026-12-11T07:25:27+00:00",
  "rows": [
   {
    "allergens": [
@@ -51532,38 +51532,39 @@
   },
   {
    "allergens": [],
-   "calories": 34,
-   "calories_from_fat": 1,
+   "calories": 138,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.1g"
+    "amount": "0.5g",
+    "percent": 2.0
    },
    "id": 163046,
    "information": "Bas in the Hindi language means \"aroma\" and Mati means full. Hence Basmati rice is full of aroma.",
    "ingredients": "Water, Basmati Rice (White basmati rice.)",
    "name": "Basmati Rice",
    "protein": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "2.7g",
+    "percent": 5.0
    },
    "sat_fat": {
-    "amount": "0g"
+    "amount": "0.1g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "0.5mg"
+    "amount": "1.9mg"
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "7.6g",
-    "percent": 3.0
+    "amount": "30.2g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "0.1g"
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -71317,14 +71318,14 @@
   },
   {
    "allergens": [],
-   "calories": 49,
-   "calories_from_fat": 1,
+   "calories": 81,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.8g",
-    "percent": 13.0
+    "amount": "6.3g",
+    "percent": 22.0
    },
    "id": 204010,
    "information": null,
@@ -71336,17 +71337,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "3 oz",
+   "serving_size": "5 oz",
    "sodium": {
-    "amount": "2.6mg"
+    "amount": "4.3mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "11.8g",
-    "percent": 4.0
+    "amount": "19.6g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "0.1g"
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -81275,41 +81276,41 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 18,
-   "calories_from_fat": 5,
+   "calories": 72,
+   "calories_from_fat": 18,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1g",
-    "percent": 4.0
+    "amount": "4g",
+    "percent": 14.0
    },
    "id": 255116,
    "information": null,
    "ingredients": "Makhni Dal (Water, Urad Dal (Black Lentils), Tomato Paste (Tomatoes, Citric Acid), Onions, Red Kidney Beans, Canola Oil, Salt, Ginger, Garlic, Spices. PRODUCED IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK , EGGS)",
    "name": "Makhni Dal",
    "protein": {
-    "amount": "1g",
-    "percent": 2.0
+    "amount": "4g",
+    "percent": 8.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "79.9mg",
-    "percent": 3.0
+    "amount": "319.4mg",
+    "percent": 14.0
    },
    "sugars": {
-    "amount": "0.2g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "2.4g",
-    "percent": 1.0
+    "amount": "9.6g",
+    "percent": 3.0
    },
    "total_fat": {
-    "amount": "0.5g",
-    "percent": 1.0
+    "amount": "2g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -98969,11 +98970,11 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 194,
-   "calories_from_fat": 48,
+   "calories": 291,
+   "calories_from_fat": 71,
    "cholesterol": {
-    "amount": "40.5mg",
-    "percent": 14.0
+    "amount": "60.8mg",
+    "percent": 20.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -98983,28 +98984,28 @@
    "ingredients": "Chicken Tenders Breaded (H) GF (Containing Up To 15% Solution Of Water, Corn Starch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered With: Water, Rice Flour, Corn Starch, Yellow Corn Flour, Dextrose, Salt, Leavening (cream Of Tartar, Baking Soda), Spice, Sunflower Oil, Guar Gum. Predusted With: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
    "name": "Halal Chicken Tenders",
    "protein": {
-    "amount": "17.2g",
-    "percent": 34.0
+    "amount": "25.8g",
+    "percent": 51.0
    },
    "sat_fat": {
-    "amount": "1g",
-    "percent": 5.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "6 oz",
    "sodium": {
-    "amount": "293.6mg",
-    "percent": 13.0
+    "amount": "440.4mg",
+    "percent": 19.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "20.3g",
-    "percent": 7.0
+    "amount": "30.4g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "5.3g",
-    "percent": 7.0
+    "amount": "7.9g",
+    "percent": 10.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -135432,7 +135433,7 @@
    },
    "id": 301114,
    "information": null,
-   "ingredients": "Everything Bagel (Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Everything Blend (Sesame Seeds, Poppy Seeds, Dehydrated Onion, Salt, And Dehydrated Garlic), Contains Less Than 2% Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Gum Acacia, Yeast.MAY CONTAIN EGGS)",
+   "ingredients": "Everything Bagel (Flour (wheat Flour, Malted Barley Flour), Water, Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Sesame Seeds, Poppy Seeds, Dehydrated Onion, Dehydrated Garlic, Wheat Flour, Molasses, Yeast, Cultured Wheat Starch, Enzymes, Malted Barley Flour, Ascorbic Acid Added As A Dough Conditioner, Xanthan Ghum, Corn Protein MAY CONTAIN EGGS)",
    "name": "Everything Bagel",
    "protein": {
     "amount": "12g",
@@ -135526,7 +135527,7 @@
    },
    "id": 301116,
    "information": null,
-   "ingredients": "Whole Grain Bagel (Water, Whole Wheat Flour, Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Grain Blend (Rolled Wheat Flakes, Corn Grits, Sunflower Seeds, Flaxseeds, Millet, Rye Flakes, Rolled Oats, Barley Flakes, Buckwheat, Sorghum, Amaranth, Quinoa, Molasses Powder, Dried Honey, Whole Grain Spelt Flour, Rye Flour, Rye Sour (Rye Flour, Water, Starter Cultures, Lactic Acid, Tricalcium Phosphate), Canola Oil, Salt), Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Vital Wheat Gluten, Degerminated Yellow Corn Meal, Yeast, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Molasses, Sesame Seeds. MAY CONTAIN EGGS)",
+   "ingredients": "Whole Wheat Bagel (Flour (Wheat Flour, Malted Barley Flour), Water, Whole Wheat Flour, Sugar, Wheat Bran, Contains Less Than 2 % Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Yeast, Guar & Xanthan Gum Blend, Inactive Dry Yeast, Soybean Oil, Ascorbic Acid Added As A Dough Conditioner, Enzymes. MAY CONTAIN EGGS)",
    "name": "Wholegrain Bagel",
    "protein": {
     "amount": "12g",
@@ -186463,9 +186464,9 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1/2 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "0mg"
+    "amount": "0.1mg"
    },
    "sugars": {
     "amount": "0g"
@@ -190670,6 +190671,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "3fcd2ac13f29ebc8e8d714f26549cd6df39578ab61ec39459847a236f77b7e6a",
+ "sha256": "a2949ac6f64380427734080b1259224abdcf0001e16e12ad00c87d041a088fb1",
  "table": "recipes"
 }
