@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:08:46+00:00",
+ "generatedAt": "2026-12-12T07:23:13+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -13661,6 +13661,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301131": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Orange Ginger Sauce (Sugar, Water, Vinegar, Soy Sauce (Water, Wheat, Soybeans, Salt & Sodium Benzoate), Ginger Puree (Ginger, Water, Citric Acid, Potassium Sorbate), Soybean Oil, Dried Orange Peel, Xanthan Gum, Spice, Sodium Benzoate as preservative.), Cornstarch (Corn Starch), Whole Hulled Sesame Seeds (Sesame Seeds), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Orange Ginger Halal Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 480,
+    "cholesterol_mg": 132.9,
+    "dietary_fiber_g": 0.8,
+    "protein_g": 28.7,
+    "sat_fat_g": 1.5,
+    "sodium_mg": 382.6,
+    "sugars_g": 22.7,
+    "total_carb_g": 63.6,
+    "total_fat_g": 11.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
    "vegan": false,
    "vegetarian": false
   },
