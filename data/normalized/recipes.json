@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:59:42+00:00",
+ "generatedAt": "2026-12-12T02:07:33+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -869,6 +869,27 @@
    "portion": "1 each",
    "vegan": false,
    "vegetarian": true
+  },
+  "113002": {
+   "allergens": [],
+   "ingredients": "Turkey Breast (Turkey Breast with Rib Meat and First Wing Portion attached. Containing up to 18% solution of water, salt, sodium Phosphate, , Brown Sugar, Lemon Juice Powder. (Corn Syrup Solids, Lemon Juice Solids, Lemon Oil, Dextrose, Flavoring.)",
+   "name": "Roast Turkey Breast",
+   "note": null,
+   "nutrition": {
+    "calories": 132,
+    "cholesterol_mg": 71.1,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 24.4,
+    "sat_fat_g": 3.0,
+    "sodium_mg": 406.5,
+    "sugars_g": 0.0,
+    "total_carb_g": 0.0,
+    "total_fat_g": 0.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "3 oz",
+   "vegan": false,
+   "vegetarian": false
   },
   "113520": {
    "allergens": [],
@@ -2002,18 +2023,18 @@
    "name": "Chobani Nonfat Plain Greek Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 60,
-    "cholesterol_mg": 6.7,
+    "calories": 45,
+    "cholesterol_mg": 5.0,
     "dietary_fiber_g": 0.0,
-    "protein_g": 10.7,
+    "protein_g": 8.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 40.0,
-    "sugars_g": 2.7,
-    "total_carb_g": 4.0,
+    "sodium_mg": 30.0,
+    "sugars_g": 2.0,
+    "total_carb_g": 3.0,
     "total_fat_g": 0.0,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": true
   },
@@ -2074,18 +2095,18 @@
    "name": "Low Fat Chobani Plain Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 83,
-    "cholesterol_mg": 13.9,
+    "calories": 63,
+    "cholesterol_mg": 10.4,
     "dietary_fiber_g": 0.0,
-    "protein_g": 10.4,
-    "sat_fat_g": 1.7,
-    "sodium_mg": 41.7,
-    "sugars_g": 4.2,
-    "total_carb_g": 4.9,
-    "total_fat_g": 2.4,
+    "protein_g": 7.8,
+    "sat_fat_g": 1.3,
+    "sodium_mg": 31.3,
+    "sugars_g": 3.1,
+    "total_carb_g": 3.7,
+    "total_fat_g": 1.8,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": true
   },
@@ -2980,6 +3001,27 @@
     "sugars_g": 0.0,
     "total_carb_g": 27.0,
     "total_fat_g": 30.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "161018": {
+   "allergens": [],
+   "ingredients": "Potatoes (Potatoes), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Fresh Thyme (Fresh Thyme), Parsley (Parsley), Ground White Pepper (White Peppercorns)",
+   "name": "Lyonnaise Potatoes",
+   "note": null,
+   "nutrition": {
+    "calories": 134,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.1,
+    "protein_g": 1.9,
+    "sat_fat_g": 0.7,
+    "sodium_mg": 337.2,
+    "sugars_g": 1.5,
+    "total_carb_g": 21.7,
+    "total_fat_g": 4.9,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -5938,6 +5980,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "205004": {
+   "allergens": [],
+   "ingredients": "Whole Cranberry Sauce (Cranberries, High Fructose Corn Syrup, Corn Syrup, Water)",
+   "name": "Cranberry Sauce",
+   "note": null,
+   "nutrition": {
+    "calories": 45,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 0.1,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 8.6,
+    "sugars_g": 11.2,
+    "total_carb_g": 11.5,
+    "total_fat_g": 0.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "211002": {
    "allergens": [
     "Milk",
@@ -8383,6 +8446,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300321": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Shiitake Mushrooms (Shiitake Mushrooms), Crimini Mushrooms (Mushrooms), Vegetable broth (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), White Vinegar (White Distilled Vinegar dilluted with Water to 5% Acidity.), Fresh Thyme (Fresh Thyme)",
+   "name": "White Bean & Wild Mushroom Ragout",
+   "note": null,
+   "nutrition": {
+    "calories": 183,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 10.5,
+    "protein_g": 9.7,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 124.5,
+    "sugars_g": 1.7,
+    "total_carb_g": 32.8,
+    "total_fat_g": 2.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300326": {
    "allergens": [],
    "ingredients": "Cherry & Onion Marmalade (Red Onions, Dark Sweet Cherries (Dark Sweet Cherries), Oranges , Dried Cherries, Red Wine Vinegar (Red Wine Vinegar, Water, Potassium Metabisulfite (preservative).), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Light Brown Sugar (Brown Sugar), Spanish Paprika (Paprika), Garlic Powder (Garlic. MAY CONTAIN NATURALLY OCCURRING SULFUR COMPOUNDS.), Onion Powder (Onion, silicon dioxide (anti-caking agent) MAY CONTAIN NATURALLY OCCURRING SULFUR COMPOUNDS.), Kosher Salt",
@@ -10110,6 +10196,31 @@
    "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
+  },
+  "300624": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Vegetable Stock (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Herb Seasoned Stuffing (MADE FROM: Enriched Wheat Flour (Flour, Niacin, Reduced Iron , Thiamine Monotriate, Riboflavin, Folic Acid), Whole Wheat Flour, Salt, Sugar, Contains 2% or Less of : Yeast, Vegetable Oils (Canola and/or Sunflower and /or Palm), Molasses, Spices, Celery, Onion Powder, Calcium Propionate To Extend Freshness Rosemary Extract And Ascorbic Acid To Protect Flavor, Malted Barley Flour, Soy Lecithin .CONTAINS: WHEAT, SOY.), Shallots (Shallots), Onions (Onions), Granny Smith Apples, Unsalted Butter (Cream (Milk), Natural Flavoring.), Italian Parsley (Italian Parsley), Sage (Sage)",
+   "name": "Apple Sage & Onion Stuffing",
+   "note": null,
+   "nutrition": {
+    "calories": 105,
+    "cholesterol_mg": 4.8,
+    "dietary_fiber_g": 1.2,
+    "protein_g": 2.5,
+    "sat_fat_g": 1.4,
+    "sodium_mg": 370.7,
+    "sugars_g": 3.0,
+    "total_carb_g": 17.7,
+    "total_fat_g": 2.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
+   "vegan": false,
+   "vegetarian": true
   },
   "300627": {
    "allergens": [
@@ -13119,15 +13230,14 @@
    "name": "Plain Bagel",
    "note": null,
    "nutrition": {
-    "calories": 330,
+    "calories": 337,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 4.0,
-    "protein_g": 12.0,
+    "dietary_fiber_g": 2.2,
+    "protein_g": 11.2,
     "sat_fat_g": 0.0,
-    "sodium_mg": 670.0,
-    "sugars_g": 6.0,
-    "total_carb_g": 69.0,
-    "total_fat_g": 1.0,
+    "sodium_mg": 516.5,
+    "total_carb_g": 71.9,
+    "total_fat_g": 1.1,
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
@@ -13139,7 +13249,7 @@
     "Eggs",
     "Wheat"
    ],
-   "ingredients": "Everything Bagel (Flour (wheat Flour, Malted Barley Flour), Water, Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Sesame Seeds, Poppy Seeds, Dehydrated Onion, Dehydrated Garlic, Wheat Flour, Molasses, Yeast, Cultured Wheat Starch, Enzymes, Malted Barley Flour, Ascorbic Acid Added As A Dough Conditioner, Xanthan Ghum, Corn Protein MAY CONTAIN EGGS)",
+   "ingredients": "Everything Bagel (Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Everything Blend (Sesame Seeds, Poppy Seeds, Dehydrated Onion, Salt, And Dehydrated Garlic), Contains Less Than 2% Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Gum Acacia, Yeast.MAY CONTAIN EGGS)",
    "name": "Everything Bagel",
    "note": null,
    "nutrition": {
@@ -13187,7 +13297,7 @@
     "Eggs",
     "Wheat"
    ],
-   "ingredients": "Whole Wheat Bagel (Flour (Wheat Flour, Malted Barley Flour), Water, Whole Wheat Flour, Sugar, Wheat Bran, Contains Less Than 2 % Of Each Of The Following: Salt, Degerminated Yellow Corn Meal, Yeast, Guar & Xanthan Gum Blend, Inactive Dry Yeast, Soybean Oil, Ascorbic Acid Added As A Dough Conditioner, Enzymes. MAY CONTAIN EGGS)",
+   "ingredients": "Whole Grain Bagel (Water, Whole Wheat Flour, Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Grain Blend (Rolled Wheat Flakes, Corn Grits, Sunflower Seeds, Flaxseeds, Millet, Rye Flakes, Rolled Oats, Barley Flakes, Buckwheat, Sorghum, Amaranth, Quinoa, Molasses Powder, Dried Honey, Whole Grain Spelt Flour, Rye Flour, Rye Sour (Rye Flour, Water, Starter Cultures, Lactic Acid, Tricalcium Phosphate), Canola Oil, Salt), Sugar, Contains Less Than 2% Of Each Of The Following: Salt, Vital Wheat Gluten, Degerminated Yellow Corn Meal, Yeast, Inactivated Dry Yeast, Ascorbic Acid, Enzymes, Molasses, Sesame Seeds. MAY CONTAIN EGGS Flour (Wheat Flour, Malted Barley Flour), Water, Whole Wheat Flour, Sugar, Wheat Bran, Contains less than 2 % of each of the following: Salt, Degerminated Yellow Corn Meal, Yeast, Guar & Xanthan Gum Blend, Inactive Dry Yeast, Soybean Oil, Ascorbic Acid Added as a Dough Conditioner, Enzymes)",
    "name": "Wholegrain Bagel",
    "note": null,
    "nutrition": {
@@ -15573,18 +15683,18 @@
    "name": "Plain Soy Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 73,
+    "calories": 18,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.3,
-    "protein_g": 4.7,
-    "sat_fat_g": 0.3,
-    "sodium_mg": 43.4,
-    "sugars_g": 3.3,
-    "total_carb_g": 6.7,
-    "total_fat_g": 2.7,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 1.2,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 10.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 1.7,
+    "total_fat_g": 0.7,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -16388,6 +16498,47 @@
    "portion": "1 ea",
    "vegan": false,
    "vegetarian": false
+  },
+  "999976": {
+   "allergens": [
+    "Eggs",
+    "Milk"
+   ],
+   "ingredients": null,
+   "name": "Selection Holiday Cookies",
+   "note": null,
+   "nutrition": {},
+   "portion": "2 each",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "999977": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Peanuts",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Chocolate Yule Log (Sugar, Cream Cheese (Pasteurized Cultured Milk And Cream, Salt, Stabilizers [Xanthan Gum And/or Carob Bean Gum, and/or Guar Gums]), Non-dairy Whipped Topping (Water, Vegetable Shortening [Partially Hydrogenated Palm Kernel Oil], Sucrose, Potato Dextrin, Modified Cellulose, Polysorbate 60, Natural And Artificial Flavor, Sorbitan Monostearate, Sodium Stearoyl Lactylate, Sodium Citrate, Soy Lecithin, Xanthan Gum, Annatto Color), Eggs, Flour (Bleached Wheat Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Soybean Oil, Cocoa Processed With Alkali, Red Frosting (Sugar, Shortening [Palm Oil, Canola And/or Soybean Oil, Mono And Diglycerides, Polysorbate 60, Tbhq], Water, Corn Syrup, High Fructose Corn Syrup, Corn Starch, Red 40 Lake, Red 3, Natural And Artificial Flavor, Salt, Guar Gum, Phosphoric Acid, Potassium Sorbate, Sodium Benzoate, Trans Shortening (Palm Oil, Mono & Diglycerides And 0.80% Polysorbate 60. Contains 2% Or Less Of The Following: Marshmallow (Corn Syrup, Sugar, Water, Tapioca Starch, Egg Whites, Salt, Propylene Glycol, Sodium Carboxymethylcellulose, Tartaric Acid, Natural And Artificial Flavors, Heliptropine, Hydrochloric Acid), Milk Powder (Pasteurized Skim Milk), Powdered Sugar (Dextrose, Partially Hydrogenated Palm Oil, Wheat Starch, Titanium Dioxide, Natural And Artificial Flavors), Corn Syrup, Baking Powder (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Monocalcium Phosphate), Vanilla (Water, Alcohol, Propylene Glycol, Sugar, Artificial Flavors, Caramel Color), Chocolate (Sugar, Palm Kernel Oil, Cocoa, Lactose, Hydrogenated Palm Oil, Soy Lecithin, Sorbitan Tristearate, Natural Vanilla), Cocoa, Fudge (Cocoa, Soybean Oil, Corn Syrup Solids, Palm Oil, Mono And Diglycerides, Soy Lecithin, Salt, Chocolate Liquor, Tbhq, Artificial Flavor), Coffee, Creme Base (Food Starch-modified, Dextrose, Salt, Titanium Dioxide, Carrageenan, Glucono Delta Lactone, Sodium Benzoate, Potassium Sorbate, Artificial Flavor, Yellow #5, Yellow #6), Salt, Baking Soda (Sodium Bicarbonate), Butter (Cream), Green Color (Water, Propylene Glycol, Yellow 5, Blue 1, Xanthan Gum. MANUFACTURED ON EQUIPMENT THAT ALSO PROCESSES PEANUTS AND TREE NUTS.)",
+   "name": "Chocolate Yule Log",
+   "note": null,
+   "nutrition": {
+    "calories": 350,
+    "cholesterol_mg": 50.0,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 3.0,
+    "sat_fat_g": 9.0,
+    "sodium_mg": 260.0,
+    "sugars_g": 31.0,
+    "total_carb_g": 42.0,
+    "total_fat_g": 19.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 slice",
+   "vegan": false,
+   "vegetarian": true
   },
   "999986": {
    "allergens": [],
