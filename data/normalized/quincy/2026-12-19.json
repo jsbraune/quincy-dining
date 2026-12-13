@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-06T22:12:27+00:00",
- "itemCount": 352,
+ "fetchedAt": "2026-12-13T08:23:55+00:00",
+ "itemCount": 360,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -31,6 +31,58 @@
        "name": "Steel Cut Oatmeal",
        "portion": "6 fl. oz",
        "recipeId": 31003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 78,
+       "name": "Cage Free Hard Boiled Eggs",
+       "portion": "1 each",
+       "recipeId": 161049,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 183,
+       "name": "Pancakes",
+       "portion": "2 each",
+       "recipeId": 36004,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 190,
+       "name": "Scrambled Cage Free Eggs",
+       "portion": "4 oz",
+       "recipeId": 61203,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 132,
+       "name": "Tofu Scramble",
+       "portion": "4 oz",
+       "recipeId": 142100,
        "tags": [
         "vegan",
         "vegetarian"
@@ -279,6 +331,19 @@
        "tags": [
         "vegetarian"
        ]
+      },
+      {
+       "allergens": [
+        "Wheat"
+       ],
+       "calories": 122,
+       "name": "Steel Cut Oatmeal",
+       "portion": "6 fl. oz",
+       "recipeId": 31003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
       }
      ],
      "name": "Build Your Own"
@@ -336,9 +401,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1148,6 +1213,37 @@
       }
      ],
      "name": "Bag Meal Beverages"
+    },
+    {
+     "categoryId": 1,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 80,
+       "name": "Chicken Sausage",
+       "portion": "1 each",
+       "recipeId": 89020,
+       "tags": []
+      }
+     ],
+     "name": "Breakfast Meats"
+    },
+    {
+     "categoryId": 14,
+     "items": [
+      {
+       "allergens": [],
+       "calories": 113,
+       "name": "Home Fried Potatoes",
+       "portion": "4 oz",
+       "recipeId": 161003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Starch And Potatoes"
     }
    ]
   },
@@ -1386,9 +1482,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 160,
+       "calories": 80,
        "name": "Chicken Sausage",
-       "portion": "2 each",
+       "portion": "1 each",
        "recipeId": 89020,
        "tags": []
       },
@@ -1500,9 +1596,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1876,6 +1972,20 @@
        "tags": [
         "vegan",
         "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 172,
+       "name": "Scrambled Tofu with Tomato & Scallion",
+       "portion": "4 oz",
+       "recipeId": 300485,
+       "tags": [
+        "vegan",
+        "vegetarian",
+        "halal"
        ]
       }
      ],
@@ -2848,9 +2958,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"

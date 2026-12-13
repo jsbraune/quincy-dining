@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T02:07:25+00:00",
+ "fetchedAt": "2026-12-13T08:23:55+00:00",
  "rows": [
   {
    "allergens": [
@@ -21808,11 +21808,11 @@
   },
   {
    "allergens": [],
-   "calories": 160,
-   "calories_from_fat": 90,
+   "calories": 80,
+   "calories_from_fat": 45,
    "cholesterol": {
-    "amount": "70mg",
-    "percent": 23.0
+    "amount": "35mg",
+    "percent": 12.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -21822,28 +21822,28 @@
    "ingredients": "Four Pepper Chicken Sausage (Chicken, Water, Salt, Potato Starch, Sugar, Spices, Dried Parsley, Made with Calcium Alginate Casing)",
    "name": "Chicken Sausage",
    "protein": {
-    "amount": "12g",
-    "percent": 24.0
+    "amount": "6g",
+    "percent": 12.0
    },
    "sat_fat": {
-    "amount": "3g",
-    "percent": 14.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "2 each",
+   "serving_size": "1 each",
    "sodium": {
-    "amount": "480mg",
-    "percent": 21.0
+    "amount": "240mg",
+    "percent": 10.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "4g",
+    "amount": "2g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "10g",
-    "percent": 13.0
+    "amount": "5g",
+    "percent": 6.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -30093,11 +30093,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 30,
-   "calories_from_fat": 11,
+   "calories": 60,
+   "calories_from_fat": 23,
    "cholesterol": {
-    "amount": "7.5mg",
-    "percent": 3.0
+    "amount": "15.1mg",
+    "percent": 5.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -30107,27 +30107,28 @@
    "ingredients": "Cottage Cheese (Cultured Pasteurized Skim Milk, Whey Protein Concentrate, Cream, Whey Salt, Modified Corn Starch, Potassium Hydroxide, Potassium Sorbate and Carbon Dioxide (to Maintain Freshness)Guar Gum, Carrageenan, Locust Bean Gum, Phosphoric Acid And Enzymes)",
    "name": "Cottage Cheese",
    "protein": {
-    "amount": "3.3g",
-    "percent": 6.0
+    "amount": "6.5g",
+    "percent": 13.0
    },
    "sat_fat": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "107.9mg",
-    "percent": 5.0
+    "amount": "215.8mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "2g"
    },
    "total_carb": {
-    "amount": "1.3g"
+    "amount": "2.5g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "1.3g",
-    "percent": 2.0
+    "amount": "2.5g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -35133,8 +35134,8 @@
    },
    "id": 141520,
    "information": "Pasta is a type of noodle and is a staple food of traditional Italian cuisine, with the first reference dating to 1154.",
-   "ingredients": "Barilla Plus Spaghetti (Water, Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Chunky Marinara Sauce (Vine-ripened Fresh Tomatoes, Blend Of ExtraVirgin Olive Oil And Sunflower Oil, Salt, Onions, Black Pepper, Basil, Oregano, Parsley, And Naturally Derived Citric Acid.), Parsley (Parsley)",
-   "name": "Barilla Plus Spaghetti in Sauce",
+   "ingredients": "Spaghetti Plus (Water, Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Chunky Marinara Sauce (Vine-ripened Fresh Tomatoes, Blend Of ExtraVirgin Olive Oil And Sunflower Oil, Salt, Onions, Black Pepper, Basil, Oregano, Parsley, And Naturally Derived Citric Acid.), Parsley (Parsley)",
+   "name": "Protein Plus Spaghetti in Sauce",
    "protein": {
     "amount": "9.9g",
     "percent": 19.0
@@ -81505,42 +81506,40 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 32,
-   "calories_from_fat": 18,
+   "calories": 16,
+   "calories_from_fat": 9,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "id": 255122,
    "information": null,
    "ingredients": "Monsoon Palak Paneer (Spinach, Water, Paneer Cheese, (Pasteurized Milk, Acetic Acid, Lactic Acid) Canola Oil) Braccall, Tomato Paste, Onions Milk Powder (Lactose, Non Dairy Creamer, Whole Milk Powder, Nonfat Dry Milk) Canola Oil Spices, Ginger, Garlic, Salt, Baking Soda, Black Salt MADE IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK, AND EGGS i)",
    "name": "Palak Paneer",
    "protein": {
-    "amount": "1.2g",
-    "percent": 2.0
+    "amount": "0.6g",
+    "percent": 1.0
    },
    "sat_fat": {
-    "amount": "0.2g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
-   "serving_size": "2 fl. oz",
+   "serving_size": "1 fl. oz",
    "sodium": {
-    "amount": "195.7mg",
-    "percent": 9.0
+    "amount": "97.8mg",
+    "percent": 4.0
    },
    "sugars": {
-    "amount": "0.4g"
+    "amount": "0.2g"
    },
    "total_carb": {
-    "amount": "2g",
-    "percent": 1.0
+    "amount": "1g"
    },
    "total_fat": {
-    "amount": "2g",
-    "percent": 3.0
+    "amount": "1g",
+    "percent": 1.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190794,6 +190793,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "618c714745e1fc4e08316c13af2e3980de49125ac97f6aeff60b1440c9ad699e",
+ "sha256": "90e1b6dda229e14d2386c16d56f7a5994c1cd60673e576efbd280fb38dfe213e",
  "table": "recipes"
 }

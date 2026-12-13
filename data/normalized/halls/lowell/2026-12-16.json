@@ -397,9 +397,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -657,9 +657,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1103,9 +1103,9 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 32,
+       "calories": 16,
        "name": "Palak Paneer",
-       "portion": "2 fl. oz",
+       "portion": "1 fl. oz",
        "recipeId": 255122,
        "tags": [
         "vegetarian"
@@ -1436,9 +1436,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
