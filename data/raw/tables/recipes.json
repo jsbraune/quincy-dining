@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T08:23:55+00:00",
+ "fetchedAt": "2026-12-14T05:24:02+00:00",
  "rows": [
   {
    "allergens": [
@@ -21808,11 +21808,11 @@
   },
   {
    "allergens": [],
-   "calories": 80,
-   "calories_from_fat": 45,
+   "calories": 160,
+   "calories_from_fat": 90,
    "cholesterol": {
-    "amount": "35mg",
-    "percent": 12.0
+    "amount": "70mg",
+    "percent": 23.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -21822,28 +21822,28 @@
    "ingredients": "Four Pepper Chicken Sausage (Chicken, Water, Salt, Potato Starch, Sugar, Spices, Dried Parsley, Made with Calcium Alginate Casing)",
    "name": "Chicken Sausage",
    "protein": {
-    "amount": "6g",
-    "percent": 12.0
+    "amount": "12g",
+    "percent": 24.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "3g",
+    "percent": 14.0
    },
-   "serving_size": "1 each",
+   "serving_size": "2 each",
    "sodium": {
-    "amount": "240mg",
-    "percent": 10.0
+    "amount": "480mg",
+    "percent": 21.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "2g",
+    "amount": "4g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "5g",
-    "percent": 6.0
+    "amount": "10g",
+    "percent": 13.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -30093,11 +30093,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 60,
-   "calories_from_fat": 23,
+   "calories": 30,
+   "calories_from_fat": 11,
    "cholesterol": {
-    "amount": "15.1mg",
-    "percent": 5.0
+    "amount": "7.5mg",
+    "percent": 3.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -30107,28 +30107,27 @@
    "ingredients": "Cottage Cheese (Cultured Pasteurized Skim Milk, Whey Protein Concentrate, Cream, Whey Salt, Modified Corn Starch, Potassium Hydroxide, Potassium Sorbate and Carbon Dioxide (to Maintain Freshness)Guar Gum, Carrageenan, Locust Bean Gum, Phosphoric Acid And Enzymes)",
    "name": "Cottage Cheese",
    "protein": {
-    "amount": "6.5g",
-    "percent": 13.0
+    "amount": "3.3g",
+    "percent": 6.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
-   "serving_size": "2 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "215.8mg",
-    "percent": 9.0
+    "amount": "107.9mg",
+    "percent": 5.0
    },
    "sugars": {
-    "amount": "2g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "2.5g",
-    "percent": 1.0
+    "amount": "1.3g"
    },
    "total_fat": {
-    "amount": "2.5g",
-    "percent": 3.0
+    "amount": "1.3g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -33747,42 +33746,41 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 64,
-   "calories_from_fat": 40,
+   "calories": 32,
+   "calories_from_fat": 20,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.5g",
-    "percent": 2.0
+    "amount": "0.2g",
+    "percent": 1.0
    },
    "id": 141007,
    "information": null,
    "ingredients": "Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
    "name": "Roasted Tofu",
    "protein": {
-    "amount": "5.1g",
-    "percent": 10.0
+    "amount": "2.5g",
+    "percent": 5.0
    },
    "sat_fat": {
-    "amount": "0.6g",
-    "percent": 3.0
-   },
-   "serving_size": "2 oz",
-   "sodium": {
-    "amount": "70.3mg",
-    "percent": 3.0
-   },
-   "sugars": {
-    "amount": "0.2g"
-   },
-   "total_carb": {
-    "amount": "1.4g",
+    "amount": "0.3g",
     "percent": 1.0
    },
+   "serving_size": "1 oz",
+   "sodium": {
+    "amount": "35.2mg",
+    "percent": 2.0
+   },
+   "sugars": {
+    "amount": "0.1g"
+   },
+   "total_carb": {
+    "amount": "0.7g"
+   },
    "total_fat": {
-    "amount": "4.4g",
-    "percent": 6.0
+    "amount": "2.2g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -71319,14 +71317,14 @@
   },
   {
    "allergens": [],
-   "calories": 81,
-   "calories_from_fat": 2,
+   "calories": 49,
+   "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "6.3g",
-    "percent": 22.0
+    "amount": "3.8g",
+    "percent": 13.0
    },
    "id": 204010,
    "information": null,
@@ -71338,17 +71336,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "5 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "4.3mg"
+    "amount": "2.6mg"
    },
    "sugars": null,
    "total_carb": {
-    "amount": "19.6g",
-    "percent": 7.0
+    "amount": "11.8g",
+    "percent": 4.0
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -177268,40 +177266,42 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 18,
-   "calories_from_fat": 6,
+   "calories": 73,
+   "calories_from_fat": 24,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "1.3g",
+    "percent": 5.0
    },
    "id": 700106,
    "information": null,
    "ingredients": "Simply Plain Dairy Free Soy Yogurt (Soy Milk (Water, Soybeans), Cane Sugar, Corn Starch, Tricalcium Phosphate, Pectin, Natural Flavor, Dipotassium Phosphate, Sea Salt, Citric Acid, Live And Active Cultures, Mixed Tocopherols And Vitamin C Ester (To Protect Freshness), Vitamin D2.)",
    "name": "Plain Soy Yogurt",
    "protein": {
-    "amount": "1.2g",
-    "percent": 2.0
+    "amount": "4.7g",
+    "percent": 9.0
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0.3g",
+    "percent": 2.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "10.8mg"
+    "amount": "43.4mg",
+    "percent": 2.0
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "3.3g"
    },
    "total_carb": {
-    "amount": "1.7g",
-    "percent": 1.0
+    "amount": "6.7g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "2.7g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190793,6 +190793,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "90e1b6dda229e14d2386c16d56f7a5994c1cd60673e576efbd280fb38dfe213e",
+ "sha256": "d75bb3ce6d69859a4c49580566c658c749d547ec8169294b7a16309bd0196e34",
  "table": "recipes"
 }
