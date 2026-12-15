@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-21",
+ "fetchedAt": "2026-12-15T06:05:52+00:00",
+ "itemCount": 119,
+ "locationNum": "09",
+ "meals": [
+  {
+   "meal": "lunch",
+   "sourceLabel": "Lunch",
+   "stations": [
+    {
+     "items": [
+      {
+       "name": "Lasagna Soup with Chicken Sausage"
+      },
+      {
+       "name": "Tomato Basil Soup"
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "items": [
+      {
+       "name": "Baby Arugula"
+      },
+      {
+       "name": "Black  Beans"
+      },
+      {
+       "name": "Butter   Beans"
+      },
+      {
+       "name": "Caesar Salad"
+      },
+      {
+       "name": "Corn Niblets"
+      },
+      {
+       "name": "Cottage Cheese"
+      },
+      {
+       "name": "Diced Onions"
+      },
+      {
+       "name": "Flaked Tuna"
+      },
+      {
+       "name": "Grape Tomatoes"
+      },
+      {
+       "name": "Hard Cooked Eggs"
+      },
+      {
+       "name": "Huds Boom Sauce"
+      },
+      {
+       "name": "Hummus"
+      },
+      {
+       "name": "Kalamata Olives"
+      },
+      {
+       "name": "Little Leaf Greens"
+      },
+      {
+       "name": "Quinoa Black Bean and Rost Corn Salad"
+      },
+      {
+       "name": "Roasted Diced Beets"
+      },
+      {
+       "name": "Seasoned Halal Chicken Breast"
+      },
+      {
+       "name": "Shredded Carrots"
+      },
+      {
+       "name": "Shredded Cheddar Cheese"
+      },
+      {
+       "name": "Sliced Avocado"
+      },
+      {
+       "name": "Sliced Cucumbers"
+      },
+      {
+       "name": "Sorghum"
+      },
+      {
+       "name": "Steamed Broccoli"
+      },
+      {
+       "name": "Suntan Pepper Strips"
+      },
+      {
+       "name": "Tofu"
+      },
+      {
+       "name": "Tricolor Quinoa"
+      },
+      {
+       "name": "Wonton Strips"
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "items": [
+      {
+       "name": "Boom Boom Sauce"
+      },
+      {
+       "name": "Cheddar Cheese"
+      },
+      {
+       "name": "Classic Chicken Salad"
+      },
+      {
+       "name": "Classic Cole Slaw"
+      },
+      {
+       "name": "Grilled Chicken Breast"
+      },
+      {
+       "name": "Kosher Dill Pickle Chips"
+      },
+      {
+       "name": "Leaf Lettuce"
+      },
+      {
+       "name": "No Nut Basil Pesto"
+      },
+      {
+       "name": "Roasted Low-Sodium Turkey"
+      },
+      {
+       "name": "Sliced Ham"
+      },
+      {
+       "name": "Sliced Red Onions"
+      },
+      {
+       "name": "Sliced Tomatoes"
+      },
+      {
+       "name": "Swiss Cheese"
+      },
+      {
+       "name": "Tuna Salad"
+      },
+      {
+       "name": "Western Style Guacamole"
+      }
+     ],
+     "name": "Sand/ Deli"
+    },
+    {
+     "items": [
+      {
+       "name": "Double Chocolate Chip Cookies"
+      }
+     ],
+     "name": "Desserts"
+    }
+   ]
+  },
+  {
+   "meal": "dinner",
+   "sourceLabel": "Dinner",
+   "stations": [
+    {
+     "items": [
+      {
+       "name": "Lasagna Soup with Chicken Sausage"
+      },
+      {
+       "name": "Tomato Basil Soup"
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "items": [
+      {
+       "name": "Baby Arugula"
+      },
+      {
+       "name": "Black  Beans"
+      },
+      {
+       "name": "Butter   Beans"
+      },
+      {
+       "name": "Caesar Salad"
+      },
+      {
+       "name": "Corn Niblets"
+      },
+      {
+       "name": "Cottage Cheese"
+      },
+      {
+       "name": "Diced Onions"
+      },
+      {
+       "name": "Flaked Tuna"
+      },
+      {
+       "name": "Grape Tomatoes"
+      },
+      {
+       "name": "Hard Cooked Eggs"
+      },
+      {
+       "name": "Huds Boom Sauce"
+      },
+      {
+       "name": "Hummus"
+      },
+      {
+       "name": "Kalamata Olives"
+      },
+      {
+       "name": "Little Leaf Greens"
+      },
+      {
+       "name": "Quinoa Black Bean and Rost Corn Salad"
+      },
+      {
+       "name": "Roasted Diced Beets"
+      },
+      {
+       "name": "Seasoned Halal Chicken Breast"
+      },
+      {
+       "name": "Shredded Carrots"
+      },
+      {
+       "name": "Shredded Cheddar Cheese"
+      },
+      {
+       "name": "Sliced Avocado"
+      },
+      {
+       "name": "Sliced Cucumbers"
+      },
+      {
+       "name": "Sorghum"
+      },
+      {
+       "name": "Steamed Broccoli"
+      },
+      {
+       "name": "Suntan Pepper Strips"
+      },
+      {
+       "name": "Tofu"
+      },
+      {
+       "name": "Tricolor Quinoa"
+      },
+      {
+       "name": "Wonton Strips"
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "items": [
+      {
+       "name": "General Gao's Chicken"
+      },
+      {
+       "name": "Grilled Chicken"
+      },
+      {
+       "name": "Pork Potsticker's"
+      }
+     ],
+     "name": "Entrees"
+    },
+    {
+     "items": [
+      {
+       "name": "General Tso's Tofu"
+      }
+     ],
+     "name": "Veg,Vegan"
+    },
+    {
+     "items": [
+      {
+       "name": "Scallion Fried Brown Rice"
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "items": [
+      {
+       "name": "Saute Portsmouth Vegetable Medley"
+      },
+      {
+       "name": "Steamed Broccoli"
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "items": [
+      {
+       "name": "Hard Boiled Adzuki Beans"
+      }
+     ],
+     "name": "Plant protein"
+    },
+    {
+     "items": [
+      {
+       "name": "Halal Chicken Stir-Fry"
+      }
+     ],
+     "name": "Halal"
+    },
+    {
+     "items": [
+      {
+       "name": "Lime Soft Serve"
+      },
+      {
+       "name": "Mango Soft serve"
+      },
+      {
+       "name": "Tres Leche Cake"
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "items": [
+      {
+       "name": "Sweet & Sour Sauce"
+      }
+     ],
+     "name": "Sides"
+    },
+    {
+     "items": [
+      {
+       "name": "Brown Rice"
+      }
+     ],
+     "name": "Brown Rice station"
+    },
+    {
+     "items": [
+      {
+       "name": "1% Milk 8z"
+      },
+      {
+       "name": "Assorted Bagels"
+      },
+      {
+       "name": "Blueberry Yogurt"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "CEREAL GM ASSORTED"
+      },
+      {
+       "name": "Can of Coke"
+      },
+      {
+       "name": "Can of Diet Coke"
+      },
+      {
+       "name": "Cheerios (Gluten Free)"
+      },
+      {
+       "name": "Cranberry Lime Seltzer"
+      },
+      {
+       "name": "Cream Cheese Packets Asst."
+      },
+      {
+       "name": "Dairy Free Vanilla Yogurt"
+      },
+      {
+       "name": "Fruit, Bananas"
+      },
+      {
+       "name": "Fruit, Local Apples"
+      },
+      {
+       "name": "Fruit, Oranges"
+      },
+      {
+       "name": "Granola"
+      },
+      {
+       "name": "Grape Preserves"
+      },
+      {
+       "name": "Hard Boiled Eggs"
+      },
+      {
+       "name": "Nature Valley Bar"
+      },
+      {
+       "name": "Pastry  Of The DAY"
+      },
+      {
+       "name": "Peach Yogurt"
+      },
+      {
+       "name": "Peanut Butter Spread"
+      },
+      {
+       "name": "Plain Soy Milk"
+      },
+      {
+       "name": "Pomegranate  Seltzer Water"
+      },
+      {
+       "name": "Quaker Instant Oatmeal Cups"
+      },
+      {
+       "name": "Raspberry Yogurt"
+      },
+      {
+       "name": "Tropicana Orange Juice"
+      },
+      {
+       "name": "Water Alum  Can 12oz"
+      },
+      {
+       "name": "Yogurt, Greek Plain"
+      }
+     ],
+     "name": "FLY-BY"
+    },
+    {
+     "items": [
+      {
+       "name": "Marinara Spaghetti Sauce"
+      },
+      {
+       "name": "Protein Plus Penne Pasta"
+      },
+      {
+       "name": "Vodka Sauce"
+      }
+     ],
+     "name": "Whole Grain Pasta Bar"
+    }
+   ]
+  }
+ ],
+ "mealsSha256": "54016dfebb623d72dda7a031a3c5f04f7f5b8922f3120b183c840b8591fdfcd8",
+ "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
+}

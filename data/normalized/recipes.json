@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:55:09+00:00",
+ "generatedAt": "2026-12-15T06:05:52+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3403,6 +3403,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "163044": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Rice (White Rice, Water), Baked Tofu (Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Kosher Salt, Ground Black Pepper, Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)), Celery (Celery), Kimchi (Napa Cabbage, Daikon Radish, Miso, (Filtered Water Soybean, Rice, Sea Salt)Garlic, Salt, Red Pepper Powder, Sugar, Scallions, Onion, Ginger.), Mushrooms (Mushrooms), Scallions (Fresh Scallions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)",
+   "name": "Fried Rice w/ Tofu and Kimchi",
+   "note": null,
+   "nutrition": {
+    "calories": 558,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 4.5,
+    "protein_g": 16.0,
+    "sat_fat_g": 2.3,
+    "sodium_mg": 940.0,
+    "sugars_g": 2.6,
+    "total_carb_g": 88.4,
+    "total_fat_g": 16.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "8 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "163046": {
    "allergens": [],
    "ingredients": "Water, Basmati Rice (White basmati rice.)",
@@ -6020,17 +6043,17 @@
    "name": "Blueberries",
    "note": null,
    "nutrition": {
-    "calories": 49,
+    "calories": 32,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 3.8,
+    "dietary_fiber_g": 2.5,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 2.6,
-    "total_carb_g": 11.8,
+    "sodium_mg": 1.7,
+    "total_carb_g": 7.9,
     "total_fat_g": 0.1,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -8971,6 +8994,27 @@
     "sugars_g": 2.4,
     "total_carb_g": 11.3,
     "total_fat_g": 18.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "300416": {
+   "allergens": [],
+   "ingredients": "Butternut Squash (Butternut Squash), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Italian Parsley (Italian Parsley), Kosher Salt, Ground Black Pepper",
+   "name": "Roasted Butternut Squash",
+   "note": null,
+   "nutrition": {
+    "calories": 45,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.1,
+    "protein_g": 0.9,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 62.0,
+    "sugars_g": 1.9,
+    "total_carb_g": 10.1,
+    "total_fat_g": 0.8,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -14281,6 +14325,32 @@
    "vegan": false,
    "vegetarian": false
   },
+  "501021": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chicken Breast (H) (Chicken Breast Boneless, Skinless.), Chicken Picatta Sauce - (Water, Lemons (LEMONS), Shallots (Shallots), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Butter (Cream (milk), salt.), Capers (Capers, Water, and Salt Vinegar.), Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Parsley (Parsley)), Liquid Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As Carrier For Citric Acid. Citric Acid Added To Preserve Color.), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Kosher Salt, Parsley (Parsley), Ground Black Pepper",
+   "name": "Chicken Francais",
+   "note": null,
+   "nutrition": {
+    "calories": 211,
+    "cholesterol_mg": 128.3,
+    "dietary_fiber_g": 0.6,
+    "protein_g": 28.1,
+    "sat_fat_g": 2.9,
+    "sodium_mg": 436.8,
+    "sugars_g": 0.9,
+    "total_carb_g": 7.7,
+    "total_fat_g": 7.0,
+    "trans_fat_g": 0.1
+   },
+   "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "501025": {
    "allergens": [],
    "ingredients": "Cauliflower Florets (Cauliflower), Crushed Tomatoes (Vine Ripened Unpeeled Tomatoes, Tomato Puree, Less than 2% of Citric Acid. Naturally Derived), Onions (Onions), Garbanzo Beans (Prepared Chick Peas, Water, Salt, Mustard Calcium Chloride (Firming Agent), and Disodium EDTA (Promotes Color Retention).), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Curry Powder (Spices (including Cumin, Fennel, Coriander, Mustard, Fenugreek, Chile powder, Clove, Ginger, Cinnamon, Cardamom), Turmeric, Salt. Contains: Mustard.)",
@@ -15215,6 +15285,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "508069": {
+   "allergens": [
+    "Wheat"
+   ],
+   "ingredients": "Swiss Chard (Swiss Chard), Water, Soft White Wheat berries , Green Lentils (French Green Lentils), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Scallions (Fresh Scallions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Spanish Paprika (Paprika), Kosher Salt, Ground Black Pepper",
+   "name": "Lentil, Swiss Chard & Wheat Berries",
+   "note": "A wheatberry is an entire wheat kernel (except for the hull). If milled, a wheatberry would become whole wheat flour.",
+   "nutrition": {
+    "calories": 224,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 10.9,
+    "protein_g": 10.3,
+    "sat_fat_g": 1.1,
+    "sodium_mg": 134.8,
+    "sugars_g": 1.7,
+    "total_carb_g": 31.8,
+    "total_fat_g": 7.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": false
+  },
   "508097": {
    "allergens": [],
    "ingredients": "White Rice, Spinach (Spinach), Water, Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Onions (Onions), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Red Wine Vinegar (Red Wine Vinegar, Water, Potassium Metabisulfite (preservative).), Dill (Fresh dill), Garlic (Garlic), Kosher Salt, Ground Black Pepper",
@@ -15910,18 +16003,18 @@
    "name": "Plain Soy Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 73,
+    "calories": 18,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.3,
-    "protein_g": 4.7,
-    "sat_fat_g": 0.3,
-    "sodium_mg": 43.4,
-    "sugars_g": 3.3,
-    "total_carb_g": 6.7,
-    "total_fat_g": 2.7,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 1.2,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 10.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 1.7,
+    "total_fat_g": 0.7,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -16038,6 +16131,31 @@
     "trans_fat_g": 0.2
    },
    "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "71367": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Protein Plus Cavatappi (Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Alfredo Sauce (Half & Half (Milk, Cream), Water, Parmesan Cheese (Pasteurized Cow's Milk, Cheese Culture, Salt, Enzymes), Heavy Cream, Butter (Cream, Salt), Cornstarch, Parmesan Cheese Flavor, Modified Food Starch, Natural Butter Flavor, Sea Salt, Granulated Garlic, Spices), Shaved Steak (Beef Shaved Steak), Suntan Peppers (Bell Peppers), Onions (Onions), Fajita Mix (Salt Sugar Spices, Vinegar flavor (Sodium Diacetate, Natural Flavoring) Garlic, Dextrose, Starch, Contains 2% or less of Caramel Color, Silicone dioxide. Smoke Flavor (Maltodextrin, smoke flavor). CONTAINS MUSTARD Black Pepper Onion, Lemon, Celery seed, Lemon Oil, Yellow Lake #5), Diced Tomato (Fresh Diced Tomatoes), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Water",
+   "name": "Creamy Fajita Beef Pasta",
+   "note": null,
+   "nutrition": {
+    "calories": 425,
+    "cholesterol_mg": 66.9,
+    "dietary_fiber_g": 3.4,
+    "protein_g": 19.8,
+    "sat_fat_g": 10.6,
+    "sodium_mg": 658.7,
+    "sugars_g": 4.8,
+    "total_carb_g": 33.5,
+    "total_fat_g": 25.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "8 oz",
    "vegan": false,
    "vegetarian": false
   },

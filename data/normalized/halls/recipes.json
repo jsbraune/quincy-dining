@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:56:31+00:00",
+ "generatedAt": "2026-12-15T06:06:47+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -1016,6 +1016,30 @@
     "total_carb_g": 0.0,
     "total_fat_g": 5.6,
     "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "111394": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chicken Thighs, (H) (Chicken Thighs Halal Boneless Skinless. Up To 3% Retained Water.), Stir Fry Sauce (Water, Sugar, Soy Sauce (Water, Salt, Soybeans, Wheat Flour), Salt, Modified Corn Starch, Yeast Extract (Yeast Extract, Salt, Water), Caramel Color, Natural and Artificial Mushroom Favor (Natural Flavoring, Artificial Flavoring, Salt, Disodium 5'-Inosinate and Disodium 5'-Guanylate as Flavor Enhancers). Contains Soybeans, Wheat.), Emerald Veggies (Broccoli Florets (Broccoli), Celery (Celery), Sliced Mushrooms (Mushrooms), Onions (Onions), Carrot Coins (Carrots)), Green Beans (Green Beans), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.)",
+   "name": "Halal Chicken Stir-Fry",
+   "note": null,
+   "nutrition": {
+    "calories": 104,
+    "cholesterol_mg": 70.9,
+    "dietary_fiber_g": 0.7,
+    "protein_g": 15.8,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 1731.3,
+    "sugars_g": 10.4,
+    "total_carb_g": 12.8,
+    "total_fat_g": 3.4,
+    "trans_fat_g": 0.2
    },
    "portion": "4 oz",
    "vegan": false,
@@ -4446,6 +4470,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "171086": {
+   "allergens": [],
+   "ingredients": "Stir Fry Vegetables (Ingredients: Broccoli, Zucchini, Summer Squash, Celery, Carrots and Red Pepper), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "name": "Saute Portsmouth Vegetable Medley",
+   "note": null,
+   "nutrition": {
+    "calories": 83,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 2.0,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 93.1,
+    "sugars_g": 3.0,
+    "total_carb_g": 5.0,
+    "total_fat_g": 6.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "171156": {
    "allergens": [],
    "ingredients": "Roasted Corn & Peppers (Sweet Corn, Onion, Red Bell Pepper, Green Bell Pepper, Olive Oil, Contains Less Than 2% Of Citric Acid, Dehydrated Garlic And Onion, Maltodextrin, Natural Flavors (Including Grill & Smoke), Paprika, Salt, Spices, Sugar)",
@@ -6455,17 +6500,17 @@
    "name": "Blueberries",
    "note": null,
    "nutrition": {
-    "calories": 49,
+    "calories": 32,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 3.8,
+    "dietary_fiber_g": 2.5,
     "protein_g": 0.0,
     "sat_fat_g": 0.0,
-    "sodium_mg": 2.6,
-    "total_carb_g": 11.8,
+    "sodium_mg": 1.7,
+    "total_carb_g": 7.9,
     "total_fat_g": 0.1,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -8806,6 +8851,30 @@
    "vegan": false,
    "vegetarian": true
   },
+  "300271": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Broccoli Florets (Broccoli), General Tso's Orange Ginger Sauce (Sugar, Water, Soy Sauce (Soybeans, Wheat, Water, Salt), Vinegar, Garlic Juice (Garlic Juice, Salt), Ketchup (Tomato Concentrate, Distilled Vinegar, Sugar, Salt, Onion Powder, Spice, Natural Flavoring), Soybean Oil, Garlic, Xanthan Gum, Spice, Natural Preservative.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Cornstarch (Corn Starch), Scallions (Scallions), Kosher Salt, Ground Black Pepper",
+   "name": "General Tso's Tofu",
+   "note": null,
+   "nutrition": {
+    "calories": 354,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 4.9,
+    "protein_g": 16.2,
+    "sat_fat_g": 2.0,
+    "sodium_mg": 340.6,
+    "sugars_g": 12.2,
+    "total_carb_g": 23.7,
+    "total_fat_g": 23.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "10 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300282": {
    "allergens": [],
    "ingredients": "Sugar (Sugar), Ground Cinnamon (Ground Cinnamon Bark)",
@@ -10823,6 +10892,29 @@
     "trans_fat_g": 0.0
    },
    "portion": "4 fl. oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "300678": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken Thigh Meat (Uncooked, Boneless, Skinless Diced Chicken Thigh Meat (Containing up to 15% of a Solution Of Water and Sea Salt.), General Gao's Sauce (Water, Fine Granulated Sugar (Sugar), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Sherry (Sherry Wine, Salt, Malic Acid, Caramel Color, Potassium Metabisulfite (Preservative), Potassium Sorbate (Preservative). Contains Sulfites.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Pure Toasted Sesame Oil (Sesame oil), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Kosher Salt, Orange Peel, Thai Bird Chili Pepper, Black Peppercorn (Black Peppercorns), Ground Black Pepper), Broccoli Florets (Broccoli), Cornstarch (Corn Starch), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.), Scallions (Fresh Scallions)",
+   "name": "General Gao's Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 275,
+    "cholesterol_mg": 64.9,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 15.2,
+    "sat_fat_g": 3.0,
+    "sodium_mg": 210.7,
+    "sugars_g": 6.8,
+    "total_carb_g": 20.3,
+    "total_fat_g": 15.8,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -15886,18 +15978,18 @@
    "name": "Plain Soy Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 73,
+    "calories": 18,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.3,
-    "protein_g": 4.7,
-    "sat_fat_g": 0.3,
-    "sodium_mg": 43.4,
-    "sugars_g": 3.3,
-    "total_carb_g": 6.7,
-    "total_fat_g": 2.7,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 1.2,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 10.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 1.7,
+    "total_fat_g": 0.7,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "1 oz",
    "vegan": true,
    "vegetarian": true
   },

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "fetchedAt": "2026-12-08T03:56:55+00:00",
+ "fetchedAt": "2026-12-15T06:05:47+00:00",
  "itemCount": 327,
  "location": "quincy",
  "locationId": 8,
@@ -470,9 +470,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 73,
+       "calories": 18,
        "name": "Plain Soy Yogurt",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 700106,
        "tags": [
         "vegan",
