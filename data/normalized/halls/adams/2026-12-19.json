@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T05:47:54+00:00",
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
  "hall": "adams",
  "hallName": "Adams House",
- "itemCount": 183,
+ "itemCount": 202,
  "locationNum": "09",
  "meals": [
   {
@@ -2292,6 +2292,201 @@
       }
      ],
      "name": "Extras"
+    },
+    {
+     "items": [
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 121,
+       "name": "1% Milk 8z",
+       "portion": "1 each",
+       "recipeId": 232007,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "name": "Assorted Bagels",
+       "portion": "1 each",
+       "recipeId": 213012,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Blueberry Yogurt",
+       "portion": "1 each",
+       "recipeId": 790505,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Butter",
+       "portion": "1 each",
+       "recipeId": 120897,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "CEREAL GM ASSORTED",
+       "portion": "1 each",
+       "recipeId": 790553,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Can of Diet Coke",
+       "portion": "1 each",
+       "recipeId": 791205,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 130,
+       "name": "Dairy Free Vanilla Yogurt",
+       "portion": "1 each",
+       "recipeId": 10046,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 65,
+       "name": "Fruit, Local Apples",
+       "portion": "1 each",
+       "recipeId": 201002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 53,
+       "name": "Fruit, Oranges",
+       "portion": "1 each",
+       "recipeId": 201003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 71,
+       "name": "Grape Preserves",
+       "portion": "1 oz",
+       "recipeId": 195004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 120,
+       "name": "Hard Boiled Eggs",
+       "portion": "1 pack",
+       "recipeId": 10206,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 32,
+       "name": "Italian Lite dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290056,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts"
+       ],
+       "calories": 190,
+       "name": "Nature Valley Bar",
+       "portion": "1 each",
+       "recipeId": 790571,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pastry  Of The DAY",
+       "portion": "1 each",
+       "recipeId": 300101,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans"
+       ],
+       "name": "Peanut Butter Spread",
+       "portion": "1 each",
+       "recipeId": 10159,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 180,
+       "name": "Quaker Instant Oatmeal Cups",
+       "portion": "1 each",
+       "recipeId": 790513,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Tropicana Orange Juice",
+       "portion": "1 each",
+       "recipeId": 791099,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Water Alum  Can 12oz",
+       "portion": "1 each",
+       "recipeId": 791648,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 80,
+       "name": "Yogurt, Greek Plain",
+       "portion": "1 each",
+       "recipeId": 790873,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "FLY BY BREAKFAST"
     },
     {
      "items": [

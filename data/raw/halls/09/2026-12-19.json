@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T05:47:54+00:00",
- "itemCount": 183,
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
+ "itemCount": 202,
  "locationNum": "09",
  "meals": [
   {
@@ -743,6 +743,68 @@
     {
      "items": [
       {
+       "name": "1% Milk 8z"
+      },
+      {
+       "name": "Assorted Bagels"
+      },
+      {
+       "name": "Blueberry Yogurt"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "CEREAL GM ASSORTED"
+      },
+      {
+       "name": "Can of Diet Coke"
+      },
+      {
+       "name": "Dairy Free Vanilla Yogurt"
+      },
+      {
+       "name": "Fruit, Local Apples"
+      },
+      {
+       "name": "Fruit, Oranges"
+      },
+      {
+       "name": "Grape Preserves"
+      },
+      {
+       "name": "Hard Boiled Eggs"
+      },
+      {
+       "name": "Italian Lite dressing (pc)"
+      },
+      {
+       "name": "Nature Valley Bar"
+      },
+      {
+       "name": "Pastry  Of The DAY"
+      },
+      {
+       "name": "Peanut Butter Spread"
+      },
+      {
+       "name": "Quaker Instant Oatmeal Cups"
+      },
+      {
+       "name": "Tropicana Orange Juice"
+      },
+      {
+       "name": "Water Alum  Can 12oz"
+      },
+      {
+       "name": "Yogurt, Greek Plain"
+      }
+     ],
+     "name": "FLY BY BREAKFAST"
+    },
+    {
+     "items": [
+      {
        "name": "Marinara Spaghetti Sauce"
       },
       {
@@ -757,6 +819,6 @@
    ]
   }
  ],
- "mealsSha256": "aa4c383268ed54d5ac021add871e56d679f919608bfac8049df2cc731d028e3c",
+ "mealsSha256": "ac6fec036fe2cd9f4142af8a080936b6d9a2cc0091e26c32ea1e71bdda5f0d48",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

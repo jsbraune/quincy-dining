@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "fetchedAt": "2026-12-10T05:26:24+00:00",
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
  "itemCount": 176,
  "locationNum": "30",
  "meals": [
@@ -607,7 +607,7 @@
        "name": "Raspberry Soft serve"
       },
       {
-       "name": "Strawberry Cream Cake"
+       "name": "Tres Leche Cake"
       }
      ],
      "name": "Desserts"
@@ -736,6 +736,6 @@
    ]
   }
  ],
- "mealsSha256": "337065266022e7ff82d70ca7854429d42373612face6b35c0ddd123a26eedd97",
+ "mealsSha256": "eefc5804fe5e38369e391ef4c4946022fbfaf356f282272c4b7df518131fa31c",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

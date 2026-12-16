@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
  "hall": "annenberg",
  "hallName": "Annenberg Hall",
  "itemCount": 183,
@@ -1126,10 +1126,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 76,
-       "name": "Roasted Carrots & Parsnips with Coriander",
-       "portion": "4 oz",
-       "recipeId": 300389,
+       "name": "Chefs Choice",
+       "portion": "1 each",
+       "recipeId": 111000,
        "tags": [
         "vegan",
         "vegetarian"

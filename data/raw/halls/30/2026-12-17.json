@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
  "itemCount": 183,
  "locationNum": "30",
  "meals": [
@@ -359,7 +359,7 @@
     {
      "items": [
       {
-       "name": "Roasted Carrots & Parsnips with Coriander"
+       "name": "Chefs Choice"
       },
       {
        "name": "Steamed Spinach"
@@ -757,6 +757,6 @@
    ]
   }
  ],
- "mealsSha256": "fce2f4f908549ace7d0dde902bb00adb422fd0bef4ea76e4a7af2d7c70d95bab",
+ "mealsSha256": "6673acb9216ad6a018ea666411f362f45c8439054764609b671bc81c7715aa13",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

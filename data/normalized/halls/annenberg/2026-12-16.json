@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "fetchedAt": "2026-12-10T05:26:24+00:00",
+ "fetchedAt": "2026-12-16T04:05:34+00:00",
  "hall": "annenberg",
  "hallName": "Annenberg Hall",
  "itemCount": 176,
@@ -1845,10 +1845,10 @@
         "Tree Nuts",
         "Wheat"
        ],
-       "calories": 480,
-       "name": "Strawberry Cream Cake",
+       "calories": 350,
+       "name": "Tres Leche Cake",
        "portion": "1 piece",
-       "recipeId": 599028,
+       "recipeId": 599022,
        "tags": [
         "vegetarian"
        ]
