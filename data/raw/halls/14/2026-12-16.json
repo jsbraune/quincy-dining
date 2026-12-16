@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "fetchedAt": "2026-12-10T05:26:24+00:00",
- "itemCount": 160,
+ "fetchedAt": "2026-12-16T22:28:22+00:00",
+ "itemCount": 163,
  "locationNum": "14",
  "meals": [
   {
@@ -473,7 +473,16 @@
     {
      "items": [
       {
+       "name": "Cheese Pizza"
+      },
+      {
+       "name": "Honey Glazed Ribs"
+      },
+      {
        "name": "Locally Caught Fresh Fish, Blackened with Cajun Seasonings"
+      },
+      {
+       "name": "Pepperoni Pizza"
       },
       {
        "name": "Smokey Chicken Wings"
@@ -484,7 +493,7 @@
     {
      "items": [
       {
-       "name": "Cajun Teriyaki Apriocot Glazed Tofu"
+       "name": "Vegan Cumin and Chili Spiced Quinoa"
       }
      ],
      "name": "Veg,Vegan"
@@ -492,7 +501,7 @@
     {
      "items": [
       {
-       "name": "Herbed and White Cheddar Polenta"
+       "name": "Herbed Orzo"
       }
      ],
      "name": "Starch And Potatoes"
@@ -503,7 +512,7 @@
        "name": "Cajun Green Beans with Tomato & Onion"
       },
       {
-       "name": "Honey Fired Brussels Sprouts"
+       "name": "Winter Citrus Syrup"
       }
      ],
      "name": "Vegetables"
@@ -668,6 +677,6 @@
    ]
   }
  ],
- "mealsSha256": "07ec0e49ee488306745b9e54be5acb4c12e7d17eac608b4ed2863269e74c633a",
+ "mealsSha256": "5c5183d2124d4215f95abc4b23281be4f8568fe85f5242b331cda24a616347d8",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

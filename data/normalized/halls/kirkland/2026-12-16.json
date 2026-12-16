@@ -1,9 +1,9 @@
 {
  "date": "2026-12-16",
- "fetchedAt": "2026-12-10T05:26:24+00:00",
+ "fetchedAt": "2026-12-16T22:28:22+00:00",
  "hall": "kirkland",
  "hallName": "Kirkland House",
- "itemCount": 160,
+ "itemCount": 163,
  "locationNum": "14",
  "meals": [
   {
@@ -1457,12 +1457,44 @@
      "items": [
       {
        "allergens": [
+        "Milk",
+        "Wheat"
+       ],
+       "calories": 263,
+       "name": "Cheese Pizza",
+       "portion": "1 slice",
+       "recipeId": 141199,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 624,
+       "name": "Honey Glazed Ribs",
+       "portion": "7 oz",
+       "recipeId": 300292,
+       "tags": []
+      },
+      {
+       "allergens": [
         "Fish"
        ],
        "calories": 171,
        "name": "Locally Caught Fresh Fish, Blackened with Cajun Seasonings",
        "portion": "4 oz",
        "recipeId": 121057,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Wheat"
+       ],
+       "calories": 263,
+       "name": "Pepperoni Pizza",
+       "portion": "1 slice",
+       "recipeId": 140001,
        "tags": []
       },
       {
@@ -1480,12 +1512,17 @@
      "items": [
       {
        "allergens": [
-        "Soybeans"
+        "Eggs",
+        "Milk",
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts",
+        "Wheat"
        ],
-       "calories": 285,
-       "name": "Cajun Teriyaki Apriocot Glazed Tofu",
-       "portion": "4 oz",
-       "recipeId": 301107,
+       "calories": 505,
+       "name": "Vegan Cumin and Chili Spiced Quinoa",
+       "portion": "8 oz",
+       "recipeId": 700056,
        "tags": [
         "vegan",
         "vegetarian"
@@ -1497,17 +1534,9 @@
     {
      "items": [
       {
-       "allergens": [
-        "Milk",
-        "Soybeans"
-       ],
-       "calories": 247,
-       "name": "Herbed and White Cheddar Polenta",
-       "portion": "4 fl. oz",
-       "recipeId": 301067,
-       "tags": [
-        "vegetarian"
-       ]
+       "allergens": [],
+       "name": "Herbed Orzo",
+       "tags": []
       }
      ],
      "name": "Starch And Potatoes"
@@ -1527,14 +1556,8 @@
       },
       {
        "allergens": [],
-       "calories": 259,
-       "name": "Honey Fired Brussels Sprouts",
-       "portion": "4 oz",
-       "recipeId": 301068,
-       "tags": [
-        "vegan",
-        "vegetarian"
-       ]
+       "name": "Winter Citrus Syrup",
+       "tags": []
       }
      ],
      "name": "Vegetables"
