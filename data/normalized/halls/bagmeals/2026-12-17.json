@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-16T19:16:14+00:00",
  "hall": "bagmeals",
  "hallName": "Bag Meals",
  "itemCount": 166,
@@ -1500,13 +1500,12 @@
      "items": [
       {
        "allergens": [],
-       "calories": 118,
-       "name": "Roasted Sweet Corn, Sorghum & Peppers",
+       "calories": 129,
+       "name": "Cannelini Beans with Lemon & Spinach",
        "portion": "4 oz",
-       "recipeId": 300328,
+       "recipeId": 144041,
        "tags": [
-        "vegan",
-        "vegetarian"
+        "vegan"
        ]
       }
      ],

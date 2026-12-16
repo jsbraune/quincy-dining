@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T05:47:54+00:00",
- "itemCount": 136,
+ "fetchedAt": "2026-12-16T19:16:14+00:00",
+ "itemCount": 115,
  "locationNum": "08",
  "meals": [
   {
@@ -230,6 +230,98 @@
     {
      "items": [
       {
+       "name": "Baby Arugula"
+      },
+      {
+       "name": "Barley"
+      },
+      {
+       "name": "Caesar Salad"
+      },
+      {
+       "name": "Cannellini Beans"
+      },
+      {
+       "name": "Corn Niblets"
+      },
+      {
+       "name": "Cottage Cheese"
+      },
+      {
+       "name": "Cranberries"
+      },
+      {
+       "name": "Currried Cauliflower Salad"
+      },
+      {
+       "name": "Diced Onions"
+      },
+      {
+       "name": "Feta Cheese"
+      },
+      {
+       "name": "Flaked Tuna"
+      },
+      {
+       "name": "Grape Tomatoes"
+      },
+      {
+       "name": "Hard Cooked Eggs"
+      },
+      {
+       "name": "Huds Boom Sauce"
+      },
+      {
+       "name": "Hummus"
+      },
+      {
+       "name": "Kalamata Olives"
+      },
+      {
+       "name": "Kidney Beans"
+      },
+      {
+       "name": "Little Leaf Greens"
+      },
+      {
+       "name": "Roasted Butternut Squash"
+      },
+      {
+       "name": "Seasoned Halal Chicken Breast"
+      },
+      {
+       "name": "Sesame Lime Vinaigrette"
+      },
+      {
+       "name": "Shredded Carrots"
+      },
+      {
+       "name": "Sliced Avocado"
+      },
+      {
+       "name": "Sliced Cucumbers"
+      },
+      {
+       "name": "Steamed Broccoli"
+      },
+      {
+       "name": "Suntan Pepper Strips"
+      },
+      {
+       "name": "Tabouleh Salad"
+      },
+      {
+       "name": "Tofu"
+      },
+      {
+       "name": "Tricolor Quinoa"
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "items": [
+      {
        "name": "Cheddar Cheese"
       },
       {
@@ -398,229 +490,8 @@
      "name": "Chili Bar/Stew"
     }
    ]
-  },
-  {
-   "meal": "dinner",
-   "sourceLabel": "DINNER",
-   "stations": [
-    {
-     "items": [
-      {
-       "name": "Black Bean Soup"
-      },
-      {
-       "name": "Kale Soup with Uncured Chourico"
-      }
-     ],
-     "name": "Today's Soup"
-    },
-    {
-     "items": [
-      {
-       "name": "Cilantro and Lime Marinated Shrimp"
-      },
-      {
-       "name": "Halal Beef Taco Meat"
-      }
-     ],
-     "name": "Entrees"
-    },
-    {
-     "items": [
-      {
-       "name": "Plant Based Chorizo Crumbles vegan"
-      }
-     ],
-     "name": "Veg,Vegan"
-    },
-    {
-     "items": [
-      {
-       "name": "Cilantro   Lime Rice"
-      }
-     ],
-     "name": "Starch And Potatoes"
-    },
-    {
-     "items": [
-      {
-       "name": "Sauteed Peppers & Onions"
-      },
-      {
-       "name": "Sauteed Zucchini and Squash"
-      }
-     ],
-     "name": "Vegetables"
-    },
-    {
-     "items": [
-      {
-       "name": "Refried Homemade Beans"
-      }
-     ],
-     "name": "Plant protein"
-    },
-    {
-     "items": [
-      {
-       "name": "Halal Beef Taco Meat"
-      }
-     ],
-     "name": "Halal"
-    },
-    {
-     "items": [
-      {
-       "name": "Chocolate Chip Cookie Bar"
-      },
-      {
-       "name": "Orange Soft serve"
-      },
-      {
-       "name": "Raspberry Soft serve"
-      }
-     ],
-     "name": "Desserts"
-    },
-    {
-     "items": [
-      {
-       "name": "Cage Free Eggs Cooked to Order"
-      },
-      {
-       "name": "Cage-Free Egg Whites Cooked to Order"
-      },
-      {
-       "name": "Cheddar Cheese"
-      },
-      {
-       "name": "Cheese Quesadilla"
-      },
-      {
-       "name": "Chicken Quesadilla"
-      },
-      {
-       "name": "Frankfurter Rolls"
-      },
-      {
-       "name": "French Fries"
-      },
-      {
-       "name": "Grilled All Beef Old Neighborhood Hot Dog"
-      },
-      {
-       "name": "Grilled Burger"
-      },
-      {
-       "name": "Grilled Burger Halal"
-      },
-      {
-       "name": "Grilled Cheese Sandwich"
-      },
-      {
-       "name": "Grilled Chicken"
-      },
-      {
-       "name": "Hamburger Rolls"
-      },
-      {
-       "name": "Huds Boom Sauce"
-      },
-      {
-       "name": "Jackfruit Burger"
-      },
-      {
-       "name": "Leaf Lettuce"
-      },
-      {
-       "name": "Nashville Hot Chicken Sandwich"
-      },
-      {
-       "name": "Sliced Red Onions"
-      },
-      {
-       "name": "Sliced Tomatoes"
-      },
-      {
-       "name": "Sour Cream"
-      },
-      {
-       "name": "Thick and Chunky Mild Salsa"
-      },
-      {
-       "name": "Wheat Hamburger Rolls"
-      }
-     ],
-     "name": "From the Grill"
-    },
-    {
-     "items": [
-      {
-       "name": "Sour Cream"
-      },
-      {
-       "name": "Thick and Chunky Mild Salsa"
-      },
-      {
-       "name": "Western Style Guacamole"
-      }
-     ],
-     "name": "Sides"
-    },
-    {
-     "items": [
-      {
-       "name": "Brown Rice"
-      }
-     ],
-     "name": "Brown Rice station"
-    },
-    {
-     "items": [
-      {
-       "name": "Chobani Nonfat Plain Greek Yogurt"
-      },
-      {
-       "name": "Chobani Plain Greek Yogurt"
-      },
-      {
-       "name": "Fresh Fruit Salad"
-      },
-      {
-       "name": "Low  Fat Chobani Plain Yogurt"
-      },
-      {
-       "name": "Napa kimchi"
-      },
-      {
-       "name": "Pickled Okra"
-      },
-      {
-       "name": "Pickled Pepper Hot Cherry"
-      },
-      {
-       "name": "Plain Soy Yogurt"
-      }
-     ],
-     "name": "Gut Health Station"
-    },
-    {
-     "items": [
-      {
-       "name": "Marinara Spaghetti Sauce"
-      },
-      {
-       "name": "Protein Plus Penne Pasta"
-      },
-      {
-       "name": "Roasted Garlic and Wine  Sauce"
-      }
-     ],
-     "name": "Whole Grain Pasta Bar"
-    }
-   ]
   }
  ],
- "mealsSha256": "8fb2133619f8998d67180d5461c47da7ff4550ee6f7b6433e0728561ccfd26b8",
+ "mealsSha256": "195055a3ea1a1a9819e82d5c56288aed0e64544c151fde1a422ded9a5a1385a4",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

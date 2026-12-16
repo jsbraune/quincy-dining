@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-16T19:16:14+00:00",
  "itemCount": 166,
  "locationNum": "07",
  "meals": [
@@ -503,7 +503,7 @@
     {
      "items": [
       {
-       "name": "Roasted Sweet Corn, Sorghum & Peppers"
+       "name": "Cannelini Beans with Lemon & Spinach"
       }
      ],
      "name": "Plant protein"
@@ -686,6 +686,6 @@
    ]
   }
  ],
- "mealsSha256": "d32ce6c383605d4bfbbd1ef6697c892bf2e87755a42de50992356bb5bf9bb682",
+ "mealsSha256": "1ac68ff3fbc57a98bef0cc8e10c2d89b1d7ddac2c2b1aef1ca49ad738c6b9cb8",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }
