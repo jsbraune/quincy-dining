@@ -1917,7 +1917,7 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 405,
+       "calories": 400,
        "name": "Dan Dan Noodles with Pork",
        "portion": "8 oz",
        "recipeId": 301095,
@@ -1954,7 +1954,7 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 172,
+       "calories": 171,
        "name": "Scrambled Tofu with Tomato & Scallion",
        "portion": "4 oz",
        "recipeId": 300485,
@@ -1990,7 +1990,7 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 172,
+       "calories": 171,
        "name": "Scrambled Tofu with Tomato & Scallion",
        "portion": "4 oz",
        "recipeId": 300485,
@@ -3139,9 +3139,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 26,
+       "calories": 106,
        "name": "Farro with Dill",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 150045,
        "tags": [
         "vegan",
@@ -3190,9 +3190,9 @@
       },
       {
        "allergens": [],
-       "calories": 59,
+       "calories": 118,
        "name": "Sweet Roasted Potatoes",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 161071,
        "tags": [
         "vegan",

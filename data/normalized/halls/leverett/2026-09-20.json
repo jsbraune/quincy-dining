@@ -584,9 +584,9 @@
       },
       {
        "allergens": [],
-       "calories": 29,
+       "calories": 57,
        "name": "Chick Peas",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 173012,
        "tags": [
         "vegan",
@@ -642,9 +642,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 26,
+       "calories": 106,
        "name": "Farro with Dill",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 150045,
        "tags": [
         "vegan",
@@ -809,9 +809,9 @@
       },
       {
        "allergens": [],
-       "calories": 19,
+       "calories": 5,
        "name": "Spinach Salad Base",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 175050,
        "tags": [
         "vegan",
@@ -842,9 +842,9 @@
       },
       {
        "allergens": [],
-       "calories": 59,
+       "calories": 118,
        "name": "Sweet Roasted Potatoes",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 161071,
        "tags": [
         "vegan",
@@ -1222,9 +1222,9 @@
       },
       {
        "allergens": [],
-       "calories": 29,
+       "calories": 57,
        "name": "Chick Peas",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 173012,
        "tags": [
         "vegan",
@@ -1280,9 +1280,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 26,
+       "calories": 106,
        "name": "Farro with Dill",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 150045,
        "tags": [
         "vegan",
@@ -1447,9 +1447,9 @@
       },
       {
        "allergens": [],
-       "calories": 19,
+       "calories": 5,
        "name": "Spinach Salad Base",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 175050,
        "tags": [
         "vegan",
@@ -1480,9 +1480,9 @@
       },
       {
        "allergens": [],
-       "calories": 59,
+       "calories": 118,
        "name": "Sweet Roasted Potatoes",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 161071,
        "tags": [
         "vegan",
@@ -1537,7 +1537,7 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 187,
+       "calories": 186,
        "name": "Jackfruit Meatballs in Mushroom Gravy",
        "portion": "6 oz",
        "recipeId": 300990,
@@ -1746,9 +1746,9 @@
         "Peanuts",
         "Soybeans"
        ],
-       "calories": 284,
+       "calories": 142,
        "name": "Plain M&M Topping",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 189013,
        "tags": [
         "vegetarian"
