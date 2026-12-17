@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:19:56+00:00",
+ "generatedAt": "2026-12-17T15:37:03+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3373,6 +3373,28 @@
     "total_carb_g": 8.0,
     "total_fat_g": 0.0,
     "trans_fat_g": 0.0
+   },
+   "portion": "1 fl. oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "157024": {
+   "allergens": [
+    "Fish"
+   ],
+   "ingredients": "Fish Sauce (Anchovy Fish, Salt, sugar, Water.)",
+   "name": "Fish Sauce",
+   "note": null,
+   "nutrition": {
+    "calories": 10,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 1.4,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 2225.8,
+    "sugars_g": 1.0,
+    "total_carb_g": 1.0,
+    "total_fat_g": 0.0
    },
    "portion": "1 fl. oz",
    "vegan": true,
@@ -12877,6 +12899,31 @@
    "vegan": true,
    "vegetarian": true
   },
+  "301015": {
+   "allergens": [
+    "Fish",
+    "Milk",
+    "Tree Nuts"
+   ],
+   "ingredients": "Red's Best Catch of the day, Green Curry Sauce (Ingredients: Coconut Cream, Water, Cream, Fishsauce (Anchovy Sauce [Anchovy, Sea Salt], Water, salt, Cane Sugar), Sugar, Green Curry Paste (green Chili Peppers, Onion, Ginger, Sea Salt, lemongrass, Garlic, Vinegar, Spices, Dehydratedgarlic And Onion, Yeast, Flavors, Lime Juice concentrate), Jalapeno Peppers, Contains Lessthan 2% Of: Canola Oil, Cilantro, Modified Food starch, Onions, Garlic, Salt, Turmeric, Flavoring, spice. Contains: Anchovy, Milk, Coconut), Scallions (Fresh Scallions)",
+   "name": "Red's Best with Green Curry",
+   "note": null,
+   "nutrition": {
+    "calories": 143,
+    "cholesterol_mg": 55.8,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 20.9,
+    "sat_fat_g": 3.3,
+    "sodium_mg": 62.6,
+    "sugars_g": 2.4,
+    "total_carb_g": 3.0,
+    "total_fat_g": 5.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301030": {
    "allergens": [
     "Soybeans"
@@ -15193,6 +15240,33 @@
    "vegan": false,
    "vegetarian": true
   },
+  "505036": {
+   "allergens": [
+    "Crustacean Shellfish",
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Breaded Popcorn Shrimp (Shrimp, Enriched Wheat Flour (Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Bleached Wheat Flour, Cottonseed And/Or Soybean Oil, Salt, Modified Corn Starch, Leavening (Sodium Bicarbonate, Sodium Aluminum Phosphate, Monocalcium Phosphate), Yellow Corn Flour, Maltodextrin, Garlic and Onion Powder, White Pepper, Egg Whites, Dry Buttermilk, Spices, Sugar, Black Pepper, Lemon Juice Powder (with Corn Syrup Solids), Sodium Tripolyphosphate (for Moisture Retention), Autolyzed Yeast, Citric Acid, Dextrin, Dextrose, Extractives of Paprika, Disodium Inosinate and Guanylate (flavor enhancers), Natural Butter Flavor, Spice Extracts (Paprika, Turmeric), Xntham Gum, Hydrogenated Soybean Oil, Parsley, Culture, Sodium Bisulfite (preservative).)",
+   "name": "Popcorn Shrimp",
+   "note": null,
+   "nutrition": {
+    "calories": 524,
+    "cholesterol_mg": 98.7,
+    "dietary_fiber_g": 1.2,
+    "protein_g": 13.3,
+    "sat_fat_g": 6.5,
+    "sodium_mg": 1944.2,
+    "sugars_g": 0.2,
+    "total_carb_g": 47.6,
+    "total_fat_g": 32.1,
+    "trans_fat_g": 7.1
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "505051": {
    "allergens": [
     "Eggs",
@@ -15474,6 +15548,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "566191": {
+   "allergens": [],
+   "ingredients": "Okra, Grape Tomato, Onions (Onions), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Kosher Salt, Ground Black Pepper",
+   "name": "Roasted Okra, Onions and Tomato",
+   "note": null,
+   "nutrition": {
+    "calories": 60,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 5.3,
+    "protein_g": 1.2,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 212.1,
+    "sugars_g": 3.3,
+    "total_carb_g": 8.4,
+    "total_fat_g": 2.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "566410": {
    "allergens": [
     "Soybeans"
@@ -15683,6 +15778,34 @@
     "sugars_g": 36.0,
     "total_carb_g": 52.0,
     "total_fat_g": 29.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 piece",
+   "vegan": false,
+   "vegetarian": true
+  },
+  "599029": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Peanuts",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Ricotta Square 24 CT (Ricotta Cheese (Milk, Vinegar, and Salt), Ricotta Cheese (Pasteurized Whey, Cream, Milk), Sugar, Wheat Four, Enriched Four (Wheat Four, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Margarine (Soybean Oil, Palm Oil, Water, Salt, Mono and Diglycerides, Soy Lecithin, Sodium Benzoate [Preservative], Natural Butter Flavor, Colored with Annatto, Vitamin A Palmitate Added), Palm Oil, Eggs. Malted Barley Flour, Artificial Flavor and Color, Natural Flavor, Nonfat Dry Milk, Milk Proteins. MANUFACTURED ON EQUIPMENT THAT ALSO PROCESSES PEANUTS AND TREE NUTS.)",
+   "name": "Ricotta Squares",
+   "note": null,
+   "nutrition": {
+    "calories": 420,
+    "cholesterol_mg": 45.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 10.5,
+    "sat_fat_g": 9.0,
+    "sodium_mg": 435.0,
+    "sugars_g": 35.3,
+    "total_carb_g": 52.5,
+    "total_fat_g": 18.8,
     "trans_fat_g": 0.0
    },
    "portion": "1 piece",

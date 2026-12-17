@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T05:47:54+00:00",
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
  "hall": "currier",
  "hallName": "Currier House",
- "itemCount": 166,
+ "itemCount": 167,
  "locationNum": "38",
  "meals": [
   {
@@ -907,11 +907,24 @@
     {
      "items": [
       {
-       "allergens": [],
-       "calories": 178,
-       "name": "Scallion Roasted Potatoes",
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 319,
+       "name": "French Fries",
        "portion": "4 oz",
-       "recipeId": 300487,
+       "recipeId": 161002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 107,
+       "name": "Shredded Hashbrowns",
+       "portion": "4 oz",
+       "recipeId": 161048,
        "tags": [
         "vegan",
         "vegetarian"
@@ -1507,21 +1520,25 @@
     {
      "items": [
       {
-       "allergens": [
-        "Crustacean Shellfish"
-       ],
-       "calories": 199,
-       "name": "Cilantro and Lime Marinated Shrimp",
-       "portion": "1 portn",
-       "recipeId": 120197,
-       "tags": []
-      },
-      {
        "allergens": [],
        "calories": 71,
        "name": "Halal Beef Taco Meat",
        "portion": "1 oz",
        "recipeId": 300008,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 524,
+       "name": "Popcorn Shrimp",
+       "portion": "6 oz",
+       "recipeId": 505036,
        "tags": []
       }
      ],
@@ -1564,10 +1581,10 @@
      "items": [
       {
        "allergens": [],
-       "calories": 131,
-       "name": "Sauteed Peppers & Onions",
+       "calories": 118,
+       "name": "Roasted Corn & Black Beans",
        "portion": "4 oz",
-       "recipeId": 175079,
+       "recipeId": 154020,
        "tags": [
         "vegan",
         "vegetarian"
@@ -1575,10 +1592,10 @@
       },
       {
        "allergens": [],
-       "calories": 33,
-       "name": "Sauteed Zucchini and Squash",
-       "portion": "3 oz",
-       "recipeId": 175075,
+       "calories": 131,
+       "name": "Sauteed Peppers & Onions",
+       "portion": "4 oz",
+       "recipeId": 175079,
        "tags": [
         "vegan",
         "vegetarian"

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
  "itemCount": 168,
  "locationNum": "38",
  "meals": [
@@ -302,10 +302,10 @@
     {
      "items": [
       {
-       "name": "Roasted Carrots & Parsnips with Coriander"
+       "name": "Steamed Spinach"
       },
       {
-       "name": "Steamed Spinach"
+       "name": "Stir Fry Vegetables"
       }
      ],
      "name": "Vegetables"
@@ -503,10 +503,10 @@
     {
      "items": [
       {
-       "name": "Green Peas w/Pearl Onions"
+       "name": "Roasted Okra, Onions and Tomato"
       },
       {
-       "name": "Steamed Broccoli, Carrots and Cauliflower"
+       "name": "Steamed Spinach"
       }
      ],
      "name": "Vegetables"
@@ -697,6 +697,6 @@
    ]
   }
  ],
- "mealsSha256": "0e13cb089d6cf5926f9b3fa8b26fdb06f927a03e6f06da1b7969168a8445dfe7",
+ "mealsSha256": "98222cec0a5fc2aeaa136d74b299eb30d1c8db8ea9b16923bf93eed110ec615a",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

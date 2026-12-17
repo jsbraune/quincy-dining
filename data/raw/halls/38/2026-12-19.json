@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T05:47:54+00:00",
- "itemCount": 166,
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
+ "itemCount": 167,
  "locationNum": "38",
  "meals": [
   {
@@ -293,7 +293,10 @@
     {
      "items": [
       {
-       "name": "Scallion Roasted Potatoes"
+       "name": "French Fries"
+      },
+      {
+       "name": "Shredded Hashbrowns"
       }
      ],
      "name": "Starch And Potatoes"
@@ -497,10 +500,10 @@
     {
      "items": [
       {
-       "name": "Cilantro and Lime Marinated Shrimp"
+       "name": "Halal Beef Taco Meat"
       },
       {
-       "name": "Halal Beef Taco Meat"
+       "name": "Popcorn Shrimp"
       }
      ],
      "name": "Entrees"
@@ -524,10 +527,10 @@
     {
      "items": [
       {
-       "name": "Sauteed Peppers & Onions"
+       "name": "Roasted Corn & Black Beans"
       },
       {
-       "name": "Sauteed Zucchini and Squash"
+       "name": "Sauteed Peppers & Onions"
       }
      ],
      "name": "Vegetables"
@@ -701,6 +704,6 @@
    ]
   }
  ],
- "mealsSha256": "597b66c7bdf98418676da26c827910979fbe8b4c988cd767884a9765e0d42f7f",
+ "mealsSha256": "faa1c18f1e5d1f49e70fae29f66af596270cfccc7b94cd33721208d57ce60d7f",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetchedAt": "2026-12-12T07:21:40+00:00",
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
  "hall": "currier",
  "hallName": "Currier House",
  "itemCount": 169,
@@ -908,10 +908,10 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 462,
-       "name": "French Onion Grilled Cheese",
-       "portion": "1 ea",
-       "recipeId": 301084,
+       "calories": 371,
+       "name": "Vegan Cheese and Tomato Panini",
+       "portion": "1 piece",
+       "recipeId": 300522,
        "tags": [
         "vegan",
         "vegetarian"
@@ -926,10 +926,10 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 319,
-       "name": "French Fries",
+       "calories": 378,
+       "name": "Sweet Potato Fries",
        "portion": "4 oz",
-       "recipeId": 161002,
+       "recipeId": 161007,
        "tags": [
         "vegan",
         "vegetarian"

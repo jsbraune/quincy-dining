@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetchedAt": "2026-12-12T07:21:40+00:00",
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
  "itemCount": 169,
  "locationNum": "38",
  "meals": [
@@ -286,7 +286,7 @@
     {
      "items": [
       {
-       "name": "French Onion Grilled Cheese"
+       "name": "Vegan Cheese and Tomato Panini"
       }
      ],
      "name": "Veg,Vegan"
@@ -294,7 +294,7 @@
     {
      "items": [
       {
-       "name": "French Fries"
+       "name": "Sweet Potato Fries"
       }
      ],
      "name": "Starch And Potatoes"
@@ -700,6 +700,6 @@
    ]
   }
  ],
- "mealsSha256": "6a576b361ffe8046b3ff7521a8f707368b434aec5f0566035dbe680edeec98b1",
+ "mealsSha256": "fb0d2bb06d1a3032500060b85086c60f64a9cf2852c5bef08aa7e82daa477cf5",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

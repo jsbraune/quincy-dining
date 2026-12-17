@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
+ "fetchedAt": "2026-12-17T15:36:14+00:00",
  "hall": "currier",
  "hallName": "Currier House",
  "itemCount": 168,
@@ -935,21 +935,23 @@
      "items": [
       {
        "allergens": [],
-       "calories": 76,
-       "name": "Roasted Carrots & Parsnips with Coriander",
+       "calories": 28,
+       "name": "Steamed Spinach",
        "portion": "4 oz",
-       "recipeId": 300389,
+       "recipeId": 171034,
        "tags": [
         "vegan",
         "vegetarian"
        ]
       },
       {
-       "allergens": [],
-       "calories": 28,
-       "name": "Steamed Spinach",
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 79,
+       "name": "Stir Fry Vegetables",
        "portion": "4 oz",
-       "recipeId": 171034,
+       "recipeId": 186034,
        "tags": [
         "vegan",
         "vegetarian"
@@ -1511,18 +1513,21 @@
      "items": [
       {
        "allergens": [],
-       "calories": 77,
-       "name": "Green Peas w/Pearl Onions",
+       "calories": 60,
+       "name": "Roasted Okra, Onions and Tomato",
        "portion": "4 oz",
-       "recipeId": 171004,
-       "tags": []
+       "recipeId": 566191,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
       },
       {
        "allergens": [],
-       "calories": 35,
-       "name": "Steamed Broccoli, Carrots and Cauliflower",
+       "calories": 28,
+       "name": "Steamed Spinach",
        "portion": "4 oz",
-       "recipeId": 171054,
+       "recipeId": 171034,
        "tags": [
         "vegan",
         "vegetarian"
