@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-13T08:23:55+00:00",
- "itemCount": 360,
+ "fetchedAt": "2026-12-17T19:29:35+00:00",
+ "itemCount": 379,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -401,9 +401,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1219,9 +1219,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 160,
+       "calories": 80,
        "name": "Chicken Sausage",
-       "portion": "2 each",
+       "portion": "1 each",
        "recipeId": 89020,
        "tags": []
       }
@@ -1482,9 +1482,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 160,
+       "calories": 80,
        "name": "Chicken Sausage",
-       "portion": "2 each",
+       "portion": "1 each",
        "recipeId": 89020,
        "tags": []
       },
@@ -1596,9 +1596,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -2958,9 +2958,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -4524,6 +4524,205 @@
       }
      ],
      "name": "Bagged Meal Condiments"
+    },
+    {
+     "categoryId": 44,
+     "items": [
+      {
+       "allergens": [],
+       "name": "CEREAL GM ASSORTED",
+       "portion": "1 each",
+       "recipeId": 790553,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 121,
+       "name": "1% Milk 8z",
+       "portion": "1 each",
+       "recipeId": 232007,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 230,
+       "name": "Assorted Bagels",
+       "portion": "1 each",
+       "recipeId": 213014,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "name": "Blueberry Yogurt",
+       "portion": "1 each",
+       "recipeId": 790505,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 106,
+       "name": "Butter",
+       "portion": "1 each",
+       "recipeId": 157004,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Can of Diet Coke",
+       "portion": "1 each",
+       "recipeId": 791205,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 130,
+       "name": "Dairy Free Vanilla Yogurt",
+       "portion": "1 each",
+       "recipeId": 10046,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 65,
+       "name": "Fruit, Local Apples",
+       "portion": "1 each",
+       "recipeId": 201002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 53,
+       "name": "Fruit, Oranges",
+       "portion": "1 each",
+       "recipeId": 201003,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 71,
+       "name": "Grape Preserves",
+       "portion": "1 oz",
+       "recipeId": 195004,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Eggs"
+       ],
+       "calories": 120,
+       "name": "Hard Boiled Eggs",
+       "portion": "1 pack",
+       "recipeId": 10206,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 32,
+       "name": "Italian Lite dressing (pc)",
+       "portion": "1 each",
+       "recipeId": 290056,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans",
+        "Tree Nuts"
+       ],
+       "calories": 190,
+       "name": "Nature Valley Bar",
+       "portion": "1 each",
+       "recipeId": 790571,
+       "tags": [
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "name": "Pastry Of The DAY",
+       "portion": "1 each",
+       "recipeId": 300101,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Peanuts",
+        "Soybeans"
+       ],
+       "name": "Peanut Butter Spread",
+       "portion": "1 each",
+       "recipeId": 10159,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "calories": 180,
+       "name": "Quaker Instant Oatmeal Cups",
+       "portion": "1 each",
+       "recipeId": 790513,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 140,
+       "name": "Tropicana Orange Juice",
+       "portion": "1 each",
+       "recipeId": 791099,
+       "tags": []
+      },
+      {
+       "allergens": [],
+       "name": "Water Alum Can 12oz",
+       "portion": "1 each",
+       "recipeId": 791648,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk"
+       ],
+       "calories": 80,
+       "name": "Yogurt, Greek Plain",
+       "portion": "1 each",
+       "recipeId": 790873,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "FLY BY BREAKFAST"
     }
    ]
   }

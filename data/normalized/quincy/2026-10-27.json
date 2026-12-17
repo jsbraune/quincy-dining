@@ -452,9 +452,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1390,9 +1390,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -2871,9 +2871,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -3781,9 +3781,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 77,
+       "calories": 154,
        "name": "Protein Plus Spaghetti",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 300969,
        "tags": [
         "vegan",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-17T15:36:14+00:00",
+ "fetchedAt": "2026-12-17T19:29:44+00:00",
  "itemCount": 168,
  "locationNum": "38",
  "meals": [
@@ -272,10 +272,10 @@
     {
      "items": [
       {
-       "name": "Beef Fajita Quesadilla"
+       "name": "Chicken Breast with Poblano Sauce"
       },
       {
-       "name": "Chicken Breast with Poblano Sauce"
+       "name": "Chipotle Beef & Cheese Enchiladas"
       },
       {
        "name": "Grilled Chicken Breast"
@@ -697,6 +697,6 @@
    ]
   }
  ],
- "mealsSha256": "98222cec0a5fc2aeaa136d74b299eb30d1c8db8ea9b16923bf93eed110ec615a",
+ "mealsSha256": "62fe2544951e7dc9661e1acf5b3f9e944aa4679bef0001bac2e87adbe2d31274",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

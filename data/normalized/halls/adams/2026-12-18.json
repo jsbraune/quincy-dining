@@ -1,14 +1,34 @@
 {
  "date": "2026-12-18",
- "fetchedAt": "2026-12-12T07:21:40+00:00",
+ "fetchedAt": "2026-12-17T19:29:44+00:00",
  "hall": "adams",
  "hallName": "Adams House",
- "itemCount": 186,
+ "itemCount": 187,
  "locationNum": "09",
  "meals": [
   {
    "meal": "breakfast",
    "stations": [
+    {
+     "items": [
+      {
+       "allergens": [
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 300,
+       "name": "Orange Cake",
+       "portion": "1 portn",
+       "recipeId": 300893,
+       "tags": [
+        "vegetarian"
+       ]
+      }
+     ],
+     "name": "Miscellaneous"
+    },
     {
      "items": [
       {
@@ -409,9 +429,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -610,9 +630,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1418,9 +1438,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"

@@ -347,9 +347,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -608,9 +608,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1376,9 +1376,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1656,9 +1656,9 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 711,
+       "calories": 356,
        "name": "Shaking Beef and Protein  Plus Pasta with Garlic",
-       "portion": "8 oz",
+       "portion": "4 oz",
        "recipeId": 300957,
        "tags": []
       }

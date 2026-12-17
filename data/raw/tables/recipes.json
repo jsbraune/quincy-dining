@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T07:15:28+00:00",
+ "fetchedAt": "2026-12-17T19:29:35+00:00",
  "rows": [
   {
    "allergens": [
@@ -21808,11 +21808,11 @@
   },
   {
    "allergens": [],
-   "calories": 160,
-   "calories_from_fat": 90,
+   "calories": 80,
+   "calories_from_fat": 45,
    "cholesterol": {
-    "amount": "70mg",
-    "percent": 23.0
+    "amount": "35mg",
+    "percent": 12.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -21822,28 +21822,28 @@
    "ingredients": "Four Pepper Chicken Sausage (Chicken, Water, Salt, Potato Starch, Sugar, Spices, Dried Parsley, Made with Calcium Alginate Casing)",
    "name": "Chicken Sausage",
    "protein": {
-    "amount": "12g",
-    "percent": 24.0
+    "amount": "6g",
+    "percent": 12.0
    },
    "sat_fat": {
-    "amount": "3g",
-    "percent": 14.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "2 each",
+   "serving_size": "1 each",
    "sodium": {
-    "amount": "480mg",
-    "percent": 21.0
+    "amount": "240mg",
+    "percent": 10.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "4g",
+    "amount": "2g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "10g",
-    "percent": 13.0
+    "amount": "5g",
+    "percent": 6.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -30093,11 +30093,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 30,
-   "calories_from_fat": 11,
+   "calories": 60,
+   "calories_from_fat": 23,
    "cholesterol": {
-    "amount": "7.5mg",
-    "percent": 3.0
+    "amount": "15.1mg",
+    "percent": 5.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -30107,27 +30107,28 @@
    "ingredients": "Cottage Cheese (Cultured Pasteurized Skim Milk, Whey Protein Concentrate, Cream, Whey Salt, Modified Corn Starch, Potassium Hydroxide, Potassium Sorbate and Carbon Dioxide (to Maintain Freshness)Guar Gum, Carrageenan, Locust Bean Gum, Phosphoric Acid And Enzymes)",
    "name": "Cottage Cheese",
    "protein": {
-    "amount": "3.3g",
-    "percent": 6.0
+    "amount": "6.5g",
+    "percent": 13.0
    },
    "sat_fat": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "107.9mg",
-    "percent": 5.0
+    "amount": "215.8mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "2g"
    },
    "total_carb": {
-    "amount": "1.3g"
+    "amount": "2.5g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "1.3g",
-    "percent": 2.0
+    "amount": "2.5g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131126,43 +131127,43 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 711,
-   "calories_from_fat": 337,
+   "calories": 356,
+   "calories_from_fat": 168,
    "cholesterol": {
-    "amount": "14.3mg",
-    "percent": 5.0
+    "amount": "7.1mg",
+    "percent": 2.0
    },
    "dietary_fiber": {
-    "amount": "7.7g",
-    "percent": 28.0
+    "amount": "3.9g",
+    "percent": 14.0
    },
    "id": 300957,
    "information": null,
    "ingredients": "Protein Plus Pasta with Garlic (Protein Plus Spaghetti (Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Grated Parmesan Cheese (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt and Enzymes), Parmesan Style Cheese: (Corn Starch, Water, Palm Oil, Cellulose, Salt, Natural Flavor, Caseinate, Sorbic Acid (as a preservative), Annatto), Powdered Cellulose added to prevent caking, Natamycin (A Natural Mold Inhibitor).), Water, Fish Sauce (Anchovy Fish, Salt, sugar, Water.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Panda Oyster Sauce (Water, Sugar, Salt, Oyster Extractives (Oyster, Water, Salt), Modified Corn Starch, and Caramel Color), Scallions (Fresh Scallions), Garlic (Garlic), Granulated Garlic (Garlic), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)), Shaking Beef (Beef Stir Fry Strips , Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Fine Granulated Sugar (Sugar), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Black Pepper, Kosher Salt), Limes (Fresh Limes), Cilantro (Cilantro), Red Onions",
    "name": "Shaking Beef and Protein Plus Pasta with Garlic",
    "protein": {
-    "amount": "35.9g",
-    "percent": 70.0
+    "amount": "17.9g",
+    "percent": 35.0
    },
    "sat_fat": {
-    "amount": "9.9g",
-    "percent": 45.0
+    "amount": "4.9g",
+    "percent": 22.0
    },
-   "serving_size": "8 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "1400.9mg",
-    "percent": 61.0
+    "amount": "700.5mg",
+    "percent": 30.0
    },
    "sugars": {
-    "amount": "6.9g"
+    "amount": "3.5g"
    },
    "total_carb": {
-    "amount": "64.2g",
-    "percent": 23.0
+    "amount": "32.1g",
+    "percent": 12.0
    },
    "total_fat": {
-    "amount": "37.3g",
-    "percent": 48.0
+    "amount": "18.7g",
+    "percent": 24.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131467,46 +131468,46 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 201,
-   "calories_from_fat": 136,
+   "calories": 151,
+   "calories_from_fat": 102,
    "cholesterol": {
-    "amount": "55.2mg",
-    "percent": 18.0
+    "amount": "41.4mg",
+    "percent": 14.0
    },
    "dietary_fiber": {
-    "amount": "1g",
-    "percent": 4.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
    "id": 300967,
    "information": null,
    "ingredients": "Vodka Sauce (Light Cream, Water, Tomato Paste, Vodka, parmesan Cheese (Milk, Cheese Cultures, Salt, Enzymes), Butter (cream, Salt), Modified Corn Starch, Contains 2% Or Less Of: Garlic, salt, Yeast Extract, Unsalted Butter, Corn Oil, Olive Oil, Cream powder, Sugar, Natural Flavor, Sodium Citrate, Nisin Preparation and Spice.)",
    "name": "Vodka Sauce",
    "protein": {
-    "amount": "4g",
-    "percent": 8.0
+    "amount": "3g",
+    "percent": 6.0
    },
    "sat_fat": {
-    "amount": "9g",
-    "percent": 41.0
+    "amount": "6.8g",
+    "percent": 31.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "562mg",
-    "percent": 24.0
+    "amount": "421.5mg",
+    "percent": 18.0
    },
    "sugars": {
-    "amount": "4g"
+    "amount": "3g"
    },
    "total_carb": {
-    "amount": "10g",
-    "percent": 4.0
+    "amount": "7.5g",
+    "percent": 3.0
    },
    "total_fat": {
-    "amount": "15.1g",
-    "percent": 19.0
+    "amount": "11.3g",
+    "percent": 14.0
    },
    "trans_fat": {
-    "amount": "0.5g"
+    "amount": "0.4g"
    },
    "vegan": false,
    "vegetarian": true
@@ -131560,39 +131561,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 77,
-   "calories_from_fat": 4,
+   "calories": 154,
+   "calories_from_fat": 7,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2g",
-    "percent": 7.0
+    "amount": "4.1g",
+    "percent": 14.0
    },
    "id": 300969,
    "information": null,
    "ingredients": "Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Spaghetti",
    "protein": {
-    "amount": "4.1g",
-    "percent": 8.0
+    "amount": "8.1g",
+    "percent": 16.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "1.6g"
    },
    "total_carb": {
-    "amount": "15.4g",
-    "percent": 6.0
+    "amount": "30.8g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "0.4g",
+    "amount": "0.8g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -190792,6 +190793,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "8d007e51a21d3d2698d822164da45663aa0fd9d66b9e9aa36e3056fa3235a273",
+ "sha256": "5be5e59b4a7b637c2a47a4f03153f07fbb5da598efed274170b23481a7a7be28",
  "table": "recipes"
 }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-11T07:25:31+00:00",
- "itemCount": 183,
+ "fetchedAt": "2026-12-17T19:29:44+00:00",
+ "itemCount": 182,
  "locationNum": "09",
  "meals": [
   {
@@ -580,9 +580,6 @@
     {
      "items": [
       {
-       "name": "Banana  Pudding"
-      },
-      {
        "name": "Orange Soft serve"
       },
       {
@@ -747,6 +744,6 @@
    ]
   }
  ],
- "mealsSha256": "c1774381c7c74f973eef2549e9a41c281793b79cb4c6b8115647430d9f37501b",
+ "mealsSha256": "97950d1ba416d715f4cf6b9576cd4fc4870df2feeb1be7cc476afc3ce5a5d4e6",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

@@ -1,13 +1,21 @@
 {
  "date": "2026-12-18",
- "fetchedAt": "2026-12-12T07:21:40+00:00",
- "itemCount": 186,
+ "fetchedAt": "2026-12-17T19:29:44+00:00",
+ "itemCount": 187,
  "locationNum": "09",
  "meals": [
   {
    "meal": "breakfast",
    "sourceLabel": "Breakfast",
    "stations": [
+    {
+     "items": [
+      {
+       "name": "Orange Cake"
+      }
+     ],
+     "name": "Miscellaneous"
+    },
     {
      "items": [
       {
@@ -756,6 +764,6 @@
    ]
   }
  ],
- "mealsSha256": "d8ee3167a26d1374182fe57c03bf2b84c111cbcc914c3dc469b1246ac88a2782",
+ "mealsSha256": "1fef4920d035b9f107bd39b2a07964ccf26bc25fb9c3ca940af16363634bfe97",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

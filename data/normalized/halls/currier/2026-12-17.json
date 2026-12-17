@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-17T15:36:14+00:00",
+ "fetchedAt": "2026-12-17T19:29:44+00:00",
  "hall": "currier",
  "hallName": "Currier House",
  "itemCount": 168,
@@ -445,9 +445,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -866,24 +866,24 @@
       {
        "allergens": [
         "Milk",
-        "Soybeans",
-        "Wheat"
-       ],
-       "calories": 425,
-       "name": "Beef Fajita Quesadilla",
-       "portion": "1 ea",
-       "recipeId": 301083,
-       "tags": []
-      },
-      {
-       "allergens": [
-        "Milk",
         "Wheat"
        ],
        "calories": 412,
        "name": "Chicken Breast with Poblano Sauce",
        "portion": "5 oz",
        "recipeId": 300505,
+       "tags": []
+      },
+      {
+       "allergens": [
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 574,
+       "name": "Chipotle Beef & Cheese Enchiladas",
+       "portion": "1 each",
+       "recipeId": 301013,
        "tags": []
       },
       {
@@ -1202,9 +1202,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 30,
+       "calories": 60,
        "name": "Cottage Cheese",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
