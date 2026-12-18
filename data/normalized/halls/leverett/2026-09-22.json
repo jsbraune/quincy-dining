@@ -347,9 +347,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 60,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -608,9 +608,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 60,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1380,9 +1380,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 60,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "2 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1703,9 +1703,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 48,
+       "calories": 193,
        "name": "Jasmine Rice",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 255669,
        "tags": [
         "vegan",
@@ -2222,9 +2222,9 @@
         "Crustacean Shellfish",
         "Milk"
        ],
-       "calories": 231,
+       "calories": 173,
        "name": "Scampi Sauce",
-       "portion": "4 oz",
+       "portion": "3 oz",
        "recipeId": 300966,
        "tags": []
       }

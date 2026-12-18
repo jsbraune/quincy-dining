@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T19:29:35+00:00",
+ "fetchedAt": "2026-12-18T23:24:35+00:00",
  "rows": [
   {
    "allergens": [
@@ -30093,11 +30093,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 60,
-   "calories_from_fat": 23,
+   "calories": 30,
+   "calories_from_fat": 11,
    "cholesterol": {
-    "amount": "15.1mg",
-    "percent": 5.0
+    "amount": "7.5mg",
+    "percent": 3.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -30107,28 +30107,27 @@
    "ingredients": "Cottage Cheese (Cultured Pasteurized Skim Milk, Whey Protein Concentrate, Cream, Whey Salt, Modified Corn Starch, Potassium Hydroxide, Potassium Sorbate and Carbon Dioxide (to Maintain Freshness)Guar Gum, Carrageenan, Locust Bean Gum, Phosphoric Acid And Enzymes)",
    "name": "Cottage Cheese",
    "protein": {
-    "amount": "6.5g",
-    "percent": 13.0
+    "amount": "3.3g",
+    "percent": 6.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
-   "serving_size": "2 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "215.8mg",
-    "percent": 9.0
+    "amount": "107.9mg",
+    "percent": 5.0
    },
    "sugars": {
-    "amount": "2g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "2.5g",
-    "percent": 1.0
+    "amount": "1.3g"
    },
    "total_fat": {
-    "amount": "2.5g",
-    "percent": 3.0
+    "amount": "1.3g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -39800,42 +39799,42 @@
   },
   {
    "allergens": [],
-   "calories": 129,
-   "calories_from_fat": 76,
+   "calories": 174,
+   "calories_from_fat": 86,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.8g",
-    "percent": 6.0
+    "amount": "6.5g",
+    "percent": 23.0
    },
    "id": 144041,
    "information": null,
-   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Spinach (Spinach), Garlic (Garlic), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Olive Oil (Refined Olive Oil, Extra Virgin Olive Oil.), Sage (Sage), Kosher Salt (Salt), Crushed Red Pepper (Red chile peppers)",
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Spinach (Spinach), Garlic (Garlic), Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Sage (Sage), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
    "name": "Cannelini Beans with Lemon & Spinach",
    "protein": {
-    "amount": "2.4g",
-    "percent": 5.0
+    "amount": "6.1g",
+    "percent": 12.0
    },
    "sat_fat": {
-    "amount": "1.2g",
-    "percent": 5.0
+    "amount": "1.4g",
+    "percent": 7.0
    },
    "serving_size": "4 oz",
    "sodium": {
-    "amount": "438.1mg",
-    "percent": 19.0
+    "amount": "312.5mg",
+    "percent": 14.0
    },
    "sugars": {
-    "amount": "3.6g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "12.1g",
-    "percent": 4.0
+    "amount": "17.9g",
+    "percent": 6.0
    },
    "total_fat": {
-    "amount": "8.4g",
-    "percent": 11.0
+    "amount": "9.5g",
+    "percent": 12.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -82253,7 +82252,7 @@
   },
   {
    "allergens": [],
-   "calories": 48,
+   "calories": 193,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
@@ -82266,13 +82265,13 @@
    "ingredients": "Water, Jasmine Rice (Thai Hom Mali Jasmine Rice)",
    "name": "Jasmine Rice",
    "protein": {
-    "amount": "0.8g",
-    "percent": 2.0
+    "amount": "3.2g",
+    "percent": 6.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
     "amount": "0mg"
    },
@@ -82280,8 +82279,8 @@
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "11.2g",
-    "percent": 4.0
+    "amount": "44.9g",
+    "percent": 16.0
    },
    "total_fat": {
     "amount": "0g"
@@ -111338,7 +111337,7 @@
    },
    "id": 300417,
    "information": null,
-   "ingredients": "Collard Greens (Fresh Collard Greens), Onions (Onions), Local Backyard Beauty Tomatoes, Scallions (Fresh Scallions), Garlic (Garlic), Jalapeno Peppers, Vegetable broth (Water, Vegetable Soup Base (Sauteed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "ingredients": "Collard Greens (Fresh Collard Greens), Onions (Onions), Local Backyard Beauty Tomatoes, Scallions (Fresh Scallions), Garlic (Garlic), Jalapeno Peppers, Vegetable broth (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
    "name": "Chile Braised Collard Greens",
    "protein": {
     "amount": "2.7g",
@@ -111517,7 +111516,7 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 659,
+   "calories": 623,
    "calories_from_fat": 529,
    "cholesterol": {
     "amount": "65.8mg",
@@ -111529,11 +111528,11 @@
    },
    "id": 300421,
    "information": null,
-   "ingredients": "Chicken Breast (H) (Chicken Breast Boneless, Skinless.), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Serrano Chiles (Serrano Chili Peppers), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Scallions (Fresh Scallions), Ground Nutmeg (Nutmeg), Ground Thyme (Dried Thyme), Ground Allspice (Allspice), Whole Bay Leaves (Bay Leaves)",
+   "ingredients": "Chicken Breast (H) (Chicken Breast Boneless, Skinless.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Serrano Chiles (Serrano Chili Peppers), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Scallions (Fresh Scallions), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Nutmeg (Nutmeg), Ground Thyme (Dried Thyme), Ground Allspice (Allspice), Whole Bay Leaves (Bay Leaves)",
    "name": "Halal Jerk Chicken",
    "protein": {
-    "amount": "27.7g",
-    "percent": 54.0
+    "amount": "25.9g",
+    "percent": 51.0
    },
    "sat_fat": {
     "amount": "9.4g",
@@ -111541,15 +111540,15 @@
    },
    "serving_size": "4 oz",
    "sodium": {
-    "amount": "1673mg",
-    "percent": 73.0
+    "amount": "95mg",
+    "percent": 4.0
    },
    "sugars": {
-    "amount": "4.4g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "10.5g",
-    "percent": 4.0
+    "amount": "3.3g",
+    "percent": 1.0
    },
    "total_fat": {
     "amount": "58.6g",
@@ -131421,11 +131420,11 @@
     "Crustacean Shellfish",
     "Milk"
    ],
-   "calories": 231,
-   "calories_from_fat": 199,
+   "calories": 173,
+   "calories_from_fat": 149,
    "cholesterol": {
-    "amount": "50.2mg",
-    "percent": 17.0
+    "amount": "37.6mg",
+    "percent": 13.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -131435,31 +131434,31 @@
    "ingredients": "Scampi Sauce (Shrimp Stock (Water, Cooked Shrimp, Salt, Corn Oil, Potato Flour, Natural Flavor, Paprika), Water, Butter (Cream, Salt), White Wine, Olive Oil, Onions, Garlic, Contains 2% Or Less Of: Modified Corn Starch, Roasted Garlic, Parsley, Basil, Lemon Juice, Salt, Sugar And Spices.)",
    "name": "Scampi Sauce",
    "protein": {
-    "amount": "1g",
-    "percent": 2.0
+    "amount": "0.8g",
+    "percent": 1.0
    },
    "sat_fat": {
-    "amount": "11g",
-    "percent": 50.0
+    "amount": "8.3g",
+    "percent": 38.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "682.4mg",
-    "percent": 30.0
+    "amount": "511.8mg",
+    "percent": 22.0
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "6g",
+    "amount": "4.5g",
     "percent": 2.0
    },
    "total_fat": {
-    "amount": "22.1g",
-    "percent": 28.0
+    "amount": "16.6g",
+    "percent": 21.0
    },
    "trans_fat": {
-    "amount": "0.5g"
+    "amount": "0.4g"
    },
    "vegan": false,
    "vegetarian": false
@@ -131561,39 +131560,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 154,
-   "calories_from_fat": 7,
+   "calories": 77,
+   "calories_from_fat": 4,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "4.1g",
-    "percent": 14.0
+    "amount": "2g",
+    "percent": 7.0
    },
    "id": 300969,
    "information": null,
    "ingredients": "Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Spaghetti",
    "protein": {
-    "amount": "8.1g",
-    "percent": 16.0
+    "amount": "4.1g",
+    "percent": 8.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "1.6g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "30.8g",
-    "percent": 11.0
+    "amount": "15.4g",
+    "percent": 6.0
    },
    "total_fat": {
-    "amount": "0.8g",
+    "amount": "0.4g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -132807,22 +132806,22 @@
     "Soybeans",
     "Tree Nuts"
    ],
-   "calories": 690,
+   "calories": 714,
    "calories_from_fat": 85,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.4g",
-    "percent": 12.0
+    "amount": "5.3g",
+    "percent": 19.0
    },
    "id": 301005,
    "information": null,
-   "ingredients": "White Rice, Water, Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Green Peas (Green Peas, Salt), Onions (Onions), Suntan Peppers (Bell Peppers), Garlic (Garlic), Scallions (Fresh Scallions), Vegetable Soup Base (Sauteed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Kosher Salt, Ground Turmeric (Turmeric), Ground Thyme (Dried Thyme)",
-   "name": "Rice and Peas",
+   "ingredients": "White Rice, Water, Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Kidney Beans (Prepared Kidney Beans, Water, Sugar, Dextrose, Salt, Calcium Chloride (Firming Agent) , and Disodium EDTA (To Promote Color Retention).), Onions (Onions), Suntan Peppers (Bell Peppers), Garlic (Garlic), Scallions (Fresh Scallions), Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Kosher Salt, Ground Turmeric (Turmeric), Ground Thyme (Dried Thyme)",
+   "name": "Yellow Rice and Beans",
    "protein": {
-    "amount": "13.4g",
-    "percent": 26.0
+    "amount": "15g",
+    "percent": 29.0
    },
    "sat_fat": {
     "amount": "7.4g",
@@ -132830,15 +132829,15 @@
    },
    "serving_size": "4 oz",
    "sodium": {
-    "amount": "193.4mg",
-    "percent": 8.0
+    "amount": "217.9mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "1.1g"
+    "amount": "1.7g"
    },
    "total_carb": {
-    "amount": "134.5g",
-    "percent": 49.0
+    "amount": "139.7g",
+    "percent": 51.0
    },
    "total_fat": {
     "amount": "9.5g",
@@ -133304,23 +133303,23 @@
     "Tree Nuts",
     "Wheat"
    ],
-   "calories": 742,
+   "calories": 740,
    "calories_from_fat": 284,
    "cholesterol": {
     "amount": "191.7mg",
     "percent": 64.0
    },
    "dietary_fiber": {
-    "amount": "11.2g",
+    "amount": "11.1g",
     "percent": 40.0
    },
    "id": 301020,
    "information": null,
-   "ingredients": "Rasta Pasta Cream Sauce (Heavy Cream (Cream, Carrageenan, and Mono & Diglycerides.), Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Parmesan Cheese (Pasteurized Part Skim Cow\u2019s Milk, Cheese Cultures, Salt, and Enzymes.), Unsalted Butter (Cream (Milk), Natural Flavoring.), Garlic (Garlic)), Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.), Jerk Marinade (Scallions (Fresh Scallions), Onions (Onions), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Garlic (Garlic), Lime Juice (Lime Juice), Cider Vinegar (Distilled Vinegar (Diluted with water to 5% acidity), Water, Natural Flavor, Caramel Coloring.), Habanero Pepper, Light Brown Sugar (Brown Sugar), Ginger (Fresh Ginger), Orange Juice (Water, Orange Juice Concentrate), Kosher Salt, Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Ground Allspice (Allspice), Ground Black Pepper, Fresh Thyme (Fresh Thyme), Ground Nutmeg (Nutmeg), Ground Cinnamon (Ground Cinnamon Bark)), Shrimp (Shrimp, Water, Salt), Onions (Onions), Suntan Peppers (Bell Peppers), Scallions (Fresh Scallions)",
+   "ingredients": "Rasta Pasta Cream Sauce (Heavy Cream (Cream, Carrageenan, and Mono & Diglycerides.), Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Parmesan Cheese (Pasteurized Part Skim Cow\u2019s Milk, Cheese Cultures, Salt, and Enzymes.), Unsalted Butter (Cream (Milk), Natural Flavoring.), Garlic (Garlic)), Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.), Jerk Marinade (Scallions (Fresh Scallions), Onions (Onions), Garlic (Garlic), Lime Juice (Lime Juice), Cider Vinegar (Distilled Vinegar (Diluted with water to 5% acidity), Water, Natural Flavor, Caramel Coloring.), Habanero Pepper, Light Brown Sugar (Brown Sugar), Ginger (Fresh Ginger), Orange Juice (Water, Orange Juice Concentrate), Kosher Salt, Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Ground Allspice (Allspice), Ground Black Pepper, Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Fresh Thyme (Fresh Thyme), Ground Nutmeg (Nutmeg), Ground Cinnamon (Ground Cinnamon Bark)), Shrimp (Shrimp, Water, Salt), Onions (Onions), Suntan Peppers (Bell Peppers), Scallions (Fresh Scallions)",
    "name": "Creamy Rasta Pasta with Shrimp",
    "protein": {
-    "amount": "34.5g",
-    "percent": 68.0
+    "amount": "34.3g",
+    "percent": 67.0
    },
    "sat_fat": {
     "amount": "18.4g",
@@ -133328,14 +133327,14 @@
    },
    "serving_size": "8 oz",
    "sodium": {
-    "amount": "922.9mg",
-    "percent": 40.0
+    "amount": "680.4mg",
+    "percent": 30.0
    },
    "sugars": {
-    "amount": "6.9g"
+    "amount": "6.8g"
    },
    "total_carb": {
-    "amount": "87.5g",
+    "amount": "87.1g",
     "percent": 32.0
    },
    "total_fat": {
@@ -150326,7 +150325,7 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 295,
+   "calories": 283,
    "calories_from_fat": 191,
    "cholesterol": {
     "amount": "64.8mg",
@@ -150338,11 +150337,11 @@
    },
    "id": 502025,
    "information": null,
-   "ingredients": "Chicken (Chicken 8 Piece Cut (Split Breasts With Ribs, Thighs, Drumsticks, Wings)), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Serrano Chiles (Serrano Chili Peppers), Scallions (Fresh Scallions), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Ground Nutmeg (Nutmeg), Ground Allspice (Allspice), Ground Thyme (Dried Thyme), Whole Bay Leaves (Bay Leaves)",
+   "ingredients": "Chicken (Chicken 8 Piece Cut (Split Breasts With Ribs, Thighs, Drumsticks, Wings)), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Serrano Chiles (Serrano Chili Peppers), Scallions (Fresh Scallions), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Nutmeg (Nutmeg), Ground Allspice (Allspice), Ground Thyme (Dried Thyme), Whole Bay Leaves (Bay Leaves)",
    "name": "Caribbean Jerk Chicken",
    "protein": {
-    "amount": "21.2g",
-    "percent": 41.0
+    "amount": "20.5g",
+    "percent": 40.0
    },
    "sat_fat": {
     "amount": "3.7g",
@@ -150350,15 +150349,15 @@
    },
    "serving_size": "1 each",
    "sodium": {
-    "amount": "612.7mg",
-    "percent": 27.0
+    "amount": "80.3mg",
+    "percent": 3.0
    },
    "sugars": {
-    "amount": "2g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "5.2g",
-    "percent": 2.0
+    "amount": "2.8g",
+    "percent": 1.0
    },
    "total_fat": {
     "amount": "21.2g",
@@ -190793,6 +190792,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "5be5e59b4a7b637c2a47a4f03153f07fbb5da598efed274170b23481a7a7be28",
+ "sha256": "bdff4928aef9bd0c56b5e5aa58e18aab86dc7dc75d9b776c16b643ed1d2313c3",
  "table": "recipes"
 }

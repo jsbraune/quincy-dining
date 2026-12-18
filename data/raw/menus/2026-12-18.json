@@ -1,8 +1,8 @@
 {
  "date": "2026-12-18",
- "fetchedAt": "2026-12-12T02:07:25+00:00",
+ "fetchedAt": "2026-12-18T23:24:35+00:00",
  "quincyRowCount": 362,
- "rowCount": 563,
+ "rowCount": 574,
  "rows": [
   {
    "category": 4,
@@ -7606,8 +7606,107 @@
    ],
    "meal": 2,
    "recipe": 185017
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 790010
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 790505
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 790507
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 777695
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 791042
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 791043
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 790569
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 792918
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 79102
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 790607
+  },
+  {
+   "category": 73,
+   "date": "2026-12-18",
+   "location": [
+    54
+   ],
+   "meal": 1,
+   "recipe": 792914
   }
  ],
- "rowsSha256": "a5d7853d7dd231cbf137cc03519f08fd382a56781741d95ec78bb8ef08047c78",
+ "rowsSha256": "3c65b776164eb7f5cf673329f2128c7dcc4917b1c8d2372c9ec7db08ea560f7a",
  "source": "api.cs50.io/dining/menus"
 }
