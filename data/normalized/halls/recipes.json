@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:24:53+00:00",
+ "generatedAt": "2026-12-18T15:36:19+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -5207,6 +5207,32 @@
    "vegan": true,
    "vegetarian": true
   },
+  "176079": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chinese Rice Stick Noodles (Rice Flour, Water.), Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Pad Thai Seasoning Mixture (Tamarind Chutney (Sugar, Water, Tamarind Concentrate, Spices, Salt, Black Salt, Mango Powder. MADE IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK , EGGS.), Light Brown Sugar (Brown Sugar), Chili Garlic Sauce (Salted Chili Peppers (Chili peppers, salt), Water, Sugar, Rice Vinegar, Dehydrated Garlic, Modified Corn Starch, Acetic Acid.), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)), Leeks, Cage Free Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As Carrier For Citric Acid. Citric Acid Added to Preserve Color.), Cilantro (Cilantro), Scallions (Fresh Scallions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic)",
+   "name": "Tofu Pad Thai",
+   "note": null,
+   "nutrition": {
+    "calories": 454,
+    "cholesterol_mg": 37.5,
+    "dietary_fiber_g": 1.5,
+    "protein_g": 4.3,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 45.6,
+    "sugars_g": 7.1,
+    "total_carb_g": 102.4,
+    "total_fat_g": 2.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": true
+  },
   "176099": {
    "allergens": [],
    "ingredients": "Local Winter Squash (Winter Squash), Kosher Salt, Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Ground Black Pepper",
@@ -5227,6 +5253,27 @@
    "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
+  },
+  "177071": {
+   "allergens": [],
+   "ingredients": "Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "name": "Sauteed Napa Cabbage",
+   "note": null,
+   "nutrition": {
+    "calories": 7,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 0.0,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 42.6,
+    "sugars_g": 0.0,
+    "total_carb_g": 0.0,
+    "total_fat_g": 0.8,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": false
   },
   "177073": {
    "allergens": [],
