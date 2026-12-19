@@ -1581,9 +1581,9 @@
      "items": [
       {
        "allergens": [],
-       "calories": 118,
+       "calories": 59,
        "name": "Roasted Corn & Black Beans",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 154020,
        "tags": [
         "vegan",
@@ -2119,9 +2119,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 96,
+       "calories": 192,
        "name": "Protein Plus Penne Pasta",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 300968,
        "tags": [
         "vegan",

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "fetchedAt": "2026-12-17T19:29:35+00:00",
- "itemCount": 379,
+ "fetchedAt": "2026-12-19T18:59:06+00:00",
+ "itemCount": 383,
  "location": "quincy",
  "locationId": 8,
  "meals": [
@@ -1938,6 +1938,30 @@
         "vegan",
         "vegetarian"
        ]
+      },
+      {
+       "allergens": [
+        "Soybeans"
+       ],
+       "calories": 319,
+       "name": "French Fries",
+       "portion": "4 oz",
+       "recipeId": 161002,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 107,
+       "name": "Shredded Hashbrowns",
+       "portion": "4 oz",
+       "recipeId": 161048,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
       }
      ],
      "name": "Starch And Potatoes"
@@ -3250,6 +3274,20 @@
        "tags": [
         "halal"
        ]
+      },
+      {
+       "allergens": [
+        "Crustacean Shellfish",
+        "Eggs",
+        "Milk",
+        "Soybeans",
+        "Wheat"
+       ],
+       "calories": 524,
+       "name": "Popcorn Shrimp",
+       "portion": "6 oz",
+       "recipeId": 505036,
+       "tags": []
       }
      ],
      "name": "Entrees"
@@ -3310,6 +3348,17 @@
        "name": "Sauteed Zucchini and Squash",
        "portion": "3 oz",
        "recipeId": 175075,
+       "tags": [
+        "vegan",
+        "vegetarian"
+       ]
+      },
+      {
+       "allergens": [],
+       "calories": 59,
+       "name": "Roasted Corn & Black Beans",
+       "portion": "2 oz",
+       "recipeId": 154020,
        "tags": [
         "vegan",
         "vegetarian"
@@ -3933,9 +3982,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 96,
+       "calories": 192,
        "name": "Protein Plus Penne Pasta",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 300968,
        "tags": [
         "vegan",
