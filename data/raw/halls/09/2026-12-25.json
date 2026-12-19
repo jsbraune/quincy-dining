@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-25",
+ "fetchedAt": "2026-12-19T14:51:45+00:00",
+ "itemCount": 108,
+ "locationNum": "09",
+ "meals": [
+  {
+   "meal": "lunch",
+   "sourceLabel": "Lunch",
+   "stations": [
+    {
+     "items": [
+      {
+       "name": "New England Seafood Chowder"
+      },
+      {
+       "name": "Roasted Vegetable Soup"
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "items": [
+      {
+       "name": "Baby Arugula"
+      },
+      {
+       "name": "Black  Beans"
+      },
+      {
+       "name": "Butter   Beans"
+      },
+      {
+       "name": "Caesar Salad"
+      },
+      {
+       "name": "Corn Niblets"
+      },
+      {
+       "name": "Cottage Cheese"
+      },
+      {
+       "name": "Diced Onions"
+      },
+      {
+       "name": "Flaked Tuna"
+      },
+      {
+       "name": "Grape Tomatoes"
+      },
+      {
+       "name": "Hard Cooked Eggs"
+      },
+      {
+       "name": "Huds Boom Sauce"
+      },
+      {
+       "name": "Hummus"
+      },
+      {
+       "name": "Kalamata Olives"
+      },
+      {
+       "name": "Little Leaf Greens"
+      },
+      {
+       "name": "Quinoa Black Bean and Rost Corn Salad"
+      },
+      {
+       "name": "Roasted Diced Beets"
+      },
+      {
+       "name": "Seasoned Halal Chicken Breast"
+      },
+      {
+       "name": "Shredded Carrots"
+      },
+      {
+       "name": "Shredded Cheddar Cheese"
+      },
+      {
+       "name": "Sliced Avocado"
+      },
+      {
+       "name": "Sliced Cucumbers"
+      },
+      {
+       "name": "Sorghum"
+      },
+      {
+       "name": "Steamed Broccoli"
+      },
+      {
+       "name": "Suntan Pepper Strips"
+      },
+      {
+       "name": "Tofu"
+      },
+      {
+       "name": "Tricolor Quinoa"
+      },
+      {
+       "name": "Wonton Strips"
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "items": [
+      {
+       "name": "Roast Turkey Breast"
+      }
+     ],
+     "name": "Entrees"
+    },
+    {
+     "items": [
+      {
+       "name": "White Bean & Wild Mushroom Ragout"
+      }
+     ],
+     "name": "Veg,Vegan"
+    },
+    {
+     "items": [
+      {
+       "name": "Lyonnaise Potatoes"
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "items": [
+      {
+       "name": "Buttered Brussels Sprouts"
+      },
+      {
+       "name": "Steamed Carrots"
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "items": [
+      {
+       "name": "Chocolate Yule Log"
+      },
+      {
+       "name": "Selection Holiday Cookies"
+      },
+      {
+       "name": "Whipped Topping"
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "items": [
+      {
+       "name": "Apple Sage & Onion Stuffing"
+      },
+      {
+       "name": "Cranberry Sauce"
+      },
+      {
+       "name": "Herbed Gravy"
+      }
+     ],
+     "name": "Sides"
+    }
+   ]
+  },
+  {
+   "meal": "dinner",
+   "sourceLabel": "Dinner",
+   "stations": [
+    {
+     "items": [
+      {
+       "name": "New England Seafood Chowder"
+      },
+      {
+       "name": "Roasted Vegetable Soup"
+      }
+     ],
+     "name": "Today's Soup"
+    },
+    {
+     "items": [
+      {
+       "name": "Baby Arugula"
+      },
+      {
+       "name": "Black  Beans"
+      },
+      {
+       "name": "Butter   Beans"
+      },
+      {
+       "name": "Caesar Salad"
+      },
+      {
+       "name": "Corn Niblets"
+      },
+      {
+       "name": "Cottage Cheese"
+      },
+      {
+       "name": "Diced Onions"
+      },
+      {
+       "name": "Flaked Tuna"
+      },
+      {
+       "name": "Grape Tomatoes"
+      },
+      {
+       "name": "Hard Cooked Eggs"
+      },
+      {
+       "name": "Huds Boom Sauce"
+      },
+      {
+       "name": "Hummus"
+      },
+      {
+       "name": "Kalamata Olives"
+      },
+      {
+       "name": "Little Leaf Greens"
+      },
+      {
+       "name": "Quinoa Black Bean and Rost Corn Salad"
+      },
+      {
+       "name": "Roasted Diced Beets"
+      },
+      {
+       "name": "Seasoned Halal Chicken Breast"
+      },
+      {
+       "name": "Shredded Carrots"
+      },
+      {
+       "name": "Shredded Cheddar Cheese"
+      },
+      {
+       "name": "Sliced Avocado"
+      },
+      {
+       "name": "Sliced Cucumbers"
+      },
+      {
+       "name": "Sorghum"
+      },
+      {
+       "name": "Steamed Broccoli"
+      },
+      {
+       "name": "Suntan Pepper Strips"
+      },
+      {
+       "name": "Tofu"
+      },
+      {
+       "name": "Tricolor Quinoa"
+      },
+      {
+       "name": "Wonton Strips"
+      }
+     ],
+     "name": "Salad Bar"
+    },
+    {
+     "items": [
+      {
+       "name": "Roast Turkey Breast"
+      }
+     ],
+     "name": "Entrees"
+    },
+    {
+     "items": [
+      {
+       "name": "White Bean & Wild Mushroom Ragout"
+      }
+     ],
+     "name": "Veg,Vegan"
+    },
+    {
+     "items": [
+      {
+       "name": "Lyonnaise Potatoes"
+      }
+     ],
+     "name": "Starch And Potatoes"
+    },
+    {
+     "items": [
+      {
+       "name": "Buttered Brussels Sprouts"
+      },
+      {
+       "name": "Steamed Carrots"
+      }
+     ],
+     "name": "Vegetables"
+    },
+    {
+     "items": [
+      {
+       "name": "Chocolate Yule Log"
+      },
+      {
+       "name": "Selection Holiday Cookies"
+      },
+      {
+       "name": "Whipped Topping"
+      }
+     ],
+     "name": "Desserts"
+    },
+    {
+     "items": [
+      {
+       "name": "Apple Sage & Onion Stuffing"
+      },
+      {
+       "name": "Cranberry Sauce"
+      },
+      {
+       "name": "Herbed Gravy"
+      }
+     ],
+     "name": "Sides"
+    },
+    {
+     "items": [
+      {
+       "name": "1% Milk 8z"
+      },
+      {
+       "name": "Assorted Bagels"
+      },
+      {
+       "name": "Blueberry Yogurt"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "CEREAL GM ASSORTED"
+      },
+      {
+       "name": "Can of Coke"
+      },
+      {
+       "name": "Can of Diet Coke"
+      },
+      {
+       "name": "Cheerios (Gluten Free)"
+      },
+      {
+       "name": "Cranberry Lime Seltzer"
+      },
+      {
+       "name": "Cream Cheese Packets Asst."
+      },
+      {
+       "name": "Dairy Free Vanilla Yogurt"
+      },
+      {
+       "name": "Fruit, Bananas"
+      },
+      {
+       "name": "Fruit, Local Apples"
+      },
+      {
+       "name": "Fruit, Oranges"
+      },
+      {
+       "name": "Granola"
+      },
+      {
+       "name": "Grape Preserves"
+      },
+      {
+       "name": "Hard Boiled Eggs"
+      },
+      {
+       "name": "Nature Valley Bar"
+      },
+      {
+       "name": "Pastry  Of The DAY"
+      },
+      {
+       "name": "Peach Yogurt"
+      },
+      {
+       "name": "Peanut Butter Spread"
+      },
+      {
+       "name": "Plain Soy Milk"
+      },
+      {
+       "name": "Pomegranate  Seltzer Water"
+      },
+      {
+       "name": "Quaker Instant Oatmeal Cups"
+      },
+      {
+       "name": "Raspberry Yogurt"
+      },
+      {
+       "name": "Tropicana Orange Juice"
+      },
+      {
+       "name": "Water Alum  Can 12oz"
+      },
+      {
+       "name": "Yogurt, Greek Plain"
+      }
+     ],
+     "name": "FLY-BY"
+    }
+   ]
+  }
+ ],
+ "mealsSha256": "ae78c0f1f4822f039628188191928899120b57ced7fe735888493008edfc495f",
+ "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
+}
