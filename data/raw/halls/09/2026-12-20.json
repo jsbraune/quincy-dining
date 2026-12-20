@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
- "fetchedAt": "2026-12-14T05:24:08+00:00",
- "itemCount": 131,
+ "fetchedAt": "2026-12-20T18:59:38+00:00",
+ "itemCount": 130,
  "locationNum": "09",
  "meals": [
   {
@@ -160,14 +160,6 @@
       }
      ],
      "name": "Sand/ Deli"
-    },
-    {
-     "items": [
-      {
-       "name": "Sugar Cookie"
-      }
-     ],
-     "name": "Desserts"
     }
    ]
   },
@@ -490,6 +482,6 @@
    ]
   }
  ],
- "mealsSha256": "e6fa18891f6d00941e761333a0bb1290f707b4b199f1b2143c6e1da8ef8fa3ae",
+ "mealsSha256": "c4b9d3f5c97570efefbdaacc5364ab8a96813710aa033445e11a0e1c71ad00f8",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

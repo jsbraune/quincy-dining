@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "fetchedAt": "2026-12-14T05:24:08+00:00",
+ "fetchedAt": "2026-12-20T18:59:38+00:00",
  "hall": "adams",
  "hallName": "Adams House",
- "itemCount": 131,
+ "itemCount": 130,
  "locationNum": "09",
  "meals": [
   {
@@ -534,26 +534,6 @@
       }
      ],
      "name": "Sand/ Deli"
-    },
-    {
-     "items": [
-      {
-       "allergens": [
-        "Eggs",
-        "Milk",
-        "Soybeans",
-        "Wheat"
-       ],
-       "calories": 108,
-       "name": "Sugar Cookie",
-       "portion": "1 each",
-       "recipeId": 182006,
-       "tags": [
-        "vegetarian"
-       ]
-      }
-     ],
-     "name": "Desserts"
     }
    ]
   },

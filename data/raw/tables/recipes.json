@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T18:59:06+00:00",
+ "fetchedAt": "2026-12-20T18:59:30+00:00",
  "rows": [
   {
    "allergens": [
@@ -48114,11 +48114,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 227,
-   "calories_from_fat": 164,
+   "calories": 170,
+   "calories_from_fat": 123,
    "cholesterol": {
-    "amount": "68mg",
-    "percent": 23.0
+    "amount": "51mg",
+    "percent": 17.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -48128,28 +48128,28 @@
    "ingredients": "Alfredo Sauce (Half & Half (Milk, Cream), Water, Parmesan Cheese (Pasteurized Cow's Milk, Cheese Culture, Salt, Enzymes), Heavy Cream, Butter (Cream, Salt), Cornstarch, Parmesan Cheese Flavor, Modified Food Starch, Natural Butter Flavor, Sea Salt, Granulated Garlic, Spices)",
    "name": "Alfredo Sauce",
    "protein": {
-    "amount": "9.1g",
-    "percent": 18.0
+    "amount": "6.8g",
+    "percent": 13.0
    },
    "sat_fat": {
-    "amount": "11.3g",
-    "percent": 52.0
+    "amount": "8.5g",
+    "percent": 39.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "396.9mg",
-    "percent": 17.0
+    "amount": "297.7mg",
+    "percent": 13.0
    },
    "sugars": {
-    "amount": "3.4g"
+    "amount": "2.6g"
    },
    "total_carb": {
-    "amount": "9.1g",
-    "percent": 3.0
+    "amount": "6.8g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "18.1g",
-    "percent": 23.0
+    "amount": "13.6g",
+    "percent": 17.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -97143,41 +97143,43 @@
   },
   {
    "allergens": [],
-   "calories": 71,
-   "calories_from_fat": 45,
+   "calories": 285,
+   "calories_from_fat": 180,
    "cholesterol": {
-    "amount": "17.4mg",
-    "percent": 6.0
+    "amount": "69.5mg",
+    "percent": 23.0
    },
    "dietary_fiber": {
-    "amount": "0.1g"
+    "amount": "0.4g",
+    "percent": 2.0
    },
    "id": 300008,
    "information": null,
    "ingredients": "Beef Ground (H), Onions (Onions), Water, Mexican Taco Mix (Dextrose, Salt, Corn Flour, Chili Pepper, Cumin, Onion Powder, Garlic Powder, Oregano, Citric Acid, Silicon Dioxide (anticaking), and extractives of Paprika.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil)",
    "name": "Halal Beef Taco Meat",
    "protein": {
-    "amount": "5g",
-    "percent": 10.0
+    "amount": "20g",
+    "percent": 39.0
    },
    "sat_fat": {
-    "amount": "2.2g",
-    "percent": 10.0
+    "amount": "8.9g",
+    "percent": 40.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "133.7mg",
-    "percent": 6.0
+    "amount": "534.9mg",
+    "percent": 23.0
    },
    "sugars": {
-    "amount": "0.5g"
+    "amount": "2.2g"
    },
    "total_carb": {
-    "amount": "1.1g"
+    "amount": "4.6g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "5g",
-    "percent": 6.0
+    "amount": "19.9g",
+    "percent": 26.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -121612,42 +121614,41 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 134,
-   "calories_from_fat": 92,
+   "calories": 67,
+   "calories_from_fat": 46,
    "cholesterol": {
-    "amount": "0.5mg"
+    "amount": "0.2mg"
    },
    "dietary_fiber": {
-    "amount": "0.2g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
    "id": 300677,
    "information": null,
    "ingredients": "Roux with Oil (All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)), Chicken Stock (Chicken Base (Roasted Chicken And Chicken Juices, Salt, Sugar, Corn Starch, Chicken Fat, Dehydrated Onion, Turmeric, Flavoring.)), Sage (Sage), Parsley (Parsley), Kosher Salt, Ground White Pepper (White Peppercorns)",
    "name": "Herbed Gravy",
    "protein": {
-    "amount": "0.9g",
-    "percent": 2.0
+    "amount": "0.5g",
+    "percent": 1.0
    },
    "sat_fat": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "0.4g",
+    "percent": 2.0
    },
-   "serving_size": "4 fl. oz",
+   "serving_size": "2 fl. oz",
    "sodium": {
-    "amount": "672.3mg",
-    "percent": 29.0
+    "amount": "336.1mg",
+    "percent": 15.0
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "0.5g"
    },
    "total_carb": {
-    "amount": "8.4g",
-    "percent": 3.0
+    "amount": "4.2g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "10.2g",
-    "percent": 13.0
+    "amount": "5.1g",
+    "percent": 7.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131605,39 +131606,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 77,
-   "calories_from_fat": 4,
+   "calories": 154,
+   "calories_from_fat": 7,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2g",
-    "percent": 7.0
+    "amount": "4.1g",
+    "percent": 14.0
    },
    "id": 300970,
    "information": null,
    "ingredients": "Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Cavatappi",
    "protein": {
-    "amount": "4.1g",
-    "percent": 8.0
+    "amount": "8.1g",
+    "percent": 16.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "1.6g"
    },
    "total_carb": {
-    "amount": "15.4g",
-    "percent": 6.0
+    "amount": "30.8g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "0.4g",
+    "amount": "0.8g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -190792,6 +190793,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "8ec2d764f5634f22c5c4fa0bbf28761e4e19834e6417ee403ccba2a5f0b78ba5",
+ "sha256": "1e5ae6c31e350c60c70d2373632027762fb986904eff6a81e2e074ae824c8187",
  "table": "recipes"
 }

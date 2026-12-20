@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T15:01:07+00:00",
+ "generatedAt": "2026-12-20T18:59:38+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3041,18 +3041,18 @@
    "name": "Alfredo Sauce",
    "note": null,
    "nutrition": {
-    "calories": 227,
-    "cholesterol_mg": 68.0,
+    "calories": 170,
+    "cholesterol_mg": 51.0,
     "dietary_fiber_g": 0.0,
-    "protein_g": 9.1,
-    "sat_fat_g": 11.3,
-    "sodium_mg": 396.9,
-    "sugars_g": 3.4,
-    "total_carb_g": 9.1,
-    "total_fat_g": 18.1,
+    "protein_g": 6.8,
+    "sat_fat_g": 8.5,
+    "sodium_mg": 297.7,
+    "sugars_g": 2.6,
+    "total_carb_g": 6.8,
+    "total_fat_g": 13.6,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": true
   },
@@ -3098,6 +3098,30 @@
    },
    "portion": "4 oz",
    "vegan": true,
+   "vegetarian": true
+  },
+  "161005": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Country Style French Fry Wedge (Potatoes, Vegetable Oil (soybean, Canola, And/or Cottonseed Oils), Enriched Flour (bleached Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Contains Less Than 2% Of Cellulose Gum, Color (paprika Oleoresin, Turmeric Oleoresin), Degermed Yellow Corn Meal, Dextrose, Food Starch-modified, Garlic Powder, Onion Powder, Rice Flour, Salt, Spices, Disodium Dihydrogen Pyrophosphate (to Maintain Natural Color).), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Potato Wedges w/Skin Country Style",
+   "note": null,
+   "nutrition": {
+    "calories": 231,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 2.1,
+    "sat_fat_g": 1.8,
+    "sodium_mg": 400.1,
+    "sugars_g": 0.0,
+    "total_carb_g": 18.5,
+    "total_fat_g": 17.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
    "vegetarian": true
   },
   "161007": {
@@ -4193,6 +4217,27 @@
     "sugars_g": 2.5,
     "total_carb_g": 4.2,
     "total_fat_g": 0.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "175014": {
+   "allergens": [],
+   "ingredients": "Cauliflower Florets (Cauliflower), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper, Parsley (Parsley)",
+   "name": "Roasted Cauliflower",
+   "note": "From Pioneer Valley Growers",
+   "nutrition": {
+    "calories": 31,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.4,
+    "protein_g": 2.0,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 51.3,
+    "sugars_g": 2.1,
+    "total_carb_g": 4.5,
+    "total_fat_g": 1.1,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -7733,20 +7778,41 @@
    "name": "Halal Beef Taco Meat",
    "note": null,
    "nutrition": {
-    "calories": 71,
-    "cholesterol_mg": 17.4,
-    "dietary_fiber_g": 0.1,
-    "protein_g": 5.0,
-    "sat_fat_g": 2.2,
-    "sodium_mg": 133.7,
-    "sugars_g": 0.5,
-    "total_carb_g": 1.1,
-    "total_fat_g": 5.0,
+    "calories": 285,
+    "cholesterol_mg": 69.5,
+    "dietary_fiber_g": 0.4,
+    "protein_g": 20.0,
+    "sat_fat_g": 8.9,
+    "sodium_mg": 534.9,
+    "sugars_g": 2.2,
+    "total_carb_g": 4.6,
+    "total_fat_g": 19.9,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
+  },
+  "300025": {
+   "allergens": [],
+   "ingredients": "Carrot Coins (Carrots), Parsley (Parsley)",
+   "name": "Steamed Carrots",
+   "note": null,
+   "nutrition": {
+    "calories": 55,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.7,
+    "protein_g": 1.2,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 91.8,
+    "sugars_g": 6.3,
+    "total_carb_g": 12.7,
+    "total_fat_g": 0.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
   },
   "300052": {
    "allergens": [],
@@ -8913,6 +8979,27 @@
    "portion": "1 piece",
    "vegan": false,
    "vegetarian": false
+  },
+  "300377": {
+   "allergens": [],
+   "ingredients": "Butter Beans (Cooked Dry Lima Beans, Water, Sugar, Salt, Calcium Disodium EDTA (To Preserve Color), Calcium Chloride, Turmeric, And Natural Flavorings), Lima Beans (Lima Beans, Salt.), Water, Lemons (LEMONS), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Granulated Garlic (Garlic), Granulated Onion, Whole Celery Seed (Dried Celery Seeds), Spanish Paprika (Paprika), Kosher Salt, Fine Granulated Sugar (Sugar), Ground Black Pepper, Crushed Red Pepper (Red chile peppers)",
+   "name": "Peppered Lima & Butter Beans",
+   "note": null,
+   "nutrition": {
+    "calories": 157,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 6.6,
+    "protein_g": 7.8,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 515.4,
+    "sugars_g": 2.4,
+    "total_carb_g": 26.3,
+    "total_fat_g": 1.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
   },
   "300378": {
    "allergens": [],
@@ -10772,18 +10859,18 @@
    "name": "Herbed Gravy",
    "note": null,
    "nutrition": {
-    "calories": 134,
-    "cholesterol_mg": 0.5,
-    "dietary_fiber_g": 0.2,
-    "protein_g": 0.9,
-    "sat_fat_g": 0.8,
-    "sodium_mg": 672.3,
-    "sugars_g": 1.0,
-    "total_carb_g": 8.4,
-    "total_fat_g": 10.2,
+    "calories": 67,
+    "cholesterol_mg": 0.2,
+    "dietary_fiber_g": 0.1,
+    "protein_g": 0.5,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 336.1,
+    "sugars_g": 0.5,
+    "total_carb_g": 4.2,
+    "total_fat_g": 5.1,
     "trans_fat_g": 0.0
    },
-   "portion": "4 fl. oz",
+   "portion": "2 fl. oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -10851,6 +10938,29 @@
     "trans_fat_g": 0.0
    },
    "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "300730": {
+   "allergens": [
+    "Wheat"
+   ],
+   "ingredients": "Chicken Tenders Homestyle (Chicken Tenderloins Containing: Up To 18% Of A Solution Of Water, Seasoning [Salt, Flavors, Maltodextrin, Sugar, Vegetable Stock (Carrot, Onion, Celery), Garlic Powder], Modified Food Starch, Sodium Phosphates. Breaded With: Wheat Flour, Water, Salt, Leavening (Sodium Bicarbonate, Sodium Aluminum Phosphate, Monocalcium Phosphate, Sodium Acid Pyrophosphate), Wheat Gluten, Spices, Garlic Powder, Onion Powder, Disodium Inosinate And Disodium Guanylate, Natural Flavor. Breading Set In Vegetable Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Chicken Tender",
+   "note": null,
+   "nutrition": {
+    "calories": 584,
+    "cholesterol_mg": 45.6,
+    "dietary_fiber_g": 1.5,
+    "protein_g": 25.8,
+    "sat_fat_g": 4.7,
+    "sodium_mg": 835.3,
+    "sugars_g": 0.0,
+    "total_carb_g": 25.8,
+    "total_fat_g": 43.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -12379,18 +12489,18 @@
    "name": "Protein Plus Cavatappi",
    "note": null,
    "nutrition": {
-    "calories": 77,
+    "calories": 154,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 2.0,
-    "protein_g": 4.1,
+    "dietary_fiber_g": 4.1,
+    "protein_g": 8.1,
     "sat_fat_g": 0.0,
     "sodium_mg": 0.0,
-    "sugars_g": 0.8,
-    "total_carb_g": 15.4,
-    "total_fat_g": 0.4,
+    "sugars_g": 1.6,
+    "total_carb_g": 30.8,
+    "total_fat_g": 0.8,
     "trans_fat_g": 0.0
    },
-   "portion": "2 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -12876,6 +12986,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301016": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Flatbread Pizza Crust (Soft Wheat Flour, Water, Extra Virgin Olive Oil, Sunflower Oil, Salt and Yeast, MAY CONTAIN TRACES OF SOY), Grape Tomato, Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Red Onions, Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Rosemary (Rosemary), Lemon Juice, Parsley (Parsley), Kosher Salt, Ground White Pepper (White Peppercorns), Vegetable Pan Coating Spray (Canola Oil, Canola Lecithin, Mono and Diglycerides, Natural Flavor and Propellant)",
+   "name": "Vegan White Bean & Tomato Flatbread Pizza",
+   "note": null,
+   "nutrition": {
+    "calories": 123,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.7,
+    "protein_g": 2.7,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 172.4,
+    "sugars_g": 0.6,
+    "total_carb_g": 18.9,
+    "total_fat_g": 5.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 piece",
    "vegan": false,
    "vegetarian": false
   },
