@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T18:59:30+00:00",
+ "fetchedAt": "2026-12-21T18:35:57+00:00",
  "rows": [
   {
    "allergens": [
@@ -38692,42 +38692,42 @@
   },
   {
    "allergens": [],
-   "calories": 177,
-   "calories_from_fat": 136,
+   "calories": 354,
+   "calories_from_fat": 272,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.8g",
-    "percent": 6.0
+    "amount": "3.5g",
+    "percent": 13.0
    },
    "id": 143404,
    "information": "Originally peanut butter was a food known mostly to wealthy people who frequented health spas.",
    "ingredients": "Sunflower Seed Butter (Roasted Sunflower Seeds, Sugar, Mono & Diglycerides, Salt.)",
    "name": "Sun Butter",
    "protein": {
-    "amount": "6.2g",
-    "percent": 12.0
+    "amount": "12.4g",
+    "percent": 24.0
    },
    "sat_fat": {
-    "amount": "2.7g",
-    "percent": 12.0
+    "amount": "5.3g",
+    "percent": 24.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "106.3mg",
-    "percent": 5.0
+    "amount": "212.6mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "3.5g"
+    "amount": "7.1g"
    },
    "total_carb": {
-    "amount": "6.2g",
-    "percent": 2.0
+    "amount": "12.4g",
+    "percent": 5.0
    },
    "total_fat": {
-    "amount": "15.1g",
-    "percent": 19.0
+    "amount": "30.1g",
+    "percent": 39.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131606,39 +131606,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 154,
-   "calories_from_fat": 7,
+   "calories": 77,
+   "calories_from_fat": 4,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "4.1g",
-    "percent": 14.0
+    "amount": "2g",
+    "percent": 7.0
    },
    "id": 300970,
    "information": null,
    "ingredients": "Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Cavatappi",
    "protein": {
-    "amount": "8.1g",
-    "percent": 16.0
+    "amount": "4.1g",
+    "percent": 8.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "1.6g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "30.8g",
-    "percent": 11.0
+    "amount": "15.4g",
+    "percent": 6.0
    },
    "total_fat": {
-    "amount": "0.8g",
+    "amount": "0.4g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -177268,40 +177268,42 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 18,
-   "calories_from_fat": 6,
+   "calories": 73,
+   "calories_from_fat": 24,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "1.3g",
+    "percent": 5.0
    },
    "id": 700106,
    "information": null,
    "ingredients": "Simply Plain Dairy Free Soy Yogurt (Soy Milk (Water, Soybeans), Cane Sugar, Corn Starch, Tricalcium Phosphate, Pectin, Natural Flavor, Dipotassium Phosphate, Sea Salt, Citric Acid, Live And Active Cultures, Mixed Tocopherols And Vitamin C Ester (To Protect Freshness), Vitamin D2.)",
    "name": "Plain Soy Yogurt",
    "protein": {
-    "amount": "1.2g",
-    "percent": 2.0
+    "amount": "4.7g",
+    "percent": 9.0
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0.3g",
+    "percent": 2.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "10.8mg"
+    "amount": "43.4mg",
+    "percent": 2.0
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "3.3g"
    },
    "total_carb": {
-    "amount": "1.7g",
-    "percent": 1.0
+    "amount": "6.7g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "2.7g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190793,6 +190795,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "1e5ae6c31e350c60c70d2373632027762fb986904eff6a81e2e074ae824c8187",
+ "sha256": "25b616ed857fced478af7824fa48e3a30548715309e1ff982e19fd7cba88e65c",
  "table": "recipes"
 }

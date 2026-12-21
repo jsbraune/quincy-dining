@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:09:38+00:00",
+ "generatedAt": "2026-12-21T18:37:00+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -1094,6 +1094,29 @@
    "portion": "1 each",
    "vegan": false,
    "vegetarian": true
+  },
+  "111749": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken Tenders Breaded (H) GF (Containing up to 15% Solution of Water, CornStarch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered with : Water, Rice Flour, Corn Starch , Yellow Corn Flour, Dextrose, Salt, Leavening Cream Of Tartar, Baking Soda), Spice Sunflower Oil, Guar Gum.Predusted with: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Halal Chicken Tenders",
+   "note": "HUDS served 31, 930 pounds of chicken fingers between July 2011 to July 2012.",
+   "nutrition": {
+    "calories": 467,
+    "cholesterol_mg": 60.8,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 25.8,
+    "sat_fat_g": 3.0,
+    "sodium_mg": 440.4,
+    "sugars_g": 0.0,
+    "total_carb_g": 30.4,
+    "total_fat_g": 28.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
   },
   "112012": {
    "allergens": [
@@ -2657,18 +2680,18 @@
    "name": "Sun Butter",
    "note": "Originally peanut butter was a food known mostly to wealthy people who frequented health spas.",
    "nutrition": {
-    "calories": 177,
+    "calories": 354,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.8,
-    "protein_g": 6.2,
-    "sat_fat_g": 2.7,
-    "sodium_mg": 106.3,
-    "sugars_g": 3.5,
-    "total_carb_g": 6.2,
-    "total_fat_g": 15.1,
+    "dietary_fiber_g": 3.5,
+    "protein_g": 12.4,
+    "sat_fat_g": 5.3,
+    "sodium_mg": 212.6,
+    "sugars_g": 7.1,
+    "total_carb_g": 12.4,
+    "total_fat_g": 30.1,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -5260,6 +5283,27 @@
    "vegan": false,
    "vegetarian": false
   },
+  "176056": {
+   "allergens": [],
+   "ingredients": "Button White Mushrooms (Fresh White Button Mushrooms), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Kosher Salt, Ground Black Pepper",
+   "name": "Mushrooms Roasted Garlic",
+   "note": null,
+   "nutrition": {
+    "calories": 18,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.5,
+    "protein_g": 1.5,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 46.2,
+    "sugars_g": 1.0,
+    "total_carb_g": 1.7,
+    "total_fat_g": 0.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "176066": {
    "allergens": [],
    "ingredients": "Little Leaf Spring Mix",
@@ -7681,6 +7725,29 @@
     "trans_fat_g": 0.3
    },
    "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "249955": {
+   "allergens": [
+    "Wheat"
+   ],
+   "ingredients": "Chicken Nuggets (Chicken Breast Chunk, Fritters, with Rib Meat Containing : up to 18% of solution of Water, Seasoning [Chicken Broth Powder (Chicken Broth, Salt, Favoring's), Salt, Sugar, Vegetable Stock (Carrot, Onion, Celery), Maltodextrin, Garlic Powder, and Flavors], Modified Food Starch, Sodium Phosphates, Breaded With: Bleached Wheat Flour, Water, Wheat Flour, Salt, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Monocalcium Phosphate), Spices, Disodium Inosinate and Disodium Guanylate, Dried Onion, Dried Onion, Dried Garlic, Canola Oil, Modified Palm Oils, Dextrose, Wheat Gluten, Dried Yeast, and Turmeric Extract (color). Breading set in Vegetable Oil.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Popcorn Chicken",
+   "note": "Popcorn chicken has been popular in Southern U.S. for centuries.",
+   "nutrition": {
+    "calories": 495,
+    "cholesterol_mg": 42.5,
+    "dietary_fiber_g": 1.7,
+    "protein_g": 22.1,
+    "sat_fat_g": 2.9,
+    "sodium_mg": 1020.6,
+    "sugars_g": 0.0,
+    "total_carb_g": 35.7,
+    "total_fat_g": 28.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -12688,18 +12755,18 @@
    "name": "Protein Plus Cavatappi",
    "note": null,
    "nutrition": {
-    "calories": 154,
+    "calories": 77,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 4.1,
-    "protein_g": 8.1,
+    "dietary_fiber_g": 2.0,
+    "protein_g": 4.1,
     "sat_fat_g": 0.0,
     "sodium_mg": 0.0,
-    "sugars_g": 1.6,
-    "total_carb_g": 30.8,
-    "total_fat_g": 0.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 15.4,
+    "total_fat_g": 0.4,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -15450,6 +15517,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "504089": {
+   "allergens": [],
+   "ingredients": "BBQ Pulled Pork (Smoked Cooked Pork, Cider Vinegar, Sugar, Salt, Spices.), BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch Contains less than 2% of: Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spices, Caramel Color, Molasses, Sodium Benzoate as preservative, Garlic*, Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed *Dried), Parsley (Parsley)",
+   "name": "BBQ Pulled Pork",
+   "note": null,
+   "nutrition": {
+    "calories": 396,
+    "cholesterol_mg": 101.3,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 26.3,
+    "sat_fat_g": 8.1,
+    "sodium_mg": 893.9,
+    "sugars_g": 19.4,
+    "total_carb_g": 20.4,
+    "total_fat_g": 22.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "505022": {
    "allergens": [
     "Eggs",
@@ -16381,18 +16469,18 @@
    "name": "Plain Soy Yogurt",
    "note": null,
    "nutrition": {
-    "calories": 18,
+    "calories": 73,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.3,
-    "protein_g": 1.2,
-    "sat_fat_g": 0.1,
-    "sodium_mg": 10.8,
-    "sugars_g": 0.8,
-    "total_carb_g": 1.7,
-    "total_fat_g": 0.7,
+    "dietary_fiber_g": 1.3,
+    "protein_g": 4.7,
+    "sat_fat_g": 0.3,
+    "sodium_mg": 43.4,
+    "sugars_g": 3.3,
+    "total_carb_g": 6.7,
+    "total_fat_g": 2.7,
     "trans_fat_g": 0.0
    },
-   "portion": "1 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },

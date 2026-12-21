@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "fetchedAt": "2026-12-19T14:51:45+00:00",
+ "fetchedAt": "2026-12-21T18:36:03+00:00",
  "itemCount": 108,
  "locationNum": "09",
  "meals": [
@@ -421,11 +421,11 @@
        "name": "Yogurt, Greek Plain"
       }
      ],
-     "name": "FLY-BY"
+     "name": "FLY BY BREAKFAST"
     }
    ]
   }
  ],
- "mealsSha256": "ae78c0f1f4822f039628188191928899120b57ced7fe735888493008edfc495f",
+ "mealsSha256": "5567324be9b3b0c4ca16fdf05b12a83ae010241726abd3af2d75b623e08b18f0",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

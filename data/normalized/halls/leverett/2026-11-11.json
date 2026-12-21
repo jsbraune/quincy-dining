@@ -412,9 +412,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 18,
+       "calories": 73,
        "name": "Plain Soy Yogurt",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 700106,
        "tags": [
         "vegan",
@@ -445,9 +445,9 @@
       },
       {
        "allergens": [],
-       "calories": 177,
+       "calories": 354,
        "name": "Sun Butter",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 143404,
        "tags": [
         "vegan",
@@ -2104,9 +2104,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 18,
+       "calories": 73,
        "name": "Plain Soy Yogurt",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 700106,
        "tags": [
         "vegan",
@@ -2144,9 +2144,9 @@
        "allergens": [
         "Wheat"
        ],
-       "calories": 154,
+       "calories": 77,
        "name": "Protein Plus Cavatappi",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 300970,
        "tags": [
         "vegan",
