@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T16:28:14+00:00",
+ "fetchedAt": "2026-12-22T20:39:01+00:00",
  "rows": [
   {
    "allergens": [
@@ -13778,11 +13778,11 @@
    "allergens": [
     "Fish"
    ],
-   "calories": 60,
-   "calories_from_fat": 6,
+   "calories": 120,
+   "calories_from_fat": 12,
    "cholesterol": {
-    "amount": "20mg",
-    "percent": 7.0
+    "amount": "40mg",
+    "percent": 13.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -13792,16 +13792,16 @@
    "ingredients": "Tuna fish (White Tuna, Water, Vegetable Broth.Salt)",
    "name": "Flaked Tuna",
    "protein": {
-    "amount": "14g",
-    "percent": 27.0
+    "amount": "28g",
+    "percent": 55.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "140.1mg",
-    "percent": 6.0
+    "amount": "280.2mg",
+    "percent": 12.0
    },
    "sugars": {
     "amount": "0g"
@@ -13810,8 +13810,8 @@
     "amount": "0g"
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "1.3g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -21808,11 +21808,11 @@
   },
   {
    "allergens": [],
-   "calories": 160,
-   "calories_from_fat": 90,
+   "calories": 80,
+   "calories_from_fat": 45,
    "cholesterol": {
-    "amount": "70mg",
-    "percent": 23.0
+    "amount": "35mg",
+    "percent": 12.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -21822,28 +21822,28 @@
    "ingredients": "Four Pepper Chicken Sausage (Chicken, Water, Salt, Potato Starch, Sugar, Spices, Dried Parsley, Made with Calcium Alginate Casing)",
    "name": "Chicken Sausage",
    "protein": {
-    "amount": "12g",
-    "percent": 24.0
+    "amount": "6g",
+    "percent": 12.0
    },
    "sat_fat": {
-    "amount": "3g",
-    "percent": 14.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "2 each",
+   "serving_size": "1 each",
    "sodium": {
-    "amount": "480mg",
-    "percent": 21.0
+    "amount": "240mg",
+    "percent": 10.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "4g",
+    "amount": "2g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "10g",
-    "percent": 13.0
+    "amount": "5g",
+    "percent": 6.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -23151,11 +23151,11 @@
   },
   {
    "allergens": [],
-   "calories": 177,
-   "calories_from_fat": 70,
+   "calories": 88,
+   "calories_from_fat": 35,
    "cholesterol": {
-    "amount": "86.1mg",
-    "percent": 29.0
+    "amount": "43mg",
+    "percent": 14.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -23165,17 +23165,17 @@
    "ingredients": "Chicken Breast (H) (Chicken), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Rotisserie Spice (Salt, Onion, Spices, Paprika, Garlic, and Citric Acid)",
    "name": "Seasoned Halal Chicken Breast",
    "protein": {
-    "amount": "27.3g",
-    "percent": 54.0
+    "amount": "13.7g",
+    "percent": 27.0
    },
    "sat_fat": {
-    "amount": "2.1g",
-    "percent": 10.0
+    "amount": "1.1g",
+    "percent": 5.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "178.9mg",
-    "percent": 8.0
+    "amount": "89.4mg",
+    "percent": 4.0
    },
    "sugars": {
     "amount": "0g"
@@ -23184,8 +23184,8 @@
     "amount": "0g"
    },
    "total_fat": {
-    "amount": "7.8g",
-    "percent": 10.0
+    "amount": "3.9g",
+    "percent": 5.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -30093,11 +30093,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 120,
-   "calories_from_fat": 45,
+   "calories": 30,
+   "calories_from_fat": 11,
    "cholesterol": {
-    "amount": "30.1mg",
-    "percent": 10.0
+    "amount": "7.5mg",
+    "percent": 3.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -30107,28 +30107,27 @@
    "ingredients": "Cottage Cheese (Cultured Pasteurized Skim Milk, Whey Protein Concentrate, Cream, Whey Salt, Modified Corn Starch, Potassium Hydroxide, Potassium Sorbate and Carbon Dioxide (to Maintain Freshness)Guar Gum, Carrageenan, Locust Bean Gum, Phosphoric Acid And Enzymes)",
    "name": "Cottage Cheese",
    "protein": {
-    "amount": "13g",
-    "percent": 26.0
+    "amount": "3.3g",
+    "percent": 6.0
    },
    "sat_fat": {
-    "amount": "3g",
-    "percent": 14.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "431.5mg",
-    "percent": 19.0
+    "amount": "107.9mg",
+    "percent": 5.0
    },
    "sugars": {
-    "amount": "4g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "5g",
-    "percent": 2.0
+    "amount": "1.3g"
    },
    "total_fat": {
-    "amount": "5g",
-    "percent": 6.0
+    "amount": "1.3g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -38693,42 +38692,42 @@
   },
   {
    "allergens": [],
-   "calories": 177,
-   "calories_from_fat": 136,
+   "calories": 354,
+   "calories_from_fat": 272,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.8g",
-    "percent": 6.0
+    "amount": "3.5g",
+    "percent": 13.0
    },
    "id": 143404,
    "information": "Originally peanut butter was a food known mostly to wealthy people who frequented health spas.",
    "ingredients": "Sunflower Seed Butter (Roasted Sunflower Seeds, Sugar, Mono & Diglycerides, Salt.)",
    "name": "Sun Butter",
    "protein": {
-    "amount": "6.2g",
-    "percent": 12.0
+    "amount": "12.4g",
+    "percent": 24.0
    },
    "sat_fat": {
-    "amount": "2.7g",
-    "percent": 12.0
+    "amount": "5.3g",
+    "percent": 24.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "106.3mg",
-    "percent": 5.0
+    "amount": "212.6mg",
+    "percent": 9.0
    },
    "sugars": {
-    "amount": "3.5g"
+    "amount": "7.1g"
    },
    "total_carb": {
-    "amount": "6.2g",
-    "percent": 2.0
+    "amount": "12.4g",
+    "percent": 5.0
    },
    "total_fat": {
-    "amount": "15.1g",
-    "percent": 19.0
+    "amount": "30.1g",
+    "percent": 39.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -43060,41 +43059,41 @@
   },
   {
    "allergens": [],
-   "calories": 130,
-   "calories_from_fat": 18,
+   "calories": 32,
+   "calories_from_fat": 5,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.4g",
-    "percent": 9.0
+    "amount": "0.6g",
+    "percent": 2.0
    },
    "id": 150044,
    "information": null,
    "ingredients": "Tri Color Quinoa (White Quinoa, Red Quinoa, Black Quinoa, Water, Salt)",
    "name": "Tricolor Quinoa",
    "protein": {
-    "amount": "4.9g",
-    "percent": 10.0
+    "amount": "1.2g",
+    "percent": 2.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "113.4mg",
-    "percent": 5.0
+    "amount": "28.4mg",
+    "percent": 1.0
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "0.2g"
    },
    "total_carb": {
-    "amount": "22.7g",
-    "percent": 8.0
+    "amount": "5.7g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "2g",
-    "percent": 3.0
+    "amount": "0.5g",
+    "percent": 1.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -55993,41 +55992,39 @@
   },
   {
    "allergens": [],
-   "calories": 88,
-   "calories_from_fat": 7,
+   "calories": 44,
+   "calories_from_fat": 3,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.6g",
-    "percent": 9.0
+    "amount": "1.3g",
+    "percent": 5.0
    },
    "id": 171060,
    "information": null,
    "ingredients": "Corn (Corn)",
    "name": "Corn Niblets",
    "protein": {
-    "amount": "2.8g",
-    "percent": 5.0
+    "amount": "1.4g",
+    "percent": 3.0
    },
    "sat_fat": {
-    "amount": "0.1g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "1.1mg"
+    "amount": "0.5mg"
    },
    "sugars": {
-    "amount": "3.3g"
+    "amount": "1.7g"
    },
    "total_carb": {
-    "amount": "21g",
-    "percent": 8.0
+    "amount": "10.5g",
+    "percent": 4.0
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "0.4g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -60834,41 +60831,40 @@
   },
   {
    "allergens": [],
-   "calories": 38,
-   "calories_from_fat": 4,
+   "calories": 19,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.6g",
-    "percent": 13.0
+    "amount": "1.8g",
+    "percent": 6.0
    },
    "id": 175188,
    "information": "Broccoli is high in Vitamin C and also soluble fiber.",
    "ingredients": "Broccoli Florets (Broccoli)",
    "name": "Steamed Broccoli",
    "protein": {
-    "amount": "2.6g",
-    "percent": 5.0
-   },
-   "sat_fat": {
-    "amount": "0.1g"
-   },
-   "serving_size": "4 oz",
-   "sodium": {
-    "amount": "44.2mg",
-    "percent": 2.0
-   },
-   "sugars": {
-    "amount": "1.5g"
-   },
-   "total_carb": {
-    "amount": "7.7g",
+    "amount": "1.3g",
     "percent": 3.0
    },
-   "total_fat": {
-    "amount": "0.4g",
+   "sat_fat": {
+    "amount": "0g"
+   },
+   "serving_size": "2 oz",
+   "sodium": {
+    "amount": "22.1mg",
     "percent": 1.0
+   },
+   "sugars": {
+    "amount": "0.7g"
+   },
+   "total_carb": {
+    "amount": "3.9g",
+    "percent": 1.0
+   },
+   "total_fat": {
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -62641,39 +62637,37 @@
   },
   {
    "allergens": [],
-   "calories": 18,
-   "calories_from_fat": 1,
+   "calories": 5,
+   "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.5g",
-    "percent": 6.0
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "id": 176067,
    "information": null,
    "ingredients": "Suntan Peppers (Bell Peppers)",
    "name": "Suntan Pepper Strips",
    "protein": {
-    "amount": "0.8g",
-    "percent": 2.0
+    "amount": "0.2g"
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "2.7mg"
+    "amount": "0.7mg"
    },
    "sugars": {
-    "amount": "2.2g"
+    "amount": "0.5g"
    },
    "total_carb": {
-    "amount": "4.2g",
-    "percent": 2.0
+    "amount": "1.1g"
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -63955,40 +63949,38 @@
   },
   {
    "allergens": [],
-   "calories": 38,
-   "calories_from_fat": 7,
+   "calories": 10,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "19.2g",
-    "percent": 68.0
+    "amount": "4.8g",
+    "percent": 17.0
    },
    "id": 177073,
    "information": null,
    "ingredients": "Grape Tomato",
    "name": "Grape Tomatoes",
    "protein": {
-    "amount": "0.8g",
-    "percent": 2.0
+    "amount": "0.2g"
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "4.6g"
+    "amount": "1.1g"
    },
    "total_carb": {
-    "amount": "7.7g",
-    "percent": 3.0
+    "amount": "1.9g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "0.8g",
-    "percent": 1.0
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -88410,14 +88402,14 @@
   },
   {
    "allergens": [],
-   "calories": 9,
+   "calories": 19,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.9g",
-    "percent": 7.0
+    "amount": "3.7g",
+    "percent": 13.0
    },
    "id": 270433,
    "information": null,
@@ -88429,16 +88421,16 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "371.4mg",
-    "percent": 16.0
+    "amount": "742.9mg",
+    "percent": 32.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "1.9g",
+    "amount": "3.7g",
     "percent": 1.0
    },
    "total_fat": {
@@ -88452,7 +88444,7 @@
   },
   {
    "allergens": [],
-   "calories": 5,
+   "calories": 14,
    "calories_from_fat": null,
    "cholesterol": {
     "amount": "0mg"
@@ -88470,16 +88462,17 @@
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "337.5mg",
-    "percent": 15.0
+    "amount": "1012.5mg",
+    "percent": 44.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "1g"
+    "amount": "2.9g",
+    "percent": 1.0
    },
    "total_fat": {
     "amount": "0g"
@@ -131523,39 +131516,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 96,
-   "calories_from_fat": 5,
+   "calories": 192,
+   "calories_from_fat": 9,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.5g",
-    "percent": 9.0
+    "amount": "5.1g",
+    "percent": 18.0
    },
    "id": 300968,
    "information": null,
    "ingredients": "Protein Plus Penne (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Penne Pasta",
    "protein": {
-    "amount": "5.1g",
-    "percent": 10.0
+    "amount": "10.1g",
+    "percent": 20.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "2g"
    },
    "total_carb": {
-    "amount": "19.2g",
-    "percent": 7.0
+    "amount": "38.5g",
+    "percent": 14.0
    },
    "total_fat": {
-    "amount": "0.5g",
+    "amount": "1g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -157160,39 +157153,40 @@
   },
   {
    "allergens": [],
-   "calories": 11,
-   "calories_from_fat": 2,
+   "calories": 22,
+   "calories_from_fat": 3,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "1.6g",
+    "percent": 6.0
    },
    "id": 504136,
    "information": null,
    "ingredients": "Butternut Squash (Butternut Squash), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Parsley (Parsley), Kosher Salt, Ground Cinnamon (Ground Cinnamon Bark), Ground Black Pepper",
    "name": "Roasted Butternut Squash",
    "protein": {
-    "amount": "0.2g"
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "sat_fat": {
-    "amount": "0g"
+    "amount": "0.1g"
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "15.2mg",
+    "amount": "30.4mg",
     "percent": 1.0
    },
    "sugars": {
-    "amount": "0.5g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "2.5g",
-    "percent": 1.0
+    "amount": "5.1g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0.4g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -176663,13 +176657,13 @@
   },
   {
    "allergens": [],
-   "calories": 153,
-   "calories_from_fat": 133,
+   "calories": 76,
+   "calories_from_fat": 67,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.4g",
+    "amount": "0.2g",
     "percent": 1.0
    },
    "id": 700050,
@@ -176677,28 +176671,27 @@
    "ingredients": "Lime Juice (Lime Juice), Shallots (Shallots), Pure Toasted Sesame Oil (Sesame oil), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Fine Granulated Sugar (Sugar), Kosher Salt",
    "name": "Sesame Lime Vinaigrette",
    "protein": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "0.2g"
    },
    "sat_fat": {
-    "amount": "1.9g",
-    "percent": 9.0
+    "amount": "0.9g",
+    "percent": 4.0
    },
-   "serving_size": "2 fl. oz",
+   "serving_size": "1 fl. oz",
    "sodium": {
-    "amount": "24.4mg",
+    "amount": "12.2mg",
     "percent": 1.0
    },
    "sugars": {
-    "amount": "4.2g"
+    "amount": "2.1g"
    },
    "total_carb": {
-    "amount": "6.2g",
-    "percent": 2.0
+    "amount": "3.1g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "14.8g",
-    "percent": 19.0
+    "amount": "7.4g",
+    "percent": 9.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -177275,40 +177268,42 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 18,
-   "calories_from_fat": 6,
+   "calories": 73,
+   "calories_from_fat": 24,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "1.3g",
+    "percent": 5.0
    },
    "id": 700106,
    "information": null,
    "ingredients": "Simply Plain Dairy Free Soy Yogurt (Soy Milk (Water, Soybeans), Cane Sugar, Corn Starch, Tricalcium Phosphate, Pectin, Natural Flavor, Dipotassium Phosphate, Sea Salt, Citric Acid, Live And Active Cultures, Mixed Tocopherols And Vitamin C Ester (To Protect Freshness), Vitamin D2.)",
    "name": "Plain Soy Yogurt",
    "protein": {
-    "amount": "1.2g",
-    "percent": 2.0
+    "amount": "4.7g",
+    "percent": 9.0
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0.3g",
+    "percent": 2.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "10.8mg"
+    "amount": "43.4mg",
+    "percent": 2.0
    },
    "sugars": {
-    "amount": "0.8g"
+    "amount": "3.3g"
    },
    "total_carb": {
-    "amount": "1.7g",
-    "percent": 1.0
+    "amount": "6.7g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "2.7g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190800,6 +190795,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "5ee8bac178e77ff00c4186b685b9d7e70079841091b98f6d1c18745e1b70b278",
+ "sha256": "25b616ed857fced478af7824fa48e3a30548715309e1ff982e19fd7cba88e65c",
  "table": "recipes"
 }

@@ -383,9 +383,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 120,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -429,9 +429,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 18,
+       "calories": 73,
        "name": "Plain Soy Yogurt",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 700106,
        "tags": [
         "vegan",
@@ -462,9 +462,9 @@
       },
       {
        "allergens": [],
-       "calories": 177,
+       "calories": 354,
        "name": "Sun Butter",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 143404,
        "tags": [
         "vegan",
@@ -612,9 +612,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -625,9 +625,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 120,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -682,17 +682,17 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
       {
        "allergens": [],
-       "calories": 38,
+       "calories": 10,
        "name": "Grape Tomatoes",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 177073,
        "tags": [
         "vegan",
@@ -772,9 +772,9 @@
       },
       {
        "allergens": [],
-       "calories": 177,
+       "calories": 88,
        "name": "Seasoned Halal Chicken Breast",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 111049,
        "tags": []
       },
@@ -835,9 +835,9 @@
       },
       {
        "allergens": [],
-       "calories": 18,
+       "calories": 5,
        "name": "Suntan Pepper Strips",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 176067,
        "tags": [
         "vegan",
@@ -1378,9 +1378,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -1391,9 +1391,9 @@
        "allergens": [
         "Milk"
        ],
-       "calories": 120,
+       "calories": 30,
        "name": "Cottage Cheese",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 130005,
        "tags": [
         "vegetarian"
@@ -1448,17 +1448,17 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
       {
        "allergens": [],
-       "calories": 38,
+       "calories": 10,
        "name": "Grape Tomatoes",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 177073,
        "tags": [
         "vegan",
@@ -1538,9 +1538,9 @@
       },
       {
        "allergens": [],
-       "calories": 177,
+       "calories": 88,
        "name": "Seasoned Halal Chicken Breast",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 111049,
        "tags": []
       },
@@ -1601,9 +1601,9 @@
       },
       {
        "allergens": [],
-       "calories": 18,
+       "calories": 5,
        "name": "Suntan Pepper Strips",
-       "portion": "4 oz",
+       "portion": "1 oz",
        "recipeId": 176067,
        "tags": [
         "vegan",
@@ -2182,9 +2182,9 @@
       },
       {
        "allergens": [],
-       "calories": 5,
+       "calories": 14,
        "name": "Pickled Okra",
-       "portion": "1 oz",
+       "portion": "3 oz",
        "recipeId": 270434,
        "tags": [
         "vegan",
@@ -2193,9 +2193,9 @@
       },
       {
        "allergens": [],
-       "calories": 9,
+       "calories": 19,
        "name": "Pickled Pepper Hot Cherry",
-       "portion": "1 oz",
+       "portion": "2 oz",
        "recipeId": 270433,
        "tags": [
         "vegan",
@@ -2206,9 +2206,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 18,
+       "calories": 73,
        "name": "Plain Soy Yogurt",
-       "portion": "1 oz",
+       "portion": "4 oz",
        "recipeId": 700106,
        "tags": [
         "vegan",
