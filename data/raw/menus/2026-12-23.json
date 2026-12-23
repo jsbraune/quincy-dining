@@ -1,8 +1,8 @@
 {
  "date": "2026-12-23",
- "fetchedAt": "2026-12-11T02:18:17+00:00",
+ "fetchedAt": "2026-12-23T20:23:15+00:00",
  "quincyRowCount": 229,
- "rowCount": 229,
+ "rowCount": 257,
  "rows": [
   {
    "category": 87,
@@ -3667,8 +3667,260 @@
    ],
    "meal": 2,
    "recipe": 300970
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 790553
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 232007
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 213014
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 790505
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 157004
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 791204
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 791205
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 300183
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 290025
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 777695
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 10046
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 201004
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 201002
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 201003
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 300945
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 195004
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 10206
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 790571
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 300101
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 792916
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 10159
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 290058
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 290026
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 790513
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 792918
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 791099
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 791648
+  },
+  {
+   "category": 44,
+   "date": "2026-12-23",
+   "location": [
+    9
+   ],
+   "meal": 2,
+   "recipe": 790873
   }
  ],
- "rowsSha256": "fffab8dcec49663107d82bae2227a6773bc87361a831ca32ac4ab3fc9f0d131e",
+ "rowsSha256": "6b64442ae9854c85e2aade719681754c626074ea21887279a263c95e0740dd1a",
  "source": "api.cs50.io/dining/menus"
 }
