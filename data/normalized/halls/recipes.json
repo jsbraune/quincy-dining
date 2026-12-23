@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:13:07+00:00",
+ "generatedAt": "2026-12-23T16:17:06+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -13275,6 +13275,27 @@
    "vegan": false,
    "vegetarian": false
   },
+  "301023": {
+   "allergens": [],
+   "ingredients": "Beef Brisket, Mesquite BBQ Rotisserie (Rotisserie Spice (Salt, Onion, Spices, Paprika, Garlic, and Citric Acid), Mesquite Seasoning (Provesta (Dextrose Salt yeast Extract Silicon Dioxide, Modified Food Starch) Mesquite Powder, Salt Flour.), BBQ Spice (Onion, Paprika, Garlic, Black Pepper, Salt, Mustard, Sugar, Red Pepper Flakes, Dark Chile Powder (Chili Pepper, Coriander, Spice, Salt, Oregano) Cumin, Celery.)), BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch Contains less than 2% of: Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spices, Caramel Color, Molasses, Sodium Benzoate as preservative, Garlic*, Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed *Dried)",
+   "name": "BBQ Beef Brisket",
+   "note": null,
+   "nutrition": {
+    "calories": 400,
+    "cholesterol_mg": 118.6,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 34.2,
+    "sat_fat_g": 9.6,
+    "sodium_mg": 791.5,
+    "sugars_g": 6.1,
+    "total_carb_g": 7.0,
+    "total_fat_g": 24.9,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301030": {
    "allergens": [
     "Soybeans"
@@ -15295,6 +15316,27 @@
     "sugars_g": 1.2,
     "total_carb_g": 46.8,
     "total_fat_g": 0.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "503027": {
+   "allergens": [],
+   "ingredients": "Zucchini Squash (Zucchini), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Ground Black Pepper, Kosher Salt",
+   "name": "Saut\u00e9ed Zucchini",
+   "note": null,
+   "nutrition": {
+    "calories": 59,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.2,
+    "protein_g": 1.3,
+    "sat_fat_g": 0.8,
+    "sodium_mg": 76.0,
+    "sugars_g": 1.9,
+    "total_carb_g": 3.2,
+    "total_fat_g": 5.3,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
