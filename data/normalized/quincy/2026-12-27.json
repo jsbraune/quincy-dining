@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "fetchedAt": "2026-12-23T20:23:15+00:00",
+ "fetchedAt": "2026-12-23T23:59:05+00:00",
  "itemCount": 234,
  "location": "quincy",
  "locationId": 8,
@@ -113,17 +113,17 @@
       },
       {
        "allergens": [],
-       "calories": 91,
+       "calories": 122,
        "name": "Roasted Low-Sodium Turkey",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 113520,
        "tags": []
       },
       {
        "allergens": [],
-       "calories": 93,
+       "calories": 125,
        "name": "Sliced Ham",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 319044,
        "tags": []
       },
@@ -743,17 +743,17 @@
       },
       {
        "allergens": [],
-       "calories": 91,
+       "calories": 122,
        "name": "Roasted Low-Sodium Turkey",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 113520,
        "tags": []
       },
       {
        "allergens": [],
-       "calories": 93,
+       "calories": 125,
        "name": "Sliced Ham",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 319044,
        "tags": []
       }
@@ -2455,17 +2455,17 @@
       },
       {
        "allergens": [],
-       "calories": 91,
+       "calories": 122,
        "name": "Roasted Low-Sodium Turkey",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 113520,
        "tags": []
       },
       {
        "allergens": [],
-       "calories": 93,
+       "calories": 125,
        "name": "Sliced Ham",
-       "portion": "3 oz",
+       "portion": "4 oz",
        "recipeId": 319044,
        "tags": []
       }

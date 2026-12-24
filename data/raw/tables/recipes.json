@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T20:23:15+00:00",
+ "fetchedAt": "2026-12-23T23:59:05+00:00",
  "rows": [
   {
    "allergens": [
@@ -26503,11 +26503,11 @@
   },
   {
    "allergens": [],
-   "calories": 91,
-   "calories_from_fat": 21,
+   "calories": 122,
+   "calories_from_fat": 27,
    "cholesterol": {
-    "amount": "38mg",
-    "percent": 13.0
+    "amount": "50.6mg",
+    "percent": 17.0
    },
    "dietary_fiber": null,
    "id": 113520,
@@ -26515,28 +26515,28 @@
    "ingredients": "Turkey Breast (Turkey Breast Meat, Water, Salt, Turbinado Sugar, Carrageenan (From Seaweed), Baking Soda.)",
    "name": "Roasted Low-Sodium Turkey",
    "protein": {
-    "amount": "15.2g",
-    "percent": 30.0
+    "amount": "20.3g",
+    "percent": 40.0
    },
    "sat_fat": {
-    "amount": "0.8g",
-    "percent": 3.0
+    "amount": "1g",
+    "percent": 5.0
    },
-   "serving_size": "3 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "546.8mg",
-    "percent": 24.0
+    "amount": "729mg",
+    "percent": 32.0
    },
    "sugars": {
-    "amount": "1.5g"
+    "amount": "2g"
    },
    "total_carb": {
-    "amount": "1.5g",
+    "amount": "2g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "2.3g",
-    "percent": 3.0
+    "amount": "3g",
+    "percent": 4.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -39856,7 +39856,7 @@
    },
    "id": 144042,
    "information": null,
-   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Water, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
    "name": "White Beans with Broccoli Rabe and Lemon",
    "protein": {
     "amount": "4.9g",
@@ -132915,7 +132915,7 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 524,
+   "calories": 525,
    "calories_from_fat": 212,
    "cholesterol": {
     "amount": "59.5mg",
@@ -132927,14 +132927,14 @@
    },
    "id": 301008,
    "information": null,
-   "ingredients": "Chipotle Braised Pinto Beans (Pinto Beans in Brine (Prepared Pinto Beans, Water, Salt, Calcium Chloride (Firming Agent), and Calcium Disodium, EDTA (promotes color retention).), Diced Tomatoes (Fresh Vine-Ripened California Tomatoes, Tomato Juice, Sea Salt, Calcium Chloride, Naturally Derived Citric Acid.), Onions (Onions), Chipotle Peppers (Chipotle Peppers, Water, Tomato Paste, Onion, Sugar, May Contain 2% or less of Salt, Vinegar, Sunflower Seed Oil, Paprika, Garlic, Corn Starch, Spices.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Hot Smoked Paprika (Paprika And Silicon Dioxide), Garlic (Garlic), Oregano (Oregano), Ground Cumin (Ground Cumin)), Yellow Rice (White Rice, Vegetable Stock (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Onions (Onions), Tomato Paste (Tomato Paste, Less Than 2% of\" Salt, Citric Acid*. *Naturally Derived.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Garlic (Garlic), Kosher Salt, Ground Black Pepper, Ground Turmeric (Turmeric), Parsley (Parsley), Ground Cumin (Ground Cumin)), Cheddar/Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme). Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme, Annatto Color), Potato Starch, Corn Starch, Dextrose, Calcium Sulfate, Enzyme.), Flour Pressed 8\" Tortilla (Bleached Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Blend Of Vegetable Oils (Soybean Oil, Hydrogenated Cottonseed Oil), Contains 2% Or Less Of The Following: Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate), Salt, Tortilla Premix [Mono-and Diglycerides, Guar Gum, Dextrose, Cellulose Gum, Enzyme Blend (Salt, Wheat Starch, Enzyme (s))], Sugar, Calcium Propionate (Preservative), Vital Wheat Gluten, Fumaric Acid, Potassium Sorbate (Preservative), Sodium Metabisulfite.)",
+   "ingredients": "Chipotle Braised Pinto Beans (Pinto Beans in Brine (Prepared Pinto Beans, Water, Salt, Calcium Chloride (Firming Agent), and Calcium Disodium, EDTA (promotes color retention).), Diced Tomatoes (Fresh Vine-Ripened California Tomatoes, Tomato Juice, Sea Salt, Calcium Chloride, Naturally Derived Citric Acid.), Onions (Onions), Chipotle Peppers (Chipotle Peppers, Water, Tomato Paste, Onion, Sugar, May Contain 2% or less of Salt, Vinegar, Sunflower Seed Oil, Paprika, Garlic, Corn Starch, Spices.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Hot Smoked Paprika (Paprika And Silicon Dioxide), Garlic (Garlic), Oregano (Oregano), Ground Cumin (Ground Cumin)), Yellow Rice (White Rice, Vegetable Stock (Water, Vegetable Soup Base (Sauteed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Tomato Paste (Tomato Paste, Less Than 2% of\" Salt, Citric Acid*. *Naturally Derived.), Garlic (Garlic), Kosher Salt, Ground Black Pepper, Ground Turmeric (Turmeric), Parsley (Parsley), Ground Cumin (Ground Cumin)), Cheddar/Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme). Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme, Annatto Color), Potato Starch, Corn Starch, Dextrose, Calcium Sulfate, Enzyme.), Flour Pressed 8\" Tortilla (Bleached Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Blend Of Vegetable Oils (Soybean Oil, Hydrogenated Cottonseed Oil), Contains 2% Or Less Of The Following: Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate), Salt, Tortilla Premix [Mono-and Diglycerides, Guar Gum, Dextrose, Cellulose Gum, Enzyme Blend (Salt, Wheat Starch, Enzyme (s))], Sugar, Calcium Propionate (Preservative), Vital Wheat Gluten, Fumaric Acid, Potassium Sorbate (Preservative), Sodium Metabisulfite.)",
    "name": "Chicken Tinga Burrito",
    "protein": {
     "amount": "21.6g",
     "percent": 42.0
    },
    "sat_fat": {
-    "amount": "13.1g",
+    "amount": "13.2g",
     "percent": 60.0
    },
    "serving_size": "1 each",
@@ -136234,11 +136234,11 @@
   },
   {
    "allergens": [],
-   "calories": 93,
-   "calories_from_fat": 28,
+   "calories": 125,
+   "calories_from_fat": 37,
    "cholesterol": {
-    "amount": "46.7mg",
-    "percent": 16.0
+    "amount": "62.3mg",
+    "percent": 21.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -136248,28 +136248,28 @@
    "ingredients": "Ham (After cooking, Pork Leg (FreshHam) and Ground Pork (not more than 30% fat). Contains up to 11% of a solution. Solution ingredients: Water, Natural Salt Blend (Potassium Chloride, Sea Salt). Turbinado Sugar, Salt, Cultured Celery Powder, Cherry Powder, Sea Salt.)",
    "name": "Sliced Ham",
    "protein": {
-    "amount": "15.6g",
-    "percent": 31.0
+    "amount": "20.8g",
+    "percent": 41.0
    },
    "sat_fat": {
-    "amount": "1.6g",
-    "percent": 7.0
+    "amount": "2.1g",
+    "percent": 9.0
    },
-   "serving_size": "3 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "529.6mg",
-    "percent": 23.0
+    "amount": "706.2mg",
+    "percent": 31.0
    },
    "sugars": {
-    "amount": "1.6g"
+    "amount": "2.1g"
    },
    "total_carb": {
-    "amount": "1.6g",
+    "amount": "2.1g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "3.1g",
-    "percent": 4.0
+    "amount": "4.2g",
+    "percent": 5.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -186276,41 +186276,40 @@
   },
   {
    "allergens": [],
-   "calories": 96,
-   "calories_from_fat": 4,
+   "calories": 24,
+   "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "4.4g",
-    "percent": 16.0
+    "amount": "1.1g",
+    "percent": 4.0
    },
    "id": 791557,
    "information": null,
    "ingredients": "Black Beans (Prepared Black Beans, Water, Salt, Calcium Chloride, (Firming Agent))",
    "name": "Black Beans",
    "protein": {
-    "amount": "5.2g",
-    "percent": 10.0
+    "amount": "1.3g",
+    "percent": 3.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "305.3mg",
-    "percent": 13.0
+    "amount": "76.3mg",
+    "percent": 3.0
    },
    "sugars": {
-    "amount": "1.7g"
+    "amount": "0.4g"
    },
    "total_carb": {
-    "amount": "17.4g",
-    "percent": 6.0
+    "amount": "4.4g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.4g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -190801,6 +190800,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "073eb415fed0bcf390732ba1dd7e3e7b1d3a93aec4cedf8a1df7349980e1cd67",
+ "sha256": "5ee8bac178e77ff00c4186b685b9d7e70079841091b98f6d1c18745e1b70b278",
  "table": "recipes"
 }

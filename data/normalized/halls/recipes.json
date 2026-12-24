@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:24:29+00:00",
+ "generatedAt": "2026-12-24T00:00:09+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -2805,7 +2805,7 @@
   },
   "144042": {
    "allergens": [],
-   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Water, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
    "name": "White Beans with Broccoli Rabe and Lemon",
    "note": null,
    "nutrition": {
@@ -14431,18 +14431,18 @@
    "name": "Sliced Ham",
    "note": "Based in Lynn, MA, Thin n' Trim makes low fat, low sodium deli meats.",
    "nutrition": {
-    "calories": 93,
-    "cholesterol_mg": 46.7,
+    "calories": 125,
+    "cholesterol_mg": 62.3,
     "dietary_fiber_g": 0.0,
-    "protein_g": 15.6,
-    "sat_fat_g": 1.6,
-    "sodium_mg": 529.6,
-    "sugars_g": 1.6,
-    "total_carb_g": 1.6,
-    "total_fat_g": 3.1,
+    "protein_g": 20.8,
+    "sat_fat_g": 2.1,
+    "sodium_mg": 706.2,
+    "sugars_g": 2.1,
+    "total_carb_g": 2.1,
+    "total_fat_g": 4.2,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
   },
