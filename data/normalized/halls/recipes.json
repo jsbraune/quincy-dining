@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:00:09+00:00",
+ "generatedAt": "2026-12-24T16:08:28+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -2805,7 +2805,7 @@
   },
   "144042": {
    "allergens": [],
-   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Broccoli Rabe, Water, Lemons (LEMONS), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Parsley (Parsley), Kosher Salt, Crushed Red Pepper (Red chile peppers)",
    "name": "White Beans with Broccoli Rabe and Lemon",
    "note": null,
    "nutrition": {
@@ -4881,6 +4881,27 @@
     "sugars_g": 5.4,
     "total_carb_g": 11.6,
     "total_fat_g": 3.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "175008": {
+   "allergens": [],
+   "ingredients": "Yellow Summer Squash (Summer Squash), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper, Parsley (Parsley)",
+   "name": "Roasted Summer Squash",
+   "note": "From Pioneer Valley Growers",
+   "nutrition": {
+    "calories": 25,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.4,
+    "protein_g": 0.9,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 35.8,
+    "sugars_g": 2.5,
+    "total_carb_g": 4.2,
+    "total_fat_g": 0.9,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -9616,6 +9637,48 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300350": {
+   "allergens": [],
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, Calcium Chloride, (Firming Agent) Disodium EDTA (Preservative.)), Tomato Puree (Tomatoes), Water, Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Sage (Sage), Sage (Sage), Kosher Salt, Ground Black Pepper",
+   "name": "Cannellini Beans with Sage & Tomato Passata",
+   "note": null,
+   "nutrition": {
+    "calories": 132,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 7.4,
+    "protein_g": 6.6,
+    "sat_fat_g": 0.6,
+    "sodium_mg": 119.5,
+    "sugars_g": 2.3,
+    "total_carb_g": 19.1,
+    "total_fat_g": 3.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "300351": {
+   "allergens": [],
+   "ingredients": "Tuscan Kale, Sliced Cremini Mushroom , Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt (Salt), Ground Black Pepper ()",
+   "name": "Sauteed Tuscan Kale with Cremini Mushrooms",
+   "note": null,
+   "nutrition": {
+    "calories": 88,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.5,
+    "protein_g": 4.7,
+    "sat_fat_g": 0.6,
+    "sodium_mg": 107.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 11.5,
+    "total_fat_g": 4.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300354": {
    "allergens": [],
    "ingredients": "Beef Stir Fry Strips , Onions (Onions), Garlic (Garlic), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Lemons (LEMONS), Oregano (Oregano), Spanish Paprika (Paprika), Ground Coriander (Coriander), Ground Cumin (Ground Cumin), Ground Cloves (Cloves), Ground Cinnamon (Ground Cinnamon Bark), Ground Cardamom (Cardamom), Ground Cayenne Pepper (Dried Chilies), Ground Nutmeg (Nutmeg), Dark Chili Powder (Ground Chiles, Paprika, Salt, Spices, Garlic)",
@@ -11440,6 +11503,29 @@
     "trans_fat_g": 0.1
    },
    "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "300759": {
+   "allergens": [
+    "Fish"
+   ],
+   "ingredients": "Lemons (LEMONS), Parsley (Parsley), Garlic (Garlic), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Red's Best Catch Of The Day, Kosher Salt, Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Ground Black Pepper, Lemons (LEMONS)",
+   "name": "Locally Caught Fresh Fish with EVOO, Parsley and lemon",
+   "note": null,
+   "nutrition": {
+    "calories": 33,
+    "cholesterol_mg": 0.2,
+    "dietary_fiber_g": 0.5,
+    "protein_g": 0.6,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 150.0,
+    "sugars_g": 0.1,
+    "total_carb_g": 2.4,
+    "total_fat_g": 2.8,
+    "trans_fat_g": 0.0
+   },
+   "portion": "5 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -14771,6 +14857,30 @@
    },
    "portion": "1 each",
    "vegan": false,
+   "vegetarian": true
+  },
+  "444193": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Vegan Meatballs (Water, Textured Soy Protein Concentrate, Canola Oil, Vital Wheat Gluten, Soy Protein Isolate, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), 2% or less of: Methylcellulose, Salt, Barley Malt Extract, Onion Powder, Yeast Extract, Spices, Garlic Powder, Fennel, Natural Flavors, Cane Sugar, Crushed Red Pepper, Yeast.), Marinara Sauce (Chunky Marinara Sauce (Vine-ripened Fresh Tomatoes, Blend Of ExtraVirgin Olive Oil And Sunflower Oil, Salt, Onions, Black Pepper, Basil, Oregano, Parsley, And Naturally Derived Citric Acid.)), Protein Plus Spaghetti (Protein Plus Spaghetti (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)), Parsley (Parsley)",
+   "name": "Vegan Meatballs with Sauce",
+   "note": null,
+   "nutrition": {
+    "calories": 387,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 9.0,
+    "protein_g": 28.3,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 854.1,
+    "sugars_g": 1.2,
+    "total_carb_g": 41.5,
+    "total_fat_g": 11.0,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": true,
    "vegetarian": true
   },
   "444308": {
