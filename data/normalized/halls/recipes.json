@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:58:07+00:00",
+ "generatedAt": "2026-12-25T16:14:01+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -9943,6 +9943,29 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300417": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Collard Greens (Fresh Collard Greens), Onions (Onions), Local Backyard Beauty Tomatoes, Scallions (Fresh Scallions), Garlic (Garlic), Jalapeno Peppers, Vegetable broth (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
+   "name": "Chile Braised Collard Greens",
+   "note": null,
+   "nutrition": {
+    "calories": 46,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.4,
+    "protein_g": 2.7,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 129.4,
+    "sugars_g": 1.2,
+    "total_carb_g": 8.2,
+    "total_fat_g": 1.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300418": {
    "allergens": [
     "Milk",
@@ -9988,6 +10011,29 @@
    "portion": "3 oz",
    "vegan": true,
    "vegetarian": true
+  },
+  "300421": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken Breast (H) (Chicken Breast Boneless, Skinless.), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Serrano Chiles (Serrano Chili Peppers), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Scallions (Fresh Scallions), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Nutmeg (Nutmeg), Ground Thyme (Dried Thyme), Ground Allspice (Allspice), Whole Bay Leaves (Bay Leaves)",
+   "name": "Halal Jerk Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 623,
+    "cholesterol_mg": 65.8,
+    "dietary_fiber_g": 0.6,
+    "protein_g": 25.9,
+    "sat_fat_g": 9.4,
+    "sodium_mg": 95.0,
+    "sugars_g": 0.8,
+    "total_carb_g": 3.3,
+    "total_fat_g": 58.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
+   "vegetarian": false
   },
   "300428": {
    "allergens": [
@@ -11546,6 +11592,30 @@
     "sugars_g": 3.9,
     "total_carb_g": 59.1,
     "total_fat_g": 12.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "8 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "300770": {
+   "allergens": [
+    "Soybeans",
+    "Tree Nuts"
+   ],
+   "ingredients": "Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Green Beans (Green Beans), Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Light Brown Sugar (Brown Sugar), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Red Curry Paste (Chili Pepper, Garlic, Shallot, Salt, Lemongrass, Sugar, Kaffir Lime, Galangal, Spices (Coriander Seeds, Cumin, Cardamom).), Garlic (Garlic), Coconut (Coconut, Sugar, Water, Propylene Glycol (sustains freshness), Salt, Sodium Metabisulfite (preserves whiteness of coconut). Contains tree nuts, sulfites.), Scallions (Fresh Scallions), Lemongrass Frozen 50/14z/cs (frozen lemongrass), Basil (Fresh Basil.), Ground Turmeric (Turmeric), Kosher Salt, Ground Black Pepper",
+   "name": "Curried Tofu and Green Beans",
+   "note": null,
+   "nutrition": {
+    "calories": 407,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.4,
+    "protein_g": 8.5,
+    "sat_fat_g": 15.3,
+    "sodium_mg": 198.2,
+    "sugars_g": 7.6,
+    "total_carb_g": 19.3,
+    "total_fat_g": 32.9,
     "trans_fat_g": 0.0
    },
    "portion": "8 oz",
@@ -13311,6 +13381,30 @@
    "vegan": true,
    "vegetarian": true
   },
+  "301005": {
+   "allergens": [
+    "Soybeans",
+    "Tree Nuts"
+   ],
+   "ingredients": "White Rice, Water, Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Kidney Beans (Prepared Kidney Beans, Water, Sugar, Dextrose, Salt, Calcium Chloride (Firming Agent) , and Disodium EDTA (To Promote Color Retention).), Onions (Onions), Suntan Peppers (Bell Peppers), Garlic (Garlic), Scallions (Fresh Scallions), Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Kosher Salt, Ground Turmeric (Turmeric), Ground Thyme (Dried Thyme)",
+   "name": "Yellow Rice and Beans",
+   "note": null,
+   "nutrition": {
+    "calories": 714,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 5.3,
+    "protein_g": 15.0,
+    "sat_fat_g": 7.4,
+    "sodium_mg": 217.9,
+    "sugars_g": 1.7,
+    "total_carb_g": 139.7,
+    "total_fat_g": 9.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "301013": {
    "allergens": [
     "Milk",
@@ -13358,6 +13452,33 @@
     "trans_fat_g": 0.0
    },
    "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301020": {
+   "allergens": [
+    "Crustacean Shellfish",
+    "Milk",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Rasta Pasta Cream Sauce (Heavy Cream (Cream, Carrageenan, and Mono & Diglycerides.), Coconut Milk (Coconut Extract, Water, Guar Gum (Stabilizer), Sucrose Ester (Emulsifier), Sodium Carboxy Methyl Cellulose (Stabilizer), Xanthan Gum (Stabilizer).), Parmesan Cheese (Pasteurized Part Skim Cow\u2019s Milk, Cheese Cultures, Salt, and Enzymes.), Unsalted Butter (Cream (Milk), Natural Flavoring.), Garlic (Garlic)), Protein Plus Cavatappi (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.), Jerk Marinade (Scallions (Fresh Scallions), Onions (Onions), Garlic (Garlic), Lime Juice (Lime Juice), Cider Vinegar (Distilled Vinegar (Diluted with water to 5% acidity), Water, Natural Flavor, Caramel Coloring.), Habanero Pepper, Light Brown Sugar (Brown Sugar), Ginger (Fresh Ginger), Orange Juice (Water, Orange Juice Concentrate), Kosher Salt, Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Ground Allspice (Allspice), Ground Black Pepper, Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Fresh Thyme (Fresh Thyme), Ground Nutmeg (Nutmeg), Ground Cinnamon (Ground Cinnamon Bark)), Shrimp (Shrimp, Water, Salt), Onions (Onions), Suntan Peppers (Bell Peppers), Scallions (Fresh Scallions)",
+   "name": "Creamy Rasta Pasta with Shrimp",
+   "note": null,
+   "nutrition": {
+    "calories": 740,
+    "cholesterol_mg": 191.7,
+    "dietary_fiber_g": 11.1,
+    "protein_g": 34.3,
+    "sat_fat_g": 18.4,
+    "sodium_mg": 680.4,
+    "sugars_g": 6.8,
+    "total_carb_g": 87.1,
+    "total_fat_g": 31.5,
+    "trans_fat_g": 0.7
+   },
+   "portion": "8 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -14517,18 +14638,18 @@
    "name": "Sliced Ham",
    "note": "Based in Lynn, MA, Thin n' Trim makes low fat, low sodium deli meats.",
    "nutrition": {
-    "calories": 125,
-    "cholesterol_mg": 62.3,
+    "calories": 93,
+    "cholesterol_mg": 46.7,
     "dietary_fiber_g": 0.0,
-    "protein_g": 20.8,
-    "sat_fat_g": 2.1,
-    "sodium_mg": 706.2,
-    "sugars_g": 2.1,
-    "total_carb_g": 2.1,
-    "total_fat_g": 4.2,
+    "protein_g": 15.6,
+    "sat_fat_g": 1.6,
+    "sodium_mg": 529.6,
+    "sugars_g": 1.6,
+    "total_carb_g": 1.6,
+    "total_fat_g": 3.1,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": false
   },
@@ -15322,6 +15443,29 @@
    "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
+  },
+  "502025": {
+   "allergens": [
+    "Soybeans"
+   ],
+   "ingredients": "Chicken (Chicken 8 Piece Cut (Split Breasts With Ribs, Thighs, Drumsticks, Wings)), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Serrano Chiles (Serrano Chili Peppers), Scallions (Fresh Scallions), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Garlic (Garlic), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Ground Nutmeg (Nutmeg), Ground Allspice (Allspice), Ground Thyme (Dried Thyme), Whole Bay Leaves (Bay Leaves)",
+   "name": "Caribbean Jerk Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 283,
+    "cholesterol_mg": 64.8,
+    "dietary_fiber_g": 0.6,
+    "protein_g": 20.5,
+    "sat_fat_g": 3.7,
+    "sodium_mg": 80.3,
+    "sugars_g": 0.8,
+    "total_carb_g": 2.8,
+    "total_fat_g": 21.2,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
   },
   "502043": {
    "allergens": [],

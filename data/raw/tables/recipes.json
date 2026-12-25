@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T16:07:29+00:00",
+ "fetchedAt": "2026-12-25T16:13:05+00:00",
  "rows": [
   {
    "allergens": [
@@ -136234,11 +136234,11 @@
   },
   {
    "allergens": [],
-   "calories": 125,
-   "calories_from_fat": 37,
+   "calories": 93,
+   "calories_from_fat": 28,
    "cholesterol": {
-    "amount": "62.3mg",
-    "percent": 21.0
+    "amount": "46.7mg",
+    "percent": 16.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -136248,28 +136248,28 @@
    "ingredients": "Ham (After cooking, Pork Leg (FreshHam) and Ground Pork (not more than 30% fat). Contains up to 11% of a solution. Solution ingredients: Water, Natural Salt Blend (Potassium Chloride, Sea Salt). Turbinado Sugar, Salt, Cultured Celery Powder, Cherry Powder, Sea Salt.)",
    "name": "Sliced Ham",
    "protein": {
-    "amount": "20.8g",
-    "percent": 41.0
-   },
-   "sat_fat": {
-    "amount": "2.1g",
-    "percent": 9.0
-   },
-   "serving_size": "4 oz",
-   "sodium": {
-    "amount": "706.2mg",
+    "amount": "15.6g",
     "percent": 31.0
    },
+   "sat_fat": {
+    "amount": "1.6g",
+    "percent": 7.0
+   },
+   "serving_size": "3 oz",
+   "sodium": {
+    "amount": "529.6mg",
+    "percent": 23.0
+   },
    "sugars": {
-    "amount": "2.1g"
+    "amount": "1.6g"
    },
    "total_carb": {
-    "amount": "2.1g",
+    "amount": "1.6g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "4.2g",
-    "percent": 5.0
+    "amount": "3.1g",
+    "percent": 4.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190801,6 +190801,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "594042d9d6134f003fa6d6783f01c7ce4f98ca3080ef2a29386ebf1ba8818c3b",
+ "sha256": "722663e3a7e7cd8afec17ac7f7d054de4ebc70e3b4debabbda8bcdf0d33e3396",
  "table": "recipes"
 }
