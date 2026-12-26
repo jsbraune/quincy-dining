@@ -504,9 +504,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 55,
+       "calories": 110,
        "name": "Grilled Tofu",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 138020,
        "tags": [
         "vegan",
@@ -607,9 +607,9 @@
       },
       {
        "allergens": [],
-       "calories": 67,
+       "calories": 134,
        "name": "Roasted Beets",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 150171,
        "tags": [
         "vegan",
@@ -1088,9 +1088,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 55,
+       "calories": 110,
        "name": "Grilled Tofu",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 138020,
        "tags": [
         "vegan",
@@ -1191,9 +1191,9 @@
       },
       {
        "allergens": [],
-       "calories": 67,
+       "calories": 134,
        "name": "Roasted Beets",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 150171,
        "tags": [
         "vegan",

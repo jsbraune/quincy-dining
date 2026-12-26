@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T16:13:05+00:00",
+ "fetchedAt": "2026-12-26T15:30:16+00:00",
  "rows": [
   {
    "allergens": [
@@ -26503,11 +26503,11 @@
   },
   {
    "allergens": [],
-   "calories": 122,
-   "calories_from_fat": 27,
+   "calories": 91,
+   "calories_from_fat": 21,
    "cholesterol": {
-    "amount": "50.6mg",
-    "percent": 17.0
+    "amount": "38mg",
+    "percent": 13.0
    },
    "dietary_fiber": null,
    "id": 113520,
@@ -26515,28 +26515,28 @@
    "ingredients": "Turkey Breast (Turkey Breast Meat, Water, Salt, Turbinado Sugar, Carrageenan (From Seaweed), Baking Soda.)",
    "name": "Roasted Low-Sodium Turkey",
    "protein": {
-    "amount": "20.3g",
-    "percent": 40.0
+    "amount": "15.2g",
+    "percent": 30.0
    },
    "sat_fat": {
-    "amount": "1g",
-    "percent": 5.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "3 oz",
    "sodium": {
-    "amount": "729mg",
-    "percent": 32.0
+    "amount": "546.8mg",
+    "percent": 24.0
    },
    "sugars": {
-    "amount": "2g"
+    "amount": "1.5g"
    },
    "total_carb": {
-    "amount": "2g",
+    "amount": "1.5g",
     "percent": 1.0
    },
    "total_fat": {
-    "amount": "3g",
-    "percent": 4.0
+    "amount": "2.3g",
+    "percent": 3.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -32569,41 +32569,42 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 55,
-   "calories_from_fat": 30,
+   "calories": 110,
+   "calories_from_fat": 60,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.5g",
-    "percent": 2.0
+    "amount": "0.9g",
+    "percent": 3.0
    },
    "id": 138020,
    "information": null,
    "ingredients": "Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Rotisserie Spice (Salt, Onion, Spices, Paprika, Garlic, and Citric Acid)",
    "name": "Grilled Tofu",
    "protein": {
-    "amount": "5g",
-    "percent": 10.0
+    "amount": "10.1g",
+    "percent": 20.0
    },
    "sat_fat": {
-    "amount": "0.3g",
-    "percent": 2.0
-   },
-   "serving_size": "2 oz",
-   "sodium": {
-    "amount": "68.6mg",
+    "amount": "0.7g",
     "percent": 3.0
    },
+   "serving_size": "4 oz",
+   "sodium": {
+    "amount": "137.2mg",
+    "percent": 6.0
+   },
    "sugars": {
-    "amount": "0.2g"
+    "amount": "0.3g"
    },
    "total_carb": {
-    "amount": "1.3g"
+    "amount": "2.6g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "3.3g",
-    "percent": 4.0
+    "amount": "6.7g",
+    "percent": 9.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -45288,42 +45289,42 @@
   },
   {
    "allergens": [],
-   "calories": 67,
-   "calories_from_fat": 45,
+   "calories": 134,
+   "calories_from_fat": 90,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.2g",
-    "percent": 4.0
+    "amount": "2.3g",
+    "percent": 8.0
    },
    "id": 150171,
    "information": null,
    "ingredients": "Red Beet Wedge Rustic (Red Beets), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Ground Black Pepper, Kosher Salt",
    "name": "Roasted Beets",
    "protein": {
-    "amount": "0.9g",
-    "percent": 2.0
+    "amount": "1.9g",
+    "percent": 4.0
    },
    "sat_fat": {
-    "amount": "0.7g",
-    "percent": 3.0
+    "amount": "1.4g",
+    "percent": 7.0
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "180.4mg",
-    "percent": 8.0
+    "amount": "360.7mg",
+    "percent": 16.0
    },
    "sugars": {
-    "amount": "3.8g"
+    "amount": "7.7g"
    },
    "total_carb": {
-    "amount": "5.6g",
-    "percent": 2.0
+    "amount": "11.3g",
+    "percent": 4.0
    },
    "total_fat": {
-    "amount": "5g",
-    "percent": 6.0
+    "amount": "10g",
+    "percent": 13.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -131523,39 +131524,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 96,
-   "calories_from_fat": 5,
+   "calories": 192,
+   "calories_from_fat": 9,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.5g",
-    "percent": 9.0
+    "amount": "5.1g",
+    "percent": 18.0
    },
    "id": 300968,
    "information": null,
    "ingredients": "Protein Plus Penne (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Penne Pasta",
    "protein": {
-    "amount": "5.1g",
-    "percent": 10.0
+    "amount": "10.1g",
+    "percent": 20.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "1g"
+    "amount": "2g"
    },
    "total_carb": {
-    "amount": "19.2g",
-    "percent": 7.0
+    "amount": "38.5g",
+    "percent": 14.0
    },
    "total_fat": {
-    "amount": "0.5g",
+    "amount": "1g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -190801,6 +190802,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "722663e3a7e7cd8afec17ac7f7d054de4ebc70e3b4debabbda8bcdf0d33e3396",
+ "sha256": "e2e7c70550f51cbeb92a31c844d0cb2c409cd0c9607d550e76fbde3114d81e54",
  "table": "recipes"
 }

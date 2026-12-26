@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:45:25+00:00",
+ "generatedAt": "2026-12-26T15:31:08+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -1817,18 +1817,18 @@
    "name": "Grilled Tofu",
    "note": null,
    "nutrition": {
-    "calories": 55,
+    "calories": 110,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.5,
-    "protein_g": 5.0,
-    "sat_fat_g": 0.3,
-    "sodium_mg": 68.6,
-    "sugars_g": 0.2,
-    "total_carb_g": 1.3,
-    "total_fat_g": 3.3,
+    "dietary_fiber_g": 0.9,
+    "protein_g": 10.1,
+    "sat_fat_g": 0.7,
+    "sodium_mg": 137.2,
+    "sugars_g": 0.3,
+    "total_carb_g": 2.6,
+    "total_fat_g": 6.7,
     "trans_fat_g": 0.0
    },
-   "portion": "2 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -2533,6 +2533,30 @@
    "vegan": true,
    "vegetarian": true
   },
+  "142532": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Lo Mein Sauce (Water, Ketchup (Tomato Concentrate From Red Ripe Tomatoes, Distilled Vinegar, High Fructose Corn Syrup, Corn Syrup, Salt, Spice, Onion Powder, Natural Flavoring.), Cornstarch (Corn Starch), Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.), Light Brown Sugar (Brown Sugar), Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Garlic (Garlic), Pure Toasted Sesame Oil (Sesame oil), Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder), Rice Vinegar (Water, Rice, Sugarcane, Corn Syrup, Salt), Scallions (Scallions), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)), Baked Tofu (Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Kosher Salt, Ground Black Pepper, Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)), Lo Mein Noodles (Enriched Wheat Flour [Flour, Niacin, Reduced Iron, Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid], Water, Wheat Gluten, Salt, Potassium Carbonate, Soybean Oil.), Scallions (Fresh Scallions), Mushrooms (Mushrooms), Sliced Water Chestnuts (Water Chestnuts, Water, Citric Acid.), Bamboo Shoots (Bamboo Shoots, Water, Citric Acid.), Green Beans (Green Beans), Red Peppers, Minced Ginger (Ginger, Water, Sugar, Salt, Citric Acid.)",
+   "name": "Tofu and Vegetable Lo Mein",
+   "note": null,
+   "nutrition": {
+    "calories": 231,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.2,
+    "protein_g": 8.0,
+    "sat_fat_g": 0.5,
+    "sodium_mg": 573.2,
+    "sugars_g": 3.6,
+    "total_carb_g": 40.6,
+    "total_fat_g": 3.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "143004": {
    "allergens": [
     "Peanuts"
@@ -3128,18 +3152,18 @@
    "name": "Roasted Beets",
    "note": null,
    "nutrition": {
-    "calories": 67,
+    "calories": 134,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.2,
-    "protein_g": 0.9,
-    "sat_fat_g": 0.7,
-    "sodium_mg": 180.4,
-    "sugars_g": 3.8,
-    "total_carb_g": 5.6,
-    "total_fat_g": 5.0,
+    "dietary_fiber_g": 2.3,
+    "protein_g": 1.9,
+    "sat_fat_g": 1.4,
+    "sodium_mg": 360.7,
+    "sugars_g": 7.7,
+    "total_carb_g": 11.3,
+    "total_fat_g": 10.0,
     "trans_fat_g": 0.0
    },
-   "portion": "2 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -4606,6 +4630,27 @@
     "sugars_g": 2.5,
     "total_carb_g": 7.1,
     "total_fat_g": 0.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "171055": {
+   "allergens": [],
+   "ingredients": "Chinese Pea Pods",
+   "name": "Steamed Snowpeas",
+   "note": null,
+   "nutrition": {
+    "calories": 45,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.8,
+    "protein_g": 3.0,
+    "sat_fat_g": 0.0,
+    "sodium_mg": 4.3,
+    "sugars_g": 4.3,
+    "total_carb_g": 8.0,
+    "total_fat_g": 0.2,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -12934,18 +12979,18 @@
    "name": "Protein Plus Penne Pasta",
    "note": null,
    "nutrition": {
-    "calories": 96,
+    "calories": 192,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 2.5,
-    "protein_g": 5.1,
+    "dietary_fiber_g": 5.1,
+    "protein_g": 10.1,
     "sat_fat_g": 0.0,
     "sodium_mg": 0.0,
-    "sugars_g": 1.0,
-    "total_carb_g": 19.2,
-    "total_fat_g": 0.5,
+    "sugars_g": 2.0,
+    "total_carb_g": 38.5,
+    "total_fat_g": 1.0,
     "trans_fat_g": 0.0
    },
-   "portion": "2 oz",
+   "portion": "4 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -16582,6 +16627,34 @@
     "sugars_g": 28.5,
     "total_carb_g": 36.8,
     "total_fat_g": 16.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 piece",
+   "vegan": false,
+   "vegetarian": true
+  },
+  "599087": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Peanuts",
+    "Soybeans",
+    "Tree Nuts",
+    "Wheat"
+   ],
+   "ingredients": "Mississippi Mud Square (Sugar, Soybean Oil, Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Eggs, High Fat Cocoa Processed with Alkali, Corn Syrup, Fudge Base (Cocoa Processed with Alkali, Soybean Oil, Corn Syrup Solids, Palm Oil, Mono- and Diglycerides, CONTAINS 2% OR LESS OF Soy Lecithin, Salt, Chocolate Liquor, TBHQ [antioxidant], Artificial Flavor), Semi Sweet Chocolate (Sugar, Chocolate, Cocoa Butter, Soy Lecithin [Emulsifier], Natural Vanilla Extract), Fondant (Sugar, Corn Syrup, Water), Palm Oil, Margarine (Soybean Oil, Palm Oil, Water, Salt, Mono and Diglycerides, Soy Lecithin, Sodium Benzoate [Preservative], Natural Butter Flavor, Colored With Annatto, Vitamin A Palmitate Added), CONTAINS 2% OR LESS OF THE FOLLOWING: Milk, Dipotassium Phosphate, Carrageenan, Vitamin D3, Modified Tapioca Starch, Calcium Carbonate, Corn Starch, Whey Powder, Skim Milk, Glucono Delta Lactone, Xanthan Gum, Potassium Sorbate, Yellow 5, Yellow 6, Palm Kernel Oil, Cream, Natural Flavoring, Invert Sugar, Artificial Color, Baking Soda. MANUFACTURED ON EQUIPMENT THAT ALSO PROCESSES PEANUTS AND TREE NUTS.)",
+   "name": "Mississippi Mud Squares",
+   "note": "Baked at the family-owned Hoff's Bakery, just 3.5 miles away in Medford, MA.",
+   "nutrition": {
+    "calories": 390,
+    "cholesterol_mg": 48.8,
+    "dietary_fiber_g": 2.3,
+    "protein_g": 4.5,
+    "sat_fat_g": 6.8,
+    "sodium_mg": 165.0,
+    "sugars_g": 32.3,
+    "total_carb_g": 47.3,
+    "total_fat_g": 21.8,
     "trans_fat_g": 0.0
    },
    "portion": "1 piece",
