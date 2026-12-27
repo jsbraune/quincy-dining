@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:25:53+00:00",
+ "generatedAt": "2026-12-27T15:50:47+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -12443,18 +12443,18 @@
    "name": "Protein Plus Penne Pasta",
    "note": null,
    "nutrition": {
-    "calories": 192,
+    "calories": 96,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 5.1,
-    "protein_g": 10.1,
+    "dietary_fiber_g": 2.5,
+    "protein_g": 5.1,
     "sat_fat_g": 0.0,
     "sodium_mg": 0.0,
-    "sugars_g": 2.0,
-    "total_carb_g": 38.5,
-    "total_fat_g": 1.0,
+    "sugars_g": 1.0,
+    "total_carb_g": 19.2,
+    "total_fat_g": 0.5,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },

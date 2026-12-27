@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "fetchedAt": "2026-12-21T18:36:03+00:00",
- "itemCount": 124,
+ "fetchedAt": "2026-12-27T15:50:47+00:00",
+ "itemCount": 85,
  "locationNum": "09",
  "meals": [
   {
@@ -320,137 +320,10 @@
     {
      "items": [
       {
-       "name": "Butterscotch Topping"
-      },
-      {
-       "name": "Caramel Dessert Sauce"
-      },
-      {
-       "name": "Chocolate Ice Cream"
-      },
-      {
-       "name": "Hood Vanilla Ice Cream"
-      },
-      {
-       "name": "Hot Fudge"
-      },
-      {
-       "name": "Lactaid Ice Cream"
-      },
-      {
-       "name": "Lime Soft Serve"
-      },
-      {
-       "name": "Mango Soft serve"
-      },
-      {
-       "name": "Maraschino Cherry Halves"
-      },
-      {
-       "name": "Plain M&M Topping"
-      },
-      {
-       "name": "Whipped Topping"
-      }
-     ],
-     "name": "Desserts"
-    },
-    {
-     "items": [
-      {
        "name": "Brown Rice"
       }
      ],
      "name": "Brown Rice station"
-    },
-    {
-     "items": [
-      {
-       "name": "1% Milk 8z"
-      },
-      {
-       "name": "Assorted Bagels"
-      },
-      {
-       "name": "Blueberry Yogurt"
-      },
-      {
-       "name": "Butter"
-      },
-      {
-       "name": "CEREAL GM ASSORTED"
-      },
-      {
-       "name": "Can of Coke"
-      },
-      {
-       "name": "Can of Diet Coke"
-      },
-      {
-       "name": "Cheerios (Gluten Free)"
-      },
-      {
-       "name": "Cranberry Lime Seltzer"
-      },
-      {
-       "name": "Cream Cheese Packets Asst."
-      },
-      {
-       "name": "Dairy Free Vanilla Yogurt"
-      },
-      {
-       "name": "Fruit, Bananas"
-      },
-      {
-       "name": "Fruit, Local Apples"
-      },
-      {
-       "name": "Fruit, Oranges"
-      },
-      {
-       "name": "Granola"
-      },
-      {
-       "name": "Grape Preserves"
-      },
-      {
-       "name": "Hard Boiled Eggs"
-      },
-      {
-       "name": "Nature Valley Bar"
-      },
-      {
-       "name": "Pastry  Of The DAY"
-      },
-      {
-       "name": "Peach Yogurt"
-      },
-      {
-       "name": "Peanut Butter Spread"
-      },
-      {
-       "name": "Plain Soy Milk"
-      },
-      {
-       "name": "Pomegranate  Seltzer Water"
-      },
-      {
-       "name": "Quaker Instant Oatmeal Cups"
-      },
-      {
-       "name": "Raspberry Yogurt"
-      },
-      {
-       "name": "Tropicana Orange Juice"
-      },
-      {
-       "name": "Water Alum  Can 12oz"
-      },
-      {
-       "name": "Yogurt, Greek Plain"
-      }
-     ],
-     "name": "FLY BY BREAKFAST"
     },
     {
      "items": [
@@ -469,6 +342,6 @@
    ]
   }
  ],
- "mealsSha256": "e957ec83fae397fae190af0e065049b95df777a72f91d1a2d96ba4c3138b0b09",
+ "mealsSha256": "04a4014c933f73be12bbdfd5f2207a552b6e49031159216888f5ad579a2d4820",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }

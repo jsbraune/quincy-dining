@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:26:57+00:00",
+ "generatedAt": "2026-12-27T15:51:56+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3675,6 +3675,30 @@
    },
    "portion": "4 oz",
    "vegan": true,
+   "vegetarian": true
+  },
+  "161005": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Country Style French Fry Wedge (Potatoes, Vegetable Oil (soybean, Canola, And/or Cottonseed Oils), Enriched Flour (bleached Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Contains Less Than 2% Of Cellulose Gum, Color (paprika Oleoresin, Turmeric Oleoresin), Degermed Yellow Corn Meal, Dextrose, Food Starch-modified, Garlic Powder, Onion Powder, Rice Flour, Salt, Spices, Disodium Dihydrogen Pyrophosphate (to Maintain Natural Color).), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Potato Wedges w/Skin Country Style",
+   "note": null,
+   "nutrition": {
+    "calories": 231,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 1.0,
+    "protein_g": 2.1,
+    "sat_fat_g": 1.8,
+    "sodium_mg": 400.1,
+    "sugars_g": 0.0,
+    "total_carb_g": 18.5,
+    "total_fat_g": 17.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": false,
    "vegetarian": true
   },
   "161006": {
@@ -9789,6 +9813,27 @@
    "vegan": false,
    "vegetarian": false
   },
+  "300377": {
+   "allergens": [],
+   "ingredients": "Butter Beans (Cooked Dry Lima Beans, Water, Sugar, Salt, Calcium Disodium EDTA (To Preserve Color), Calcium Chloride, Turmeric, And Natural Flavorings), Lima Beans (Lima Beans, Salt.), Water, Lemons (LEMONS), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Granulated Garlic (Garlic), Granulated Onion, Whole Celery Seed (Dried Celery Seeds), Spanish Paprika (Paprika), Kosher Salt, Fine Granulated Sugar (Sugar), Ground Black Pepper, Crushed Red Pepper (Red chile peppers)",
+   "name": "Peppered Lima & Butter Beans",
+   "note": null,
+   "nutrition": {
+    "calories": 157,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 6.6,
+    "protein_g": 7.8,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 515.4,
+    "sugars_g": 2.4,
+    "total_carb_g": 26.3,
+    "total_fat_g": 1.7,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300378": {
    "allergens": [],
    "ingredients": "Green Beans (Green Beans), Grape Tomato, Red Onions, Balsamic Vinegar (Balsamic Vinegar of Moderna. Contains Sulfites.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Old Bay Seasoning (Celery Salt (salt, celery Seed), Spices (including Red Pepper And Black Pepper) & Paprika.), Ground Cayenne Pepper (Dried Chilies), Spanish Paprika (Paprika), Kosher Salt, Ground Black Pepper",
@@ -12979,18 +13024,18 @@
    "name": "Protein Plus Penne Pasta",
    "note": null,
    "nutrition": {
-    "calories": 192,
+    "calories": 96,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 5.1,
-    "protein_g": 10.1,
+    "dietary_fiber_g": 2.5,
+    "protein_g": 5.1,
     "sat_fat_g": 0.0,
     "sodium_mg": 0.0,
-    "sugars_g": 2.0,
-    "total_carb_g": 38.5,
-    "total_fat_g": 1.0,
+    "sugars_g": 1.0,
+    "total_carb_g": 19.2,
+    "total_fat_g": 0.5,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "2 oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -13497,6 +13542,30 @@
     "trans_fat_g": 0.0
    },
    "portion": "5 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "301016": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Flatbread Pizza Crust (Soft Wheat Flour, Water, Extra Virgin Olive Oil, Sunflower Oil, Salt and Yeast, MAY CONTAIN TRACES OF SOY), Grape Tomato, Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Red Onions, Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Rosemary (Rosemary), Lemon Juice, Parsley (Parsley), Kosher Salt, Ground White Pepper (White Peppercorns), Vegetable Pan Coating Spray (Canola Oil, Canola Lecithin, Mono and Diglycerides, Natural Flavor and Propellant)",
+   "name": "Vegan White Bean & Tomato Flatbread Pizza",
+   "note": null,
+   "nutrition": {
+    "calories": 123,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.7,
+    "protein_g": 2.7,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 172.4,
+    "sugars_g": 0.6,
+    "total_carb_g": 18.9,
+    "total_fat_g": 5.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 piece",
    "vegan": false,
    "vegetarian": false
   },

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T15:30:16+00:00",
+ "fetchedAt": "2026-12-27T15:50:41+00:00",
  "rows": [
   {
    "allergens": [
@@ -131524,39 +131524,39 @@
    "allergens": [
     "Wheat"
    ],
-   "calories": 192,
-   "calories_from_fat": 9,
+   "calories": 96,
+   "calories_from_fat": 5,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "5.1g",
-    "percent": 18.0
+    "amount": "2.5g",
+    "percent": 9.0
    },
    "id": 300968,
    "information": null,
    "ingredients": "Protein Plus Penne (Semolina (Wheat), Durum Wheat Flour, Lentil Flour, Pea Protein, Chickpea Flour, Barley Flour, Spelt Flour, Niacin (Vitamin B3), Ferrous Sulfate (Iron), Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Folic Acid.)",
    "name": "Protein Plus Penne Pasta",
    "protein": {
-    "amount": "10.1g",
-    "percent": 20.0
+    "amount": "5.1g",
+    "percent": 10.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
     "amount": "0mg"
    },
    "sugars": {
-    "amount": "2g"
+    "amount": "1g"
    },
    "total_carb": {
-    "amount": "38.5g",
-    "percent": 14.0
+    "amount": "19.2g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "1g",
+    "amount": "0.5g",
     "percent": 1.0
    },
    "trans_fat": {
@@ -190802,6 +190802,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "e2e7c70550f51cbeb92a31c844d0cb2c409cd0c9607d550e76fbde3114d81e54",
+ "sha256": "88831dc3e9811a6d8dddc64fde03ff0ba3e82a318b42bc60b840f92bc4ce38a6",
  "table": "recipes"
 }

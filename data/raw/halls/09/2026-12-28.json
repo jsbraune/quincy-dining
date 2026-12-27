@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "fetchedAt": "2026-12-22T16:28:21+00:00",
- "itemCount": 120,
+ "fetchedAt": "2026-12-27T15:50:47+00:00",
+ "itemCount": 89,
  "locationNum": "09",
  "meals": [
   {
@@ -332,113 +332,10 @@
     {
      "items": [
       {
-       "name": "Pineapple Soft serve"
-      },
-      {
-       "name": "Strawberry Soft serve"
-      },
-      {
-       "name": "Tres Leche Cake"
-      }
-     ],
-     "name": "Desserts"
-    },
-    {
-     "items": [
-      {
        "name": "Brown Rice"
       }
      ],
      "name": "Brown Rice station"
-    },
-    {
-     "items": [
-      {
-       "name": "1% Milk 8z"
-      },
-      {
-       "name": "Assorted Bagels"
-      },
-      {
-       "name": "Blueberry Yogurt"
-      },
-      {
-       "name": "Butter"
-      },
-      {
-       "name": "CEREAL GM ASSORTED"
-      },
-      {
-       "name": "Can of Coke"
-      },
-      {
-       "name": "Can of Diet Coke"
-      },
-      {
-       "name": "Cheerios (Gluten Free)"
-      },
-      {
-       "name": "Cranberry Lime Seltzer"
-      },
-      {
-       "name": "Cream Cheese Packets Asst."
-      },
-      {
-       "name": "Dairy Free Vanilla Yogurt"
-      },
-      {
-       "name": "Fruit, Bananas"
-      },
-      {
-       "name": "Fruit, Local Apples"
-      },
-      {
-       "name": "Fruit, Oranges"
-      },
-      {
-       "name": "Granola"
-      },
-      {
-       "name": "Grape Preserves"
-      },
-      {
-       "name": "Hard Boiled Eggs"
-      },
-      {
-       "name": "Nature Valley Bar"
-      },
-      {
-       "name": "Pastry  Of The DAY"
-      },
-      {
-       "name": "Peach Yogurt"
-      },
-      {
-       "name": "Peanut Butter Spread"
-      },
-      {
-       "name": "Plain Soy Milk"
-      },
-      {
-       "name": "Pomegranate  Seltzer Water"
-      },
-      {
-       "name": "Quaker Instant Oatmeal Cups"
-      },
-      {
-       "name": "Raspberry Yogurt"
-      },
-      {
-       "name": "Tropicana Orange Juice"
-      },
-      {
-       "name": "Water Alum  Can 12oz"
-      },
-      {
-       "name": "Yogurt, Greek Plain"
-      }
-     ],
-     "name": "FLY BY BREAKFAST"
     },
     {
      "items": [
@@ -457,6 +354,6 @@
    ]
   }
  ],
- "mealsSha256": "9b5743a57a4a308e92d42cf65391b9cd0bc42b9bf41549b32fb614cc35509f5f",
+ "mealsSha256": "a11a913fbce45710055b761c9b9f916a2ff720d9cc76b30118ecb6b9d745ec9f",
  "source": "foodpro.huds.harvard.edu/shtmenu.aspx"
 }
