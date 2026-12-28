@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T15:50:41+00:00",
+ "fetchedAt": "2026-12-28T19:44:00+00:00",
  "rows": [
   {
    "allergens": [
@@ -60835,41 +60835,40 @@
   },
   {
    "allergens": [],
-   "calories": 38,
-   "calories_from_fat": 4,
+   "calories": 19,
+   "calories_from_fat": 2,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "3.6g",
-    "percent": 13.0
+    "amount": "1.8g",
+    "percent": 6.0
    },
    "id": 175188,
    "information": "Broccoli is high in Vitamin C and also soluble fiber.",
    "ingredients": "Broccoli Florets (Broccoli)",
    "name": "Steamed Broccoli",
    "protein": {
-    "amount": "2.6g",
-    "percent": 5.0
-   },
-   "sat_fat": {
-    "amount": "0.1g"
-   },
-   "serving_size": "4 oz",
-   "sodium": {
-    "amount": "44.2mg",
-    "percent": 2.0
-   },
-   "sugars": {
-    "amount": "1.5g"
-   },
-   "total_carb": {
-    "amount": "7.7g",
+    "amount": "1.3g",
     "percent": 3.0
    },
-   "total_fat": {
-    "amount": "0.4g",
+   "sat_fat": {
+    "amount": "0g"
+   },
+   "serving_size": "2 oz",
+   "sodium": {
+    "amount": "22.1mg",
     "percent": 1.0
+   },
+   "sugars": {
+    "amount": "0.7g"
+   },
+   "total_carb": {
+    "amount": "3.9g",
+    "percent": 1.0
+   },
+   "total_fat": {
+    "amount": "0.2g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -62642,39 +62641,39 @@
   },
   {
    "allergens": [],
-   "calories": 18,
+   "calories": 9,
    "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.5g",
-    "percent": 6.0
+    "amount": "0.8g",
+    "percent": 3.0
    },
    "id": 176067,
    "information": null,
    "ingredients": "Suntan Peppers (Bell Peppers)",
    "name": "Suntan Pepper Strips",
    "protein": {
-    "amount": "0.8g",
-    "percent": 2.0
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "sat_fat": {
-    "amount": "0.1g"
+    "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "2.7mg"
+    "amount": "1.4mg"
    },
    "sugars": {
-    "amount": "2.2g"
+    "amount": "1.1g"
    },
    "total_carb": {
-    "amount": "4.2g",
-    "percent": 2.0
+    "amount": "2.1g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "0.2g"
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -190802,6 +190801,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "88831dc3e9811a6d8dddc64fde03ff0ba3e82a318b42bc60b840f92bc4ce38a6",
+ "sha256": "16bf8e1ae156aeab143a87aac2511a6546586108e0b8ea306aab6a075001d8f8",
  "table": "recipes"
 }
