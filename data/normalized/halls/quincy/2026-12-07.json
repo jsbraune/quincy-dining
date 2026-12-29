@@ -648,9 +648,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -718,9 +718,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
@@ -1414,9 +1414,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -1484,9 +1484,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },

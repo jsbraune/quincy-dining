@@ -247,9 +247,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -283,9 +283,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
@@ -1557,9 +1557,9 @@
       },
       {
        "allergens": [],
-       "calories": 88,
+       "calories": 44,
        "name": "Corn Niblets",
-       "portion": "4 oz",
+       "portion": "2 oz",
        "recipeId": 171060,
        "tags": [
         "vegan",
@@ -1593,9 +1593,9 @@
        "allergens": [
         "Fish"
        ],
-       "calories": 60,
+       "calories": 120,
        "name": "Flaked Tuna",
-       "portion": "2 oz",
+       "portion": "4 oz",
        "recipeId": 48006,
        "tags": []
       },
@@ -1941,9 +1941,9 @@
        "allergens": [
         "Soybeans"
        ],
-       "calories": 194,
+       "calories": 291,
        "name": "Halal Chicken Tenders",
-       "portion": "4 oz",
+       "portion": "6 oz",
        "recipeId": 300077,
        "tags": [
         "halal"

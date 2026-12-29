@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T19:44:00+00:00",
+ "fetchedAt": "2026-12-29T16:56:20+00:00",
  "rows": [
   {
    "allergens": [
@@ -13778,11 +13778,11 @@
    "allergens": [
     "Fish"
    ],
-   "calories": 60,
-   "calories_from_fat": 6,
+   "calories": 120,
+   "calories_from_fat": 12,
    "cholesterol": {
-    "amount": "20mg",
-    "percent": 7.0
+    "amount": "40mg",
+    "percent": 13.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -13792,16 +13792,16 @@
    "ingredients": "Tuna fish (White Tuna, Water, Vegetable Broth.Salt)",
    "name": "Flaked Tuna",
    "protein": {
-    "amount": "14g",
-    "percent": 27.0
+    "amount": "28g",
+    "percent": 55.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "2 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "140.1mg",
-    "percent": 6.0
+    "amount": "280.2mg",
+    "percent": 12.0
    },
    "sugars": {
     "amount": "0g"
@@ -13810,8 +13810,8 @@
     "amount": "0g"
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "1.3g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -55994,41 +55994,39 @@
   },
   {
    "allergens": [],
-   "calories": 88,
-   "calories_from_fat": 7,
+   "calories": 44,
+   "calories_from_fat": 3,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.6g",
-    "percent": 9.0
+    "amount": "1.3g",
+    "percent": 5.0
    },
    "id": 171060,
    "information": null,
    "ingredients": "Corn (Corn)",
    "name": "Corn Niblets",
    "protein": {
-    "amount": "2.8g",
-    "percent": 5.0
+    "amount": "1.4g",
+    "percent": 3.0
    },
    "sat_fat": {
-    "amount": "0.1g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "1.1mg"
+    "amount": "0.5mg"
    },
    "sugars": {
-    "amount": "3.3g"
+    "amount": "1.7g"
    },
    "total_carb": {
-    "amount": "21g",
-    "percent": 8.0
+    "amount": "10.5g",
+    "percent": 4.0
    },
    "total_fat": {
-    "amount": "0.7g",
-    "percent": 1.0
+    "amount": "0.4g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -98978,11 +98976,11 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 194,
-   "calories_from_fat": 48,
+   "calories": 291,
+   "calories_from_fat": 71,
    "cholesterol": {
-    "amount": "40.5mg",
-    "percent": 14.0
+    "amount": "60.8mg",
+    "percent": 20.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -98992,28 +98990,28 @@
    "ingredients": "Chicken Tenders Breaded (H) GF (Containing Up To 15% Solution Of Water, Corn Starch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered With: Water, Rice Flour, Corn Starch, Yellow Corn Flour, Dextrose, Salt, Leavening (cream Of Tartar, Baking Soda), Spice, Sunflower Oil, Guar Gum. Predusted With: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
    "name": "Halal Chicken Tenders",
    "protein": {
-    "amount": "17.2g",
-    "percent": 34.0
+    "amount": "25.8g",
+    "percent": 51.0
    },
    "sat_fat": {
-    "amount": "1g",
-    "percent": 5.0
+    "amount": "1.5g",
+    "percent": 7.0
    },
-   "serving_size": "4 oz",
+   "serving_size": "6 oz",
    "sodium": {
-    "amount": "293.6mg",
-    "percent": 13.0
+    "amount": "440.4mg",
+    "percent": 19.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "20.3g",
-    "percent": 7.0
+    "amount": "30.4g",
+    "percent": 11.0
    },
    "total_fat": {
-    "amount": "5.3g",
-    "percent": 7.0
+    "amount": "7.9g",
+    "percent": 10.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -127760,11 +127758,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 113,
-   "calories_from_fat": 54,
+   "calories": 28,
+   "calories_from_fat": 14,
    "cholesterol": {
-    "amount": "23.3mg",
-    "percent": 8.0
+    "amount": "5.8mg",
+    "percent": 2.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -127772,30 +127770,28 @@
    "id": 300851,
    "information": null,
    "ingredients": "Chobani Greek Plain Yogurt (Cultured Milk. Contains Live And Active Cultures: S. Thermophilus, L. Bulgaricus, L. Acidophilus, Bifidus, L. Casei, And L. Rhamnosus.)",
-   "name": "Cabot Plain Greek Yogurt",
+   "name": "Plain Greek Yogurt",
    "protein": {
-    "amount": "10g",
-    "percent": 20.0
+    "amount": "2.5g",
+    "percent": 5.0
    },
    "sat_fat": {
-    "amount": "3.3g",
-    "percent": 15.0
+    "amount": "0.8g",
+    "percent": 4.0
    },
-   "serving_size": "4 fl. oz",
+   "serving_size": "1 fl. oz",
    "sodium": {
-    "amount": "40mg",
-    "percent": 2.0
+    "amount": "10mg"
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "4.7g",
-    "percent": 2.0
+    "amount": "1.2g"
    },
    "total_fat": {
-    "amount": "6g",
-    "percent": 8.0
+    "amount": "1.5g",
+    "percent": 2.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -186276,41 +186272,40 @@
   },
   {
    "allergens": [],
-   "calories": 96,
-   "calories_from_fat": 4,
+   "calories": 24,
+   "calories_from_fat": 1,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "4.4g",
-    "percent": 16.0
+    "amount": "1.1g",
+    "percent": 4.0
    },
    "id": 791557,
    "information": null,
    "ingredients": "Black Beans (Prepared Black Beans, Water, Salt, Calcium Chloride, (Firming Agent))",
    "name": "Black Beans",
    "protein": {
-    "amount": "5.2g",
-    "percent": 10.0
+    "amount": "1.3g",
+    "percent": 3.0
    },
    "sat_fat": {
     "amount": "0g"
    },
-   "serving_size": "4 oz",
+   "serving_size": "1 oz",
    "sodium": {
-    "amount": "305.3mg",
-    "percent": 13.0
+    "amount": "76.3mg",
+    "percent": 3.0
    },
    "sugars": {
-    "amount": "1.7g"
+    "amount": "0.4g"
    },
    "total_carb": {
-    "amount": "17.4g",
-    "percent": 6.0
+    "amount": "4.4g",
+    "percent": 2.0
    },
    "total_fat": {
-    "amount": "0.4g",
-    "percent": 1.0
+    "amount": "0.1g"
    },
    "trans_fat": {
     "amount": "0g"
@@ -190801,6 +190796,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "16bf8e1ae156aeab143a87aac2511a6546586108e0b8ea306aab6a075001d8f8",
+ "sha256": "c3cd470ea703f1c4f72ffdc0ef31b1352a6351898f97939ab5baef13f702b86f",
  "table": "recipes"
 }
