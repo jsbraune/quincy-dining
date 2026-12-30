@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:14:18+00:00",
+ "generatedAt": "2026-12-30T16:49:35+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -3788,6 +3788,30 @@
     "sugars_g": 0.0,
     "total_carb_g": 27.0,
     "total_fat_g": 30.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
+  "161017": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Waffle Potato Fry Skin On Mild (Potatoes, Vegetable Oil (contains one or more of the following oils: Canola, Soybean, Cottonseed, Sunflower, Corn), Bleached Enriched Wheat Flour (Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Contains 2% or less of Annatto (color), Autolyzed Yeast, Corn Starch-Modified, Dextrose, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Modified Cellulose, Salt, Sodium Acid Pyrophosphate added to maintain color, Yellow Corn Flour. Ingredients: Potatoes, Vegetable Oil (Contains One OrMore Of The Following Oils: Canola, Soybean, Cottonseed, Sunflower, Corn). Contains 2% or less ofDextrose, Sodium Acid Pyrophosphate Added To MaintainColor.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
+   "name": "Waffle Fries",
+   "note": "The name is not because the origin is French, but because the potatoes are \"frenched\" - cut into lengthwise strips.",
+   "nutrition": {
+    "calories": 397,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 4.0,
+    "protein_g": 2.7,
+    "sat_fat_g": 2.8,
+    "sodium_mg": 440.3,
+    "sugars_g": 0.0,
+    "total_carb_g": 30.7,
+    "total_fat_g": 29.2,
     "trans_fat_g": 0.0
    },
    "portion": "4 oz",
@@ -8612,15 +8636,15 @@
    "name": "Corn and Black Bean Quesadilla",
    "note": null,
    "nutrition": {
-    "calories": 509,
+    "calories": 495,
     "cholesterol_mg": 0.0,
     "dietary_fiber_g": 3.4,
     "protein_g": 5.3,
-    "sat_fat_g": 4.2,
-    "sodium_mg": 924.8,
+    "sat_fat_g": 4.0,
+    "sodium_mg": 906.3,
     "sugars_g": 1.6,
     "total_carb_g": 25.7,
-    "total_fat_g": 34.6,
+    "total_fat_g": 33.1,
     "trans_fat_g": 0.0
    },
    "portion": "1 quesadilla",
@@ -11163,6 +11187,27 @@
    "vegan": false,
    "vegetarian": false
   },
+  "300538": {
+   "allergens": [],
+   "ingredients": "Green Beans (Green Beans), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Garlic (Garlic), Kosher Salt, Ground Black Pepper",
+   "name": "Skillet Green Beans with Garlic",
+   "note": null,
+   "nutrition": {
+    "calories": 93,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 3.1,
+    "protein_g": 2.3,
+    "sat_fat_g": 0.9,
+    "sodium_mg": 182.1,
+    "sugars_g": 3.7,
+    "total_carb_g": 9.1,
+    "total_fat_g": 6.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300539": {
    "allergens": [],
    "ingredients": "Corn (Corn), Sliced Peaches (Peaches, Ascorbic Acid (To Promote Color Retention), Citric Acid, Malic Acid, and Natural Flavors.), Garlic (Garlic), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Jalapeno Peppers, Lemon Juice (Water, Lemon Juice Concentrate and Less Than 2% of: Lemon Oil, Sodium Benzoate and Sodium Metabisulfite (Preservatives). Contains Sulfites.), Scallions (Fresh Scallions), Light Brown Sugar (Brown Sugar), Kosher Salt",
@@ -13516,6 +13561,31 @@
    "vegan": true,
    "vegetarian": true
   },
+  "301008": {
+   "allergens": [
+    "Milk",
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Chipotle Braised Pinto Beans (Pinto Beans in Brine (Prepared Pinto Beans, Water, Salt, Calcium Chloride (Firming Agent), and Calcium Disodium, EDTA (promotes color retention).), Diced Tomatoes (Fresh Vine-Ripened California Tomatoes, Tomato Juice, Sea Salt, Calcium Chloride, Naturally Derived Citric Acid.), Onions (Onions), Chipotle Peppers (Chipotle Peppers, Water, Tomato Paste, Onion, Sugar, May Contain 2% or less of Salt, Vinegar, Sunflower Seed Oil, Paprika, Garlic, Corn Starch, Spices.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Hot Smoked Paprika (Paprika And Silicon Dioxide), Garlic (Garlic), Oregano (Oregano), Ground Cumin (Ground Cumin)), Yellow Rice (White Rice, Vegetable Stock (Water, Vegetable Soup Base (Saut\u00e9ed Vegetables (Celery, Carrots, Onions), Salt, Sugar, Soybean oil, Dehydrated Potatoes, Yeast Extract, Dehydrated Cabbage, Natural Flavoring, Beet Powder)), Onions (Onions), Tomato Paste (Tomato Paste, Less Than 2% of\" Salt, Citric Acid*. *Naturally Derived.), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Garlic (Garlic), Kosher Salt, Ground Black Pepper, Ground Turmeric (Turmeric), Parsley (Parsley), Ground Cumin (Ground Cumin)), Cheddar/Jack Cheese (Monterey Jack Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme). Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzyme, Annatto Color), Potato Starch, Corn Starch, Dextrose, Calcium Sulfate, Enzyme.), Flour Pressed 8\" Tortilla (Bleached Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Blend Of Vegetable Oils (Soybean Oil, Hydrogenated Cottonseed Oil), Contains 2% Or Less Of The Following: Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate), Salt, Tortilla Premix [Mono-and Diglycerides, Guar Gum, Dextrose, Cellulose Gum, Enzyme Blend (Salt, Wheat Starch, Enzyme (s))], Sugar, Calcium Propionate (Preservative), Vital Wheat Gluten, Fumaric Acid, Potassium Sorbate (Preservative), Sodium Metabisulfite.)",
+   "name": "Chicken Tinga Burrito",
+   "note": null,
+   "nutrition": {
+    "calories": 524,
+    "cholesterol_mg": 59.5,
+    "dietary_fiber_g": 3.8,
+    "protein_g": 21.6,
+    "sat_fat_g": 13.1,
+    "sodium_mg": 995.2,
+    "sugars_g": 2.5,
+    "total_carb_g": 55.0,
+    "total_fat_g": 23.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 each",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301013": {
    "allergens": [
     "Milk",
@@ -13526,15 +13596,15 @@
    "name": "Chipotle Beef & Cheese Enchiladas",
    "note": null,
    "nutrition": {
-    "calories": 574,
+    "calories": 581,
     "cholesterol_mg": 95.4,
     "dietary_fiber_g": 1.3,
     "protein_g": 29.7,
-    "sat_fat_g": 17.5,
+    "sat_fat_g": 17.6,
     "sodium_mg": 1084.7,
     "sugars_g": 1.8,
     "total_carb_g": 34.9,
-    "total_fat_g": 33.9,
+    "total_fat_g": 34.8,
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
@@ -14825,18 +14895,18 @@
    "name": "Sliced Ham",
    "note": "Based in Lynn, MA, Thin n' Trim makes low fat, low sodium deli meats.",
    "nutrition": {
-    "calories": 93,
-    "cholesterol_mg": 46.7,
+    "calories": 125,
+    "cholesterol_mg": 62.3,
     "dietary_fiber_g": 0.0,
-    "protein_g": 15.6,
-    "sat_fat_g": 1.6,
-    "sodium_mg": 529.6,
-    "sugars_g": 1.6,
-    "total_carb_g": 1.6,
-    "total_fat_g": 3.1,
+    "protein_g": 20.8,
+    "sat_fat_g": 2.1,
+    "sodium_mg": 706.2,
+    "sugars_g": 2.1,
+    "total_carb_g": 2.1,
+    "total_fat_g": 4.2,
     "trans_fat_g": 0.0
    },
-   "portion": "3 oz",
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
   },
