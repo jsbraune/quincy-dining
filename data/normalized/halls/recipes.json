@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:49:35+00:00",
+ "generatedAt": "2026-12-30T21:01:23+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -8636,15 +8636,15 @@
    "name": "Corn and Black Bean Quesadilla",
    "note": null,
    "nutrition": {
-    "calories": 495,
+    "calories": 509,
     "cholesterol_mg": 0.0,
     "dietary_fiber_g": 3.4,
     "protein_g": 5.3,
-    "sat_fat_g": 4.0,
-    "sodium_mg": 906.3,
+    "sat_fat_g": 4.2,
+    "sodium_mg": 924.8,
     "sugars_g": 1.6,
     "total_carb_g": 25.7,
-    "total_fat_g": 33.1,
+    "total_fat_g": 34.6,
     "trans_fat_g": 0.0
    },
    "portion": "1 quesadilla",
@@ -13596,15 +13596,15 @@
    "name": "Chipotle Beef & Cheese Enchiladas",
    "note": null,
    "nutrition": {
-    "calories": 581,
+    "calories": 574,
     "cholesterol_mg": 95.4,
     "dietary_fiber_g": 1.3,
     "protein_g": 29.7,
-    "sat_fat_g": 17.6,
+    "sat_fat_g": 17.5,
     "sodium_mg": 1084.7,
     "sugars_g": 1.8,
     "total_carb_g": 34.9,
-    "total_fat_g": 34.8,
+    "total_fat_g": 33.9,
     "trans_fat_g": 0.0
    },
    "portion": "1 each",
@@ -14895,18 +14895,18 @@
    "name": "Sliced Ham",
    "note": "Based in Lynn, MA, Thin n' Trim makes low fat, low sodium deli meats.",
    "nutrition": {
-    "calories": 125,
-    "cholesterol_mg": 62.3,
+    "calories": 93,
+    "cholesterol_mg": 46.7,
     "dietary_fiber_g": 0.0,
-    "protein_g": 20.8,
-    "sat_fat_g": 2.1,
-    "sodium_mg": 706.2,
-    "sugars_g": 2.1,
-    "total_carb_g": 2.1,
-    "total_fat_g": 4.2,
+    "protein_g": 15.6,
+    "sat_fat_g": 1.6,
+    "sodium_mg": 529.6,
+    "sugars_g": 1.6,
+    "total_carb_g": 1.6,
+    "total_fat_g": 3.1,
     "trans_fat_g": 0.0
    },
-   "portion": "4 oz",
+   "portion": "3 oz",
    "vegan": false,
    "vegetarian": false
   },

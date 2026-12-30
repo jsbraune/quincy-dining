@@ -901,9 +901,9 @@
       },
       {
        "allergens": [],
-       "calories": 125,
+       "calories": 93,
        "name": "Sliced Ham",
-       "portion": "4 oz",
+       "portion": "3 oz",
        "recipeId": 319044,
        "tags": []
       },
@@ -1009,7 +1009,7 @@
         "Soybeans",
         "Wheat"
        ],
-       "calories": 495,
+       "calories": 509,
        "name": "Corn and Black Bean Quesadilla",
        "portion": "1 quesadilla",
        "recipeId": 300017,
