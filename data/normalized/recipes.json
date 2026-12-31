@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:54:18+00:00",
+ "generatedAt": "2026-12-31T16:57:56+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -8055,18 +8055,18 @@
    "name": "Halal Chicken Tenders",
    "note": null,
    "nutrition": {
-    "calories": 291,
-    "cholesterol_mg": 60.8,
+    "calories": 194,
+    "cholesterol_mg": 40.5,
     "dietary_fiber_g": 0.0,
-    "protein_g": 25.8,
-    "sat_fat_g": 1.5,
-    "sodium_mg": 440.4,
+    "protein_g": 17.2,
+    "sat_fat_g": 1.0,
+    "sodium_mg": 293.6,
     "sugars_g": 0.0,
-    "total_carb_g": 30.4,
-    "total_fat_g": 7.9,
+    "total_carb_g": 20.3,
+    "total_fat_g": 5.3,
     "trans_fat_g": 0.0
    },
-   "portion": "6 oz",
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
   },

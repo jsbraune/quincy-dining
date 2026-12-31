@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T21:00:20+00:00",
+ "fetchedAt": "2026-12-31T16:57:50+00:00",
  "rows": [
   {
    "allergens": [
@@ -97379,8 +97379,8 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 509,
-   "calories_from_fat": 312,
+   "calories": 495,
+   "calories_from_fat": 298,
    "cholesterol": {
     "amount": "0mg"
    },
@@ -97397,13 +97397,13 @@
     "percent": 10.0
    },
    "sat_fat": {
-    "amount": "4.2g",
-    "percent": 19.0
+    "amount": "4g",
+    "percent": 18.0
    },
    "serving_size": "1 quesadilla",
    "sodium": {
-    "amount": "924.8mg",
-    "percent": 40.0
+    "amount": "906.3mg",
+    "percent": 39.0
    },
    "sugars": {
     "amount": "1.6g"
@@ -97413,8 +97413,8 @@
     "percent": 9.0
    },
    "total_fat": {
-    "amount": "34.6g",
-    "percent": 44.0
+    "amount": "33.1g",
+    "percent": 42.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -98976,11 +98976,11 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 291,
-   "calories_from_fat": 71,
+   "calories": 194,
+   "calories_from_fat": 48,
    "cholesterol": {
-    "amount": "60.8mg",
-    "percent": 20.0
+    "amount": "40.5mg",
+    "percent": 14.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -98990,28 +98990,28 @@
    "ingredients": "Chicken Tenders Breaded (H) GF (Containing Up To 15% Solution Of Water, Corn Starch, Sea Salt. Breaded With: Rice Flour, Pea Protein Isolate, Dextrose, Baking Soda. Battered With: Water, Rice Flour, Corn Starch, Yellow Corn Flour, Dextrose, Salt, Leavening (cream Of Tartar, Baking Soda), Spice, Sunflower Oil, Guar Gum. Predusted With: Corn Starch. Breading Set In Soybean Oil.), Canola Oil (Trans Fat Free) (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.)",
    "name": "Halal Chicken Tenders",
    "protein": {
-    "amount": "25.8g",
-    "percent": 51.0
+    "amount": "17.2g",
+    "percent": 34.0
    },
    "sat_fat": {
-    "amount": "1.5g",
-    "percent": 7.0
+    "amount": "1g",
+    "percent": 5.0
    },
-   "serving_size": "6 oz",
+   "serving_size": "4 oz",
    "sodium": {
-    "amount": "440.4mg",
-    "percent": 19.0
+    "amount": "293.6mg",
+    "percent": 13.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "30.4g",
-    "percent": 11.0
+    "amount": "20.3g",
+    "percent": 7.0
    },
    "total_fat": {
-    "amount": "7.9g",
-    "percent": 10.0
+    "amount": "5.3g",
+    "percent": 7.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -133060,8 +133060,8 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 574,
-   "calories_from_fat": 306,
+   "calories": 581,
+   "calories_from_fat": 314,
    "cholesterol": {
     "amount": "95.4mg",
     "percent": 32.0
@@ -133079,7 +133079,7 @@
     "percent": 58.0
    },
    "sat_fat": {
-    "amount": "17.5g",
+    "amount": "17.6g",
     "percent": 80.0
    },
    "serving_size": "1 each",
@@ -133095,8 +133095,8 @@
     "percent": 13.0
    },
    "total_fat": {
-    "amount": "33.9g",
-    "percent": 43.0
+    "amount": "34.8g",
+    "percent": 45.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190796,6 +190796,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "c3cd470ea703f1c4f72ffdc0ef31b1352a6351898f97939ab5baef13f702b86f",
+ "sha256": "5a00f5413dd581759a41351ac2cb274ba9a69f65ebfa1fc282dc852a107aa7fe",
  "table": "recipes"
 }
