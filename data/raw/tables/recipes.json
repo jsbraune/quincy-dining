@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T16:57:50+00:00",
+ "fetchedAt": "2027-01-01T17:05:10+00:00",
  "rows": [
   {
    "allergens": [
@@ -10997,21 +10997,21 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 226,
+   "calories": 225,
    "calories_from_fat": 89,
    "cholesterol": {
     "amount": "70mg",
     "percent": 23.0
    },
    "dietary_fiber": {
-    "amount": "0.1g"
+    "amount": "0g"
    },
    "id": 40043,
    "information": null,
-   "ingredients": "Shaved Steak (Beef Shaved Steak), Bulgogi Marinade (Soy Sauce (Water, Soybeans, Rice, Salt), Sugar, Water, Rice Wine Vinegar (Water, Rice, Sugar, Corn Syrup, Salt), Onions, Ginger, Sesame Oil, Garlic, Sesame Seeds, Tapioca Starch, Black Pepper, Chili Flakes Spices, Xanthan Gum.), Light Brown Sugar (Brown Sugar), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans), Scallions (Fresh Scallions), Garlic (Garlic)",
+   "ingredients": "Shaved Steak (Beef Shaved Steak), Bulgogi Marinade (Soy Sauce (Water, Soybeans, Rice, Salt), Sugar, Water, Rice Wine Vinegar (Water, Rice, Sugar, Corn Syrup, Salt), Onions, Ginger, Sesame Oil, Garlic, Sesame Seeds, Tapioca Starch, Black Pepper, Chili Flakes Spices, Xanthan Gum.), Light Brown Sugar (Brown Sugar), Scallions (Fresh Scallions), Garlic (Garlic), Soy Sauce (Water, Soybeans, Salt, Sugar Corn Starch Contains Less Than 2% Of potassium Chloride , Lactic Acid , Potassium Sorbate Added As A preservative. Contains: Soybeans)",
    "name": "Beef Bulgogi",
    "protein": {
-    "amount": "24.4g",
+    "amount": "24.3g",
     "percent": 48.0
    },
    "sat_fat": {
@@ -11020,14 +11020,14 @@
    },
    "serving_size": "4 oz",
    "sodium": {
-    "amount": "787mg",
-    "percent": 34.0
+    "amount": "659.1mg",
+    "percent": 29.0
    },
    "sugars": {
     "amount": "8.6g"
    },
    "total_carb": {
-    "amount": "12.6g",
+    "amount": "12.5g",
     "percent": 5.0
    },
    "total_fat": {
@@ -19436,7 +19436,7 @@
    },
    "id": 77058,
    "information": null,
-   "ingredients": "French Bread (Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Yeast, Salt (Salt, Yellow Prussiate Of Soda), Soybean Oil, Liquid Sugar, Dough Conditioner (Corn Flour, Calcium Sulfate, L-cysteine, Enzymes), Wheat Gluten, Monoglycerides [Water, Monoglycerides, And 2% Or Less Of Each Of The Following: Preservatives: Propionic Acid, Phosphoric Acid, Calcium Propionate], Enzymes (Corn Flour, Enzymes), Microcrystalline Cellulose, Sodium Bicarbonate, Sodium Acid Pyrophosphate, Tricalcium Phosphate, Magnesium Stearate (Processing Aid), And Tricalcium Phosphate].), Submarine relish (Diced Tomato (Fresh Diced Tomatoes), Kosher Dill Pickle Spears (Fresh Cucumbers, Water, Vinegar, Salt, Calcium Chloride, Natural Flavors, Polysorbate 80, Garlic Oil, Yellow 5.), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Greek Leaf Oregano (Dried Oregano), Sweet Basil Leaf (Basil Leaf), Ground Black Pepper), Shredded Lettuce (Lettuce), Banana Peppers (Fresh Peppers, Water, Vinegar, Salt, Calcium Chloride, Sodium Benzoate (Preservative), Natural Flavors, Sodium Metabisulfite (Preservatives), Yellow 5.), Provolone Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, ), Mortadella (Pork, Pork Fat, Water, Contains less than 2% of Dextrose, Salt, Corn Syrup, Flavoring, Nonfat Dry Milk, Sodium Phosphate, Chablis Wine, Potassium Lactate, Ascorbic Acid (Vitamin C), Sodium Diacetate, Sodium Nitrite.), Salami (Pork, Beef, Salt, Contains Less Than 2% Or Less Of Dextrose, Water, Natural Spices, Sodium Ascorbate, Lactic Acid Starter Culture, Sodium Nitrite, Garlic Powder, Bha, Bht, Citric Acid.), Capicola (Sliced Hot Cooked Capicola (Pork) Coated With Spices, Paprika, Natural Flavors, Oleoresin Of Paprika. Cured With Water, Salt, Contains 2% Or Less Of Sugar, Flavorings, Dextrose, Corn Syrup, Sodium Phosphates, Sodium Lactate, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrate.)",
+   "ingredients": "French Bread (Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Yeast, Salt (Salt, Yellow Prussiate Of Soda), Soybean Oil, Liquid Sugar, Dough Conditioner (Corn Flour, Calcium Sulfate, L-cysteine, Enzymes), Wheat Gluten, Monoglycerides [Water, Monoglycerides, And 2% Or Less Of Each Of The Following: Preservatives: Propionic Acid, Phosphoric Acid, Calcium Propionate], Enzymes (Corn Flour, Enzymes), Microcrystalline Cellulose, Sodium Bicarbonate, Sodium Acid Pyrophosphate, Tricalcium Phosphate, Magnesium Stearate (Processing Aid), And Tricalcium Phosphate].), Italian Pickle Relish (Diced Tomato (Fresh Diced Tomatoes), Kosher Dill Pickle Spears (Fresh Cucumbers, Water, Vinegar, Salt, Calcium Chloride, Natural Flavors, Polysorbate 80, Garlic Oil, Yellow 5.), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Greek Leaf Oregano (Dried Oregano), Sweet Basil Leaf (Basil Leaf), Ground Black Pepper), Shredded Lettuce (Lettuce), Banana Peppers (Fresh Peppers, Water, Vinegar, Salt, Calcium Chloride, Sodium Benzoate (Preservative), Natural Flavors, Sodium Metabisulfite (Preservatives), Yellow 5.), Provolone Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, ), Mortadella (Pork, Pork Fat, Water, Contains less than 2% of Dextrose, Salt, Corn Syrup, Flavoring, Nonfat Dry Milk, Sodium Phosphate, Chablis Wine, Potassium Lactate, Ascorbic Acid (Vitamin C), Sodium Diacetate, Sodium Nitrite.), Salami (Pork, Beef, Salt, Contains Less Than 2% Or Less Of Dextrose, Water, Natural Spices, Sodium Ascorbate, Lactic Acid Starter Culture, Sodium Nitrite, Garlic Powder, Bha, Bht, Citric Acid.), Capicola (Sliced Hot Cooked Capicola (Pork) Coated With Spices, Paprika, Natural Flavors, Oleoresin Of Paprika. Cured With Water, Salt, Contains 2% Or Less Of Sugar, Flavorings, Dextrose, Corn Syrup, Sodium Phosphates, Sodium Lactate, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrate.)",
    "name": "Italian Sub",
    "protein": {
     "amount": "14.3g",
@@ -33748,41 +33748,42 @@
    "allergens": [
     "Soybeans"
    ],
-   "calories": 32,
-   "calories_from_fat": 20,
+   "calories": 64,
+   "calories_from_fat": 40,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "0.2g",
-    "percent": 1.0
+    "amount": "0.5g",
+    "percent": 2.0
    },
    "id": 141007,
    "information": null,
    "ingredients": "Nature Soy Tofu (Water, Soybeans, Less than 2% of Calcium Sulfate, Magnesium Chloride), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Ground Black Pepper",
    "name": "Roasted Tofu",
    "protein": {
-    "amount": "2.5g",
-    "percent": 5.0
+    "amount": "5.1g",
+    "percent": 10.0
    },
    "sat_fat": {
-    "amount": "0.3g",
-    "percent": 1.0
+    "amount": "0.6g",
+    "percent": 3.0
    },
-   "serving_size": "1 oz",
+   "serving_size": "2 oz",
    "sodium": {
-    "amount": "35.2mg",
-    "percent": 2.0
+    "amount": "70.3mg",
+    "percent": 3.0
    },
    "sugars": {
-    "amount": "0.1g"
+    "amount": "0.2g"
    },
    "total_carb": {
-    "amount": "0.7g"
+    "amount": "1.4g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "2.2g",
-    "percent": 3.0
+    "amount": "4.4g",
+    "percent": 6.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -117129,11 +117130,11 @@
    "allergens": [
     "Milk"
    ],
-   "calories": 218,
-   "calories_from_fat": 160,
+   "calories": 327,
+   "calories_from_fat": 239,
    "cholesterol": {
-    "amount": "70.4mg",
-    "percent": 23.0
+    "amount": "105.6mg",
+    "percent": 35.0
    },
    "dietary_fiber": {
     "amount": "0g"
@@ -117143,30 +117144,30 @@
    "ingredients": "Chicken Wings (Chicken wing sections, Water, Contains 2% or less of the following: Corn Starch, Dextrose, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Modified Food Starch, Natural Flavor, Rice Flour, Salt, Sodium Phosphates, Tapioca Starch, Yellow Corn Flour. Blanched in Vegetable Oil), Unsalted Butter (Cream (Milk), Natural Flavoring.), Hot Sauce (Aged Cayenne Red Peppers, Distilled Vinegar, Water, Salt & Garlic Powder), Parsley (Parsley)",
    "name": "Buffalo Chicken Wings",
    "protein": {
-    "amount": "12.6g",
-    "percent": 25.0
+    "amount": "18.9g",
+    "percent": 37.0
    },
    "sat_fat": {
-    "amount": "7.8g",
-    "percent": 35.0
+    "amount": "11.7g",
+    "percent": 53.0
    },
-   "serving_size": "4 piece",
+   "serving_size": "6 piece",
    "sodium": {
-    "amount": "832.5mg",
-    "percent": 36.0
+    "amount": "1248.7mg",
+    "percent": 54.0
    },
    "sugars": {
     "amount": "0g"
    },
    "total_carb": {
-    "amount": "0.8g"
+    "amount": "1.3g"
    },
    "total_fat": {
-    "amount": "17.7g",
-    "percent": 23.0
+    "amount": "26.5g",
+    "percent": 34.0
    },
    "trans_fat": {
-    "amount": "0.3g"
+    "amount": "0.5g"
    },
    "vegan": false,
    "vegetarian": false
@@ -190796,6 +190797,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "5a00f5413dd581759a41351ac2cb274ba9a69f65ebfa1fc282dc852a107aa7fe",
+ "sha256": "da4e09850932828dbcb95fa780a7dc7d585bce3854955801ffec982b97d8ee73",
  "table": "recipes"
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:15:28+00:00",
+ "generatedAt": "2027-01-01T17:06:03+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -10825,6 +10825,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "300499": {
+   "allergens": [],
+   "ingredients": "Water, Diced Carrots, Cranberry Bean, Local Backyard Beauty Tomatoes (Tomatoes), Olive Oil (Refined Olive Oil, Extra Virgin Olive Oil.), Garlic (Garlic), Kosher Salt (Salt), Ground Black Pepper (BLACK PEPPER)",
+   "name": "Olive Oil Braised Borlotti Beans",
+   "note": null,
+   "nutrition": {
+    "calories": 185,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 9.0,
+    "protein_g": 7.8,
+    "sat_fat_g": 1.1,
+    "sodium_mg": 74.5,
+    "sugars_g": 1.5,
+    "total_carb_g": 23.5,
+    "total_fat_g": 7.5,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "300500": {
    "allergens": [],
    "ingredients": "Sweet Potato Skin On Diced 1\" Rustic Cut (Sweet Potatoes), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Italian Parsley (Italian Parsley), Kosher Salt, Dark Chili Powder (Ground Chiles, Paprika, Salt, Spices, Garlic), Marjoram Leaf, Oregano (Oregano), Ground Thyme (Dried Thyme), Ground Bay Leaves (Bay Leaves)",
@@ -17434,7 +17455,7 @@
     "Soybeans",
     "Wheat"
    ],
-   "ingredients": "French Bread (Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Yeast, Salt (Salt, Yellow Prussiate Of Soda), Soybean Oil, Liquid Sugar, Dough Conditioner (Corn Flour, Calcium Sulfate, L-cysteine, Enzymes), Wheat Gluten, Monoglycerides [Water, Monoglycerides, And 2% Or Less Of Each Of The Following: Preservatives: Propionic Acid, Phosphoric Acid, Calcium Propionate], Enzymes (Corn Flour, Enzymes), Microcrystalline Cellulose, Sodium Bicarbonate, Sodium Acid Pyrophosphate, Tricalcium Phosphate, Magnesium Stearate (Processing Aid), And Tricalcium Phosphate].), Submarine relish (Diced Tomato (Fresh Diced Tomatoes), Kosher Dill Pickle Spears (Fresh Cucumbers, Water, Vinegar, Salt, Calcium Chloride, Natural Flavors, Polysorbate 80, Garlic Oil, Yellow 5.), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Greek Leaf Oregano (Dried Oregano), Sweet Basil Leaf (Basil Leaf), Ground Black Pepper), Shredded Lettuce (Lettuce), Banana Peppers (Fresh Peppers, Water, Vinegar, Salt, Calcium Chloride, Sodium Benzoate (Preservative), Natural Flavors, Sodium Metabisulfite (Preservatives), Yellow 5.), Provolone Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, ), Mortadella (Pork, Pork Fat, Water, Contains less than 2% of Dextrose, Salt, Corn Syrup, Flavoring, Nonfat Dry Milk, Sodium Phosphate, Chablis Wine, Potassium Lactate, Ascorbic Acid (Vitamin C), Sodium Diacetate, Sodium Nitrite.), Salami (Pork, Beef, Salt, Contains Less Than 2% Or Less Of Dextrose, Water, Natural Spices, Sodium Ascorbate, Lactic Acid Starter Culture, Sodium Nitrite, Garlic Powder, Bha, Bht, Citric Acid.), Capicola (Sliced Hot Cooked Capicola (Pork) Coated With Spices, Paprika, Natural Flavors, Oleoresin Of Paprika. Cured With Water, Salt, Contains 2% Or Less Of Sugar, Flavorings, Dextrose, Corn Syrup, Sodium Phosphates, Sodium Lactate, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrate.)",
+   "ingredients": "French Bread (Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Yeast, Salt (Salt, Yellow Prussiate Of Soda), Soybean Oil, Liquid Sugar, Dough Conditioner (Corn Flour, Calcium Sulfate, L-cysteine, Enzymes), Wheat Gluten, Monoglycerides [Water, Monoglycerides, And 2% Or Less Of Each Of The Following: Preservatives: Propionic Acid, Phosphoric Acid, Calcium Propionate], Enzymes (Corn Flour, Enzymes), Microcrystalline Cellulose, Sodium Bicarbonate, Sodium Acid Pyrophosphate, Tricalcium Phosphate, Magnesium Stearate (Processing Aid), And Tricalcium Phosphate].), Italian Pickle Relish (Diced Tomato (Fresh Diced Tomatoes), Kosher Dill Pickle Spears (Fresh Cucumbers, Water, Vinegar, Salt, Calcium Chloride, Natural Flavors, Polysorbate 80, Garlic Oil, Yellow 5.), Onions (Onions), Extra Virgin Olive Oil (100% Extra Virgin Olive Oil.), Kosher Salt, Greek Leaf Oregano (Dried Oregano), Sweet Basil Leaf (Basil Leaf), Ground Black Pepper), Shredded Lettuce (Lettuce), Banana Peppers (Fresh Peppers, Water, Vinegar, Salt, Calcium Chloride, Sodium Benzoate (Preservative), Natural Flavors, Sodium Metabisulfite (Preservatives), Yellow 5.), Provolone Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, ), Mortadella (Pork, Pork Fat, Water, Contains less than 2% of Dextrose, Salt, Corn Syrup, Flavoring, Nonfat Dry Milk, Sodium Phosphate, Chablis Wine, Potassium Lactate, Ascorbic Acid (Vitamin C), Sodium Diacetate, Sodium Nitrite.), Salami (Pork, Beef, Salt, Contains Less Than 2% Or Less Of Dextrose, Water, Natural Spices, Sodium Ascorbate, Lactic Acid Starter Culture, Sodium Nitrite, Garlic Powder, Bha, Bht, Citric Acid.), Capicola (Sliced Hot Cooked Capicola (Pork) Coated With Spices, Paprika, Natural Flavors, Oleoresin Of Paprika. Cured With Water, Salt, Contains 2% Or Less Of Sugar, Flavorings, Dextrose, Corn Syrup, Sodium Phosphates, Sodium Lactate, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrate.)",
    "name": "Italian Sub",
    "note": null,
    "nutrition": {
