@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T15:59:02+00:00",
+ "generatedAt": "2027-01-02T19:50:25+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -8108,17 +8108,17 @@
    "name": "Alu Chole",
    "note": null,
    "nutrition": {
-    "calories": 80,
+    "calories": 20,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 2.4,
-    "protein_g": 3.2,
-    "sat_fat_g": 2.4,
-    "sodium_mg": 343.4,
-    "sugars_g": 3.2,
-    "total_carb_g": 13.6,
-    "total_fat_g": 1.6
+    "dietary_fiber_g": 0.6,
+    "protein_g": 0.8,
+    "sat_fat_g": 0.6,
+    "sodium_mg": 85.8,
+    "sugars_g": 0.8,
+    "total_carb_g": 3.4,
+    "total_fat_g": 0.4
    },
-   "portion": "4 fl. oz",
+   "portion": "1 fl. oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -8206,18 +8206,18 @@
    "name": "Palak Paneer",
    "note": null,
    "nutrition": {
-    "calories": 64,
+    "calories": 16,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 1.6,
-    "protein_g": 2.4,
-    "sat_fat_g": 0.4,
-    "sodium_mg": 391.3,
-    "sugars_g": 0.8,
-    "total_carb_g": 4.0,
-    "total_fat_g": 4.0,
+    "dietary_fiber_g": 0.4,
+    "protein_g": 0.6,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 97.8,
+    "sugars_g": 0.2,
+    "total_carb_g": 1.0,
+    "total_fat_g": 1.0,
     "trans_fat_g": 0.0
    },
-   "portion": "4 fl. oz",
+   "portion": "1 fl. oz",
    "vegan": false,
    "vegetarian": true
   },

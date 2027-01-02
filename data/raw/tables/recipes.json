@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T15:57:59+00:00",
+ "fetchedAt": "2027-01-02T19:49:16+00:00",
  "rows": [
   {
    "allergens": [
@@ -81142,42 +81142,42 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 80,
-   "calories_from_fat": 14,
+   "calories": 20,
+   "calories_from_fat": 4,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "2.4g",
-    "percent": 9.0
+    "amount": "0.6g",
+    "percent": 2.0
    },
    "id": 255112,
    "information": null,
    "ingredients": "Alu Chole (Aw-loo Cho-lay) Water, Garbanzo Beans, Potatoes, Onions, Tomato Paste (Tomatoes, Citric Acid), Canola Oil, Ginger, Garlic, Mango Powder Jalape\u00f1o Peppers, Spices, Salt, Cilantro. MADE IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK, EGGS)",
    "name": "Alu Chole",
    "protein": {
-    "amount": "3.2g",
-    "percent": 6.0
+    "amount": "0.8g",
+    "percent": 2.0
    },
    "sat_fat": {
-    "amount": "2.4g",
-    "percent": 11.0
+    "amount": "0.6g",
+    "percent": 3.0
    },
-   "serving_size": "4 fl. oz",
+   "serving_size": "1 fl. oz",
    "sodium": {
-    "amount": "343.4mg",
-    "percent": 15.0
+    "amount": "85.8mg",
+    "percent": 4.0
    },
    "sugars": {
-    "amount": "3.2g"
+    "amount": "0.8g"
    },
    "total_carb": {
-    "amount": "13.6g",
-    "percent": 5.0
+    "amount": "3.4g",
+    "percent": 1.0
    },
    "total_fat": {
-    "amount": "1.6g",
-    "percent": 2.0
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "trans_fat": null,
    "vegan": true,
@@ -81512,42 +81512,40 @@
     "Soybeans",
     "Wheat"
    ],
-   "calories": 64,
-   "calories_from_fat": 36,
+   "calories": 16,
+   "calories_from_fat": 9,
    "cholesterol": {
     "amount": "0mg"
    },
    "dietary_fiber": {
-    "amount": "1.6g",
-    "percent": 6.0
+    "amount": "0.4g",
+    "percent": 1.0
    },
    "id": 255122,
    "information": null,
    "ingredients": "Monsoon Palak Paneer (Spinach, Water, Paneer Cheese, (Pasteurized Milk, Acetic Acid, Lactic Acid) Canola Oil) Braccall, Tomato Paste, Onions Milk Powder (Lactose, Non Dairy Creamer, Whole Milk Powder, Nonfat Dry Milk) Canola Oil Spices, Ginger, Garlic, Salt, Baking Soda, Black Salt MADE IN A FACILITY THAT PROCESSES WHEAT, SOY, MILK, AND EGGS i)",
    "name": "Palak Paneer",
    "protein": {
-    "amount": "2.4g",
-    "percent": 5.0
-   },
-   "sat_fat": {
-    "amount": "0.4g",
-    "percent": 2.0
-   },
-   "serving_size": "4 fl. oz",
-   "sodium": {
-    "amount": "391.3mg",
-    "percent": 17.0
-   },
-   "sugars": {
-    "amount": "0.8g"
-   },
-   "total_carb": {
-    "amount": "4g",
+    "amount": "0.6g",
     "percent": 1.0
    },
+   "sat_fat": {
+    "amount": "0.1g"
+   },
+   "serving_size": "1 fl. oz",
+   "sodium": {
+    "amount": "97.8mg",
+    "percent": 4.0
+   },
+   "sugars": {
+    "amount": "0.2g"
+   },
+   "total_carb": {
+    "amount": "1g"
+   },
    "total_fat": {
-    "amount": "4g",
-    "percent": 5.0
+    "amount": "1g",
+    "percent": 1.0
    },
    "trans_fat": {
     "amount": "0g"
@@ -190799,6 +190797,6 @@
    "vegetarian": false
   }
  ],
- "sha256": "c0d6e4ef2db5f0f4a56c1dfb8c1ba2259b42ee07494b1c03411d2ebeb91109fb",
+ "sha256": "da4e09850932828dbcb95fa780a7dc7d585bce3854955801ffec982b97d8ee73",
  "table": "recipes"
 }
