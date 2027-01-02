@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:07:08+00:00",
+ "generatedAt": "2027-01-02T15:59:02+00:00",
  "recipes": {
   "10011": {
    "allergens": [],
@@ -8108,17 +8108,17 @@
    "name": "Alu Chole",
    "note": null,
    "nutrition": {
-    "calories": 20,
+    "calories": 80,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.6,
-    "protein_g": 0.8,
-    "sat_fat_g": 0.6,
-    "sodium_mg": 85.8,
-    "sugars_g": 0.8,
-    "total_carb_g": 3.4,
-    "total_fat_g": 0.4
+    "dietary_fiber_g": 2.4,
+    "protein_g": 3.2,
+    "sat_fat_g": 2.4,
+    "sodium_mg": 343.4,
+    "sugars_g": 3.2,
+    "total_carb_g": 13.6,
+    "total_fat_g": 1.6
    },
-   "portion": "1 fl. oz",
+   "portion": "4 fl. oz",
    "vegan": true,
    "vegetarian": true
   },
@@ -8206,18 +8206,18 @@
    "name": "Palak Paneer",
    "note": null,
    "nutrition": {
-    "calories": 16,
+    "calories": 64,
     "cholesterol_mg": 0.0,
-    "dietary_fiber_g": 0.4,
-    "protein_g": 0.6,
-    "sat_fat_g": 0.1,
-    "sodium_mg": 97.8,
-    "sugars_g": 0.2,
-    "total_carb_g": 1.0,
-    "total_fat_g": 1.0,
+    "dietary_fiber_g": 1.6,
+    "protein_g": 2.4,
+    "sat_fat_g": 0.4,
+    "sodium_mg": 391.3,
+    "sugars_g": 0.8,
+    "total_carb_g": 4.0,
+    "total_fat_g": 4.0,
     "trans_fat_g": 0.0
    },
-   "portion": "1 fl. oz",
+   "portion": "4 fl. oz",
    "vegan": false,
    "vegetarian": true
   },
@@ -8912,6 +8912,31 @@
    "vegan": false,
    "vegetarian": false
   },
+  "300088": {
+   "allergens": [
+    "Eggs",
+    "Fish",
+    "Wheat"
+   ],
+   "ingredients": "Red's Best Catch of the day, Japanese Bread Crumbs (Wheat Flour, Sugar, Yeast, Salt.), Cage Free Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As Carrier For Citric Acid. Citric Acid Added to Preserve Color.), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid.), Lemons (LEMONS), Granulated Garlic (Garlic), Granulated Onion, Spanish Paprika (Paprika), Crushed Red Pepper (Red chile peppers), Parsley (Parsley), Italian Parsley (Italian Parsley)",
+   "name": "Locally Caught Fresh Fish Panko Crusted",
+   "note": null,
+   "nutrition": {
+    "calories": 424,
+    "cholesterol_mg": 204.5,
+    "dietary_fiber_g": 2.9,
+    "protein_g": 35.7,
+    "sat_fat_g": 1.0,
+    "sodium_mg": 222.9,
+    "sugars_g": 4.2,
+    "total_carb_g": 57.9,
+    "total_fat_g": 5.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "300101": {
    "allergens": [],
    "ingredients": null,
@@ -9230,6 +9255,30 @@
    "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
+  },
+  "300220": {
+   "allergens": [
+    "Soybeans",
+    "Wheat"
+   ],
+   "ingredients": "Club White Bread (Enriched Flour (Wheat Flour unbleached, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Soybean Oil, Sugar, Contains Less Than 2% Of: Yeast, Salt, Monoglycerides, Calcium Propionate (To retain Freshness), Ascorbic Acid, Wheat Gluten, Enzymes), Smart Balance Margarine (Oil Blend (Palm, Soybean, Canola, And Olive Oils), Water, Contains Less Than 2% Of Salt, Soybean Lecithin, Natural & Artificial Flavor, Potassium Sorbate and Calcium Disodium EDTA (To Preserve Freshness), Lactic Acid, Vitamin A Palmitate, Beta-Carotene Color.), Vegan Cheddar Cheese Slices (Filtered Water, Modified Potato Starch, Palm Oil, Sunflower Oil, Sea Salt, Cellulose Gum, Tapioca Starch, Yeast Extract, Cellulose Gel, Konjac Powder (Thickener), Cultured Dextrose, Citric Acid, Carrageenan, Locust Bean Gum, Natural Flavors, Annatto (Color), Paprika Extract (Color), Probiotic Cultures (Bacillus Subtilis))",
+   "name": "Grilled Cheese Sandwich Vegan",
+   "note": null,
+   "nutrition": {
+    "calories": 246,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 0.3,
+    "protein_g": 4.2,
+    "sat_fat_g": 2.7,
+    "sodium_mg": 382.3,
+    "sugars_g": 2.1,
+    "total_carb_g": 30.4,
+    "total_fat_g": 10.3,
+    "trans_fat_g": 0.0
+   },
+   "portion": "1 each",
+   "vegan": true,
+   "vegetarian": true
   },
   "300225": {
    "allergens": [
@@ -13628,6 +13677,31 @@
    "vegan": false,
    "vegetarian": false
   },
+  "301010": {
+   "allergens": [
+    "Eggs",
+    "Milk",
+    "Wheat"
+   ],
+   "ingredients": "Macaroni and Cheese (Macaroni and Cheese (Water, Elbow Macaroni (Semolina Wheat, Egg Whites), Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Light Cream (Milk, Cream), Butter (Cream, Salt), Rice Flour, Monterey Jack Cheese (Milk, Cheese Cultures, Salt, Enzymes), Sea Salt, Annatto Seed Powder, Bay Leaves, Nutmeg, White Pepper, Cayenne Ground Pepper.)), Chicken Nuggets (Chicken Breast Chunk, Fritters, with Rib Meat Containing : up to 18% of solution of Water, Seasoning [Chicken Broth Powder (Chicken Broth, Salt, Favoring's), Salt, Sugar, Vegetable Stock (Carrot, Onion, Celery), Maltodextrin, Garlic Powder, and Flavors], Modified Food Starch, Sodium Phosphates, Breaded With: Bleached Wheat Flour, Water, Wheat Flour, Salt, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Monocalcium Phosphate), Spices, Disodium Inosinate and Disodium Guanylate, Dried Onion, Dried Onion, Dried Garlic, Canola Oil, Modified Palm Oils, Dextrose, Wheat Gluten, Dried Yeast, and Turmeric Extract (color). Breading set in Vegetable Oil.), Canola Oil (Canola Oil, Tbhq Added To Protect Flavor, And Dimethylpolysiloxane, An Anti Foaming Agent Added.), Hot Sauce (Aged Cayenne Red Peppers, Distilled Vinegar, Water, Salt & Garlic Powder), Unsalted Butter (Cream (Milk), Natural Flavoring.), Scallions (Fresh Scallions)",
+   "name": "Buffalo Chicken Mac & Cheese",
+   "note": null,
+   "nutrition": {
+    "calories": 476,
+    "cholesterol_mg": 66.4,
+    "dietary_fiber_g": 1.6,
+    "protein_g": 17.9,
+    "sat_fat_g": 12.7,
+    "sodium_mg": 965.6,
+    "sugars_g": 1.5,
+    "total_carb_g": 33.0,
+    "total_fat_g": 30.4,
+    "trans_fat_g": 0.0
+   },
+   "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
   "301013": {
    "allergens": [
     "Milk",
@@ -15896,6 +15970,27 @@
    "vegan": true,
    "vegetarian": true
   },
+  "503029": {
+   "allergens": [],
+   "ingredients": "Cannellini Beans (Prepared Cannellini Beans, Water, Salt, and Calcium Chloride. Disodium EDTA added as a preservative.), Onions (Onions), Canola & Olive Oil Blend (90% Canola Oil, 10% Extra Virgin Olive Oil), Chives (Fresh chives), Garlic (Garlic), Ground Black Pepper, Kosher Salt",
+   "name": "Cannellini Beans w/ Chive",
+   "note": null,
+   "nutrition": {
+    "calories": 71,
+    "cholesterol_mg": 0.0,
+    "dietary_fiber_g": 2.9,
+    "protein_g": 2.7,
+    "sat_fat_g": 0.3,
+    "sodium_mg": 34.0,
+    "sugars_g": 0.7,
+    "total_carb_g": 7.3,
+    "total_fat_g": 3.6,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
+   "vegan": true,
+   "vegetarian": true
+  },
   "503030": {
    "allergens": [
     "Milk",
@@ -16383,6 +16478,27 @@
     "trans_fat_g": 0.0
    },
    "portion": "6 oz",
+   "vegan": false,
+   "vegetarian": false
+  },
+  "508013": {
+   "allergens": [],
+   "ingredients": "Chicken Breast (H) (Chicken Breast Boneless, Skinless.)",
+   "name": "Halal Grilled Chicken",
+   "note": null,
+   "nutrition": {
+    "calories": 142,
+    "cholesterol_mg": 65.8,
+    "dietary_fiber_g": 0.0,
+    "protein_g": 25.3,
+    "sat_fat_g": 1.5,
+    "sodium_mg": 40.5,
+    "sugars_g": 0.0,
+    "total_carb_g": 0.0,
+    "total_fat_g": 4.1,
+    "trans_fat_g": 0.0
+   },
+   "portion": "4 oz",
    "vegan": false,
    "vegetarian": false
   },
